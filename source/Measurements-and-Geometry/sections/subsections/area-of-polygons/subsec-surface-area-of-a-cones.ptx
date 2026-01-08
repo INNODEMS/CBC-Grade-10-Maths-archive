@@ -2,18 +2,18 @@
     <title>Surface area of a Cone</title>
       
 
-    <activity>
+    <activity xml:id="auto_6dgjsrgj">
         <statement>
-            <p>
+            <p xml:id="auto_kobcazum">
                 
             </p>
         
-            <p>
+            <p xml:id="auto_1l9ruvj2">
                 If a cone has a height of h and a base of radius r, show that the surface area is: <m>\pi r^2 + \pi r \sqrt{r^2 + h^2}</m>
             </p>
 
        
-            <p>
+            <p xml:id="auto_o630zr7t">
               Sketch and label the cone
             </p>
             <image width="100%">
@@ -54,7 +54,7 @@
                 \end{tikzpicture}
             </latex-image>
             </image>
-            <p>
+            <p xml:id="auto_y3c5xvdk">
                 Identify the faces that make up the cone
             </p>
            <sidebyside widths="35% 30%"> 
@@ -101,7 +101,7 @@
                </latex-image>
                </image>
               </sidebyside> 
-               <p>
+               <p xml:id="auto_gm2wn8tc">
                 The cone has two faces: the base and the faces makig up a wall. The base is a circle of radius r and the walls can be opened
                 out to a semi-circle
                </p>
@@ -131,37 +131,37 @@
                 \end{tikzpicture}
             </latex-image>
             </image>
-            <p>
+            <p xml:id="auto_f21zuci0">
                 This curved surface can be cut into many thin triangles with height close to a (where <m> \ell</m> is the slant height). The
                 area of these triangles or sectors can be summed as follow;
             </p>
-            <p>
+            <p xml:id="auto_neoiqejc">
                 <md>
                     <mrow> \text{Area} \amp = \frac{1}{2} \times \text{base} \times \text{height of a small triangle}</mrow>
                     <mrow> = \amp \frac {1}{2} \times 2 \pi r \times \ell </mrow>
                     <mrow> = \amp \pi r \ell </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_hjv87xwp">
                 <m> \ell </m> can be calculated using the pythagorean theorem.
             </p>
-            <p>
+            <p xml:id="auto_44wdpeds">
                 <m> \ell = \sqrt{r^2 + h^2}</m>
             </p>
-            <p>
+            <p xml:id="auto_1hqg53an">
                 Calculate the area of the circular base 
                 <m> C_1 = \pi r^2</m>
             </p>
-            <p>
+            <p xml:id="auto_szqrdjlv">
                 Calculate the area of the curved walls
                 <m> C_2 = \pi r \ell</m>
                 <m> = \pi r \sqrt{r^2 + h^2}</m>
             </p>
-            <p>
+            <p xml:id="auto_akcq0r2v">
                 To find the surface area we sum up all the areas that is:
                 
             </p>
-            <p>
+            <p xml:id="auto_c51ivpm4">
                 <md>
                     <mrow>A = \amp C_1 + C_2</mrow>
                     <mrow> = \amp  \pi r^2  + \pi r \sqrt{r^2 + h^2}</mrow>
@@ -170,20 +170,20 @@
             </p>
         </statement>
     </activity>  
-      <p>
+      <p xml:id="auto_f96fjhtz">
         The <m>\textbf{net of a cone} </m> is a two-dimensional representation of the three-dimensional shape of the cone. 
         It is made up of the curved surface of the cone laid out flat, so that you can see the shape of the cone. 
         The net of a cone is useful for visualizing the shape of the cone and for calculating its surface area and volume.
     </p>
-    <example>
+    <example xml:id="auto_3qmll7cw">
         <statement>
-            <p>
+            <p xml:id="auto_s751062e">
                 Given a cone with the radius <m>r = \, 14\, \text{cm} </m> and an angle of <m>\angle 60^\circ</m>. Find the surface area of the cone.
 
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_2no3u7gf">
                  <md>
                     <mrow>\text{Area of sector A}= \amp \frac{ \theta }{360^\circ} \pi r^2</mrow>
                     <mrow>= \amp \frac{60}{360^\circ} \times\frac{22}{7}\times14\times14 </mrow>
@@ -197,10 +197,10 @@
             </p>
         </solution>
     </example>  
-    <p>
+    <p xml:id="auto_f14v059j">
         <m>\textbf{Exercise}</m>
     </p> 
-        <p>
+        <p xml:id="auto_gla592l1">
         1. A circular cone has a base radius of 5 cm and a slant height of 12 cm. Calculate the total surface area of the cone, including both the curved surface and the circular base
     </p>  
     <image width="40%">
@@ -231,7 +231,7 @@
                 \end{tikzpicture}
                </latex-image>
                </image> 
-          <p>
+          <p xml:id="auto_fvl1mgn6">
                     2. A cone is constructed with a base diameter of 16 cm and a height of 15 cm. Before finding the total surface area, determine the slant height of the cone using the Pythagorean theorem. Then, calculate the complete surface area.
                 </p> 
     <image width="40%">
@@ -264,10 +264,10 @@
                </image> 
                
      
-    <p>
+    <p xml:id="auto_5ercl4xd">
         3. A conical container, open at the top, is made of metal and has a base radius of 10 cm and a slant height of 18 cm. Determine the total metal sheet required to construct this container, excluding the base.
     </p>  
-    <p>
+    <p xml:id="auto_z56giw24">
         4. The total surface area of a cone is given as 314 cm², and its base radius is 10 cm. Using the surface area formula, determine the slant height of the cone.
     </p>   
     <image width="40%">
@@ -299,7 +299,7 @@
                </latex-image>
                </image> 
      
-    <p>
+    <p xml:id="auto_0vfpke3j">
         5. A conical tent made of waterproof fabric has a radius of 4.2 m and a slant height of 7.5 m. If the tent does not have a base, calculate the area of fabric required to cover the tent completely.
     </p>                                                        
 </subsection>

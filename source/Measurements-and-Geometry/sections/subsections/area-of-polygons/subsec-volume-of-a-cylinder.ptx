@@ -1,22 +1,22 @@
 <subsection xml:id="subsec-volume-of-a-cylinder">
     <title>Volume of a Cylinder</title>
         
-         <activity>
-        <p>
+         <activity xml:id="auto_bvqpnwm9">
+        <p xml:id="auto_ttdgcr7p">
             <m>\textbf{Work in groups}</m>
         </p>
-        <p>
+        <p xml:id="auto_rwn34a6l">
             <m>\textbf{What you require:}</m> A pair of scissor and a piece of paper.
         </p>
-        <p>
-            <ol marker="(i).">
-                <li>
-                    <p>
+        <p xml:id="auto_312e87kf">
+            <ol xml:id="auto_zlnse8u0" marker="(i).">
+                <li xml:id="auto_5kjla5gi">
+                    <p xml:id="auto_sih102pt">
                         Make a paper made of a cylinder.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_zj8z997u">
+                    <p xml:id="auto_1rd2p319">
                         Measure and record the the length of the model. 
                     </p>
                     <image width="60%">
@@ -43,8 +43,8 @@
                         
                     </image>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_euz2ztdh">
+                    <p xml:id="auto_trrfzasn">
                        Open the model as illustrated below. 
                     </p>
                     <image width="60%">
@@ -66,8 +66,8 @@
                         
                     </image>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_bf644sys">
+                    <p xml:id="auto_iwxbk6si">
                         Fold one circular end into two equal parts as shown;
                     </p>
                     <image width="50%">
@@ -90,66 +90,66 @@
                         
                     </image>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_o5lp2a6m">
+                    <p xml:id="auto_luex4tc8">
                         Measure and recod the diameter.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_pyo4z767">
+                    <p xml:id="auto_0ibef0m9">
                         Calculate the circumference of the circular end.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_5c2ji0fo">
+                    <p xml:id="auto_ee694ram">
                         Rotate the width of the rectangular part with the diameter of the circular part.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_9mp4bvpl">
+                    <p xml:id="auto_vca8srab">
                         Find the area of the rectangular part.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_ot2qovyy">
+                    <p xml:id="auto_vv2kmif1">
                         Find the area of the circular ends.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_n2mamdw6">
+                    <p xml:id="auto_3vqnof93">
                         Find the surface area of the cylinder.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_xd90nq01">
+                    <p xml:id="auto_h9qfqhk6">
                         Discuss and share your answer with other groups
                     </p>
                 </li>
             </ol>
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_5abdhkl2">
         <m> \textbf{Key point}</m>
     </p>
-    <p>
+    <p xml:id="auto_2mptqqku">
         The total surface area of a cylinder of radius <m>r</m> and height <m>h</m>,
         is given by the sum of the areas of the two circular faces and the 
         curves face. Thus, 
         
     </p>
-    <p>
+    <p xml:id="auto_jbqgfp6i">
         <md>
             <mrow> \textbf{Total surface area of a cylinder}=\amp 2\pi r^2+2\pi r h </mrow>
             <mrow>= \amp 2\pi r(r+h) </mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_dk0gd264">
         <m>\textbf{Note:}</m> A cylinder is always considered closed, unless
         it is specified that it is open.
     </p>
-    <example>
+    <example xml:id="auto_g9fo281v">
         <statement>
-            <p>
+            <p xml:id="auto_h62m0qw2">
                 Calculate the surface area of the cylinder shown.
             </p>
             <image width="40%">
@@ -199,23 +199,23 @@
             </image>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_8jykg3vt">
                Given that, <m>h=30\,\text{cm} \quad \text{and} \quad d=24\,\text{cm}</m> 
             </p>
-            <p>
+            <p xml:id="auto_c13qf8qc">
                 We first get the radius of the cylinder which is given by,
             </p>
-            <p>
+            <p xml:id="auto_7k7y4r4g">
                 <md>
                     <mrow> r=\amp\frac{d}{2} </mrow>
                     <mrow> =\amp \frac{24}{2} </mrow>
                     <mrow> =\amp 12\,\text{cm} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_tz83d8po">
                 Therefore,
             </p>
-            <p>
+            <p xml:id="auto_1e40y3yq">
                 <md>
                     <mrow> \text{Surface area}=\amp 2\pi r^2+2\pi r h</mrow>
                     <mrow> =\amp  2\pi r(r+h)</mrow>
@@ -225,14 +225,14 @@
                     <mrow> =\amp 3\,168 \,\text{cm}^2 </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_5bizulbl">
                 The surface area of the above cylinder is <m> 3\,168 \,\text{cm}^2</m>
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_kcjguj84">
         <statement>
-            <p>
+            <p xml:id="auto_0gdk4stv">
                 The figure below shows a cylinder. Calculate the surface area of the cylinder to two decimal places.(<m>\textbf{Use}\, \pi=\frac{22}{7}</m>)
             </p>
                   <image width="40%">
@@ -257,23 +257,23 @@
     </image>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_htaezo41">
                Given that, <m>h=91\,\text{cm} \quad \text{and} \quad d=21\,\text{cm}</m> 
             </p>
-            <p>
+            <p xml:id="auto_am4chvc3">
                 We first get the radius of the cylinder which is given by,
             </p>
-            <p>
+            <p xml:id="auto_vm1p5ohi">
                 <md>
                     <mrow> r=\amp\frac{d}{2} </mrow>
                     <mrow> =\amp \frac{21}{2} </mrow>
                     <mrow> =\amp 10.5\,\text{cm} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_jqr96b4m">
                 Therefore,
             </p>
-            <p>
+            <p xml:id="auto_2bw32fyd">
                 <md>
                     <mrow> \text{Surface area}=\amp 2\pi r(r+h)</mrow>
                     <mrow> =\amp 2 \times \pi \times 10.5 \,\text{cm}(10.5\,\text{cm}+91\,\text{cm})</mrow>
@@ -281,27 +281,27 @@
                     <mrow> =\amp 6\,699.00\,\text{cm}^2 </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_1p5rrhf6">
                 The surface area of the cylinder<m>=6\,699.00\,\text{cm}^2</m>
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_jgojzpjb">
         <statement>
-            <p>
+            <p xml:id="auto_2p9ag2r6">
                 Calculate the surface area of unsharpened circular pencil 
                 in the shape of a cylinder whose radius is <m>0.2\,\text{m}</m> 
                 and height is height is <m>1.4\,\text{m}</m>. (<m>\textbf{Use}\, \pi=3.142</m>)
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_supmiymx">
                Given that, <m>h=01.4\,\text{m} \quad \text{and} \quad r=0.2\,\text{m}</m> 
             </p>
-            <p>
+            <p xml:id="auto_n0t8d3qe">
                 Therefore,
             </p>
-            <p>
+            <p xml:id="auto_fw6t3m9e">
                 <md>
                     <mrow> \text{Surface area}=\amp 2\pi r(r+h)</mrow>
                     <mrow> =\amp 2 \times 3.142  \times 0.2 \,\text{m}(0.2\,\text{m}+1.4\,\text{m})</mrow>
@@ -309,7 +309,7 @@
                     <mrow> =\amp 2.01088\,\text{m}^2 </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_0i6tp4x8">
                 Therefore, surface area <m>= 2.01088\,\text{m}^2</m>
             </p>
             
@@ -319,33 +319,33 @@
     
     
     
-    <activity>
-        <p>
+    <activity xml:id="auto_ren6zhyb">
+        <p xml:id="auto_e00jyrjy">
             <m>\textbf{Work in groups}</m>
         </p>
-        <p>
+        <p xml:id="auto_e3mkvtfi">
             <m>\textbf{What you require:}</m> A cylindrical container without a lid, a pair of scissores and a piece 
             of paper.
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_ngeh1v19">
+            <ol xml:id="auto_2swum7or">
+                <li xml:id="auto_c3ua45yb">
+                    <p xml:id="auto_0y7o6q5m">
                         Trace the bottom face of the cylindrical container on a piece of paper 
                         and cut out the shape.
                     </p>
                 </li>
-                <li>
-                    <p>
-                        <ol marker="(a)">
-                            <li>
-                                <p>
+                <li xml:id="auto_ksadmiah">
+                    <p xml:id="auto_6zol2n0p">
+                        <ol xml:id="auto_trfl0ca5" marker="(a)">
+                            <li xml:id="auto_t2570bqa">
+                                <p xml:id="auto_dj4azskm">
                                     Entirely cover the curved surfaceof the container with 
                                     a piece of paper.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_kwpraxns">
+                                <p xml:id="auto_1xx3u16e">
                                     Cut off any parts of the piece of paper that extend beyond the curved 
                                     surface. Also, ensure the piece of paper does not overlap.
                                 </p>
@@ -354,19 +354,19 @@
                         </ol>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_wudg28rq">
+                    <p xml:id="auto_c3ewlj82">
                         Calculate the area of each of the two cutouts.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_mifoiet3">
+                    <p xml:id="auto_gilrudq5">
                         Work out the total area of all the cutouts. What does the area represent?
 
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_t73k6tgz">
+                    <p xml:id="auto_4o1hzod3">
                         Discuss how to calculate the surface area of an open cylinder and share your findings 
                         with other groups in your class.
                     </p>
@@ -374,58 +374,58 @@
             </ol>
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_brnwgmjf">
             <m>\textbf{Key Takeaway}</m>
         </p>
     
-    <p>
+    <p xml:id="auto_iq79hl8d">
         An open cylinder, is a cylinder where the top is open. It means that 
         you will only have one circle instade of two.
     </p>
-    <p>
+    <p xml:id="auto_l0rxv84f">
         Therefore, to calculate the surface area of the cylinder you add the area of the curved surface 
         and the circle.
     </p>
     
     
-    <p>
+    <p xml:id="auto_dupcqs8c">
         An open cylinder has a curved surface and one circular face.
     </p>
-    <p>
+    <p xml:id="auto_s76f5k5h">
         Therefore, 
     </p>
-    <p>
+    <p xml:id="auto_pr658gnv">
         <md>
             <mrow>\textbf{Surface area of an open cylinder } = \amp \pi r^2 +2 \pi rh </mrow>
             <mrow>= \amp  \pi r (r+2h) </mrow>
         </md>
     </p>
     
-    <example>
+    <example xml:id="auto_qc8gr9ic">
         <statement>
-            <p>
+            <p xml:id="auto_iphq3wwt">
                 An open cylindrical cotainer has a height of <m>12\,\text{cm}</m> and a diameter of <m>2\,\text{cm}</m>. What is the surface area of the outer 
                 surfaces of the container? (<m>\, \pi = 3.142</m>)
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_0fpneznh">
                 You are given the height and diameter of the container to be <m>h=12\,\text{cm} \, \text{and} \, d=2\,\text{cm}</m>
             </p>
-            <p>
+            <p xml:id="auto_z83i52io">
                 You first identify the radius of the container that is,
             </p>
-            <p>
+            <p xml:id="auto_3alixm3b">
                 <md>
                     <mrow> r=\amp \frac{2}{2} </mrow>
                     <mrow> =\amp 1 \,\text{cm}</mrow>
                    
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_hx5p5p6l">
                 Therefore,
             </p>
-            <p>
+            <p xml:id="auto_te7u4vh4">
                 <md>
                     <mrow> \text{surface area}=\amp \pi r (r+2h)</mrow>
                     <mrow> =\amp 3.142 1(1+2 \times 12) </mrow>
@@ -434,37 +434,37 @@
                     <mrow>= \amp 78.55\, \text{cm}^2</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_a4omj9mb">
                 Therefore, surface area of the outer container is <m>= 78.55\,\text{m^}2</m>.
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_77ogmgnu">
         <statement>
-            <p>
+            <p xml:id="auto_9jy9ikdo">
                 Ekadeli filled an open cylindrical bucket with water. The internal diameter of the bucket was <m>32.4 \,\text{cm}</m> 
                 and the internal height was <m>35 \,\text{cm}</m>. Calculate the area of the bucket that was in contact with the water. 
                 Write the answer correct to <m>\textbf{1 decimal place}</m>. (<m>\textbf{Use} \, \pi =\frac{22}{7}</m>)
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_ibh2e93d">
                 The open cylindrical bucket has a diameter and height of <m>d=32.4\,\text{cm} \quad \text{and} \quad h=35\,\text{cm}</m>.
             </p>
-            <p>
+            <p xml:id="auto_memb820c">
                 You first calculate the radius of the cylindrical bucket which is,
             </p>
-            <p>
+            <p xml:id="auto_pix1hqsc">
                 <md>
                     <mrow> r=\amp \frac{d}{2} </mrow>
                     <mrow>= \amp  \frac{32.4}{2}</mrow>
                     <mrow> =\amp 16.2 \,\text{cm}</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_jurrhoyb">
                 Therefore,
             </p>
-            <p>
+            <p xml:id="auto_ajgcgsx3">
                 <md>
                     <mrow>\text{Surface area} =\amp \pi r (r+2h) </mrow>
                     <mrow>= \amp \frac{22}{7} \times 16.2 \,\text{cm} \times (16.2\,\text{cm}+2\times 35\,\text{cm}) </mrow>
@@ -473,35 +473,35 @@
                     <mrow> =\amp 4388.81142857\,\text{cm}^2 </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_z4kqw3u9">
                 The surface area <m>= 4388.8\,\text{cm}^2</m>
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_ha8rb7vu">
         <statement>
-            <p>
+            <p xml:id="auto_qmjp2e74">
                 The surface area of an open jar is <m>594\,\text{cm}^2</m>. The radius of the jar is <m>7\,\text{cm}</m>. 
                 calculate the height of the jar. (<m>\textbf{Use} \, \pi =3.142</m>).
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_w5nf11us">
                 You are given,
             </p>
-            <p>
+            <p xml:id="auto_dlkjw4zp">
                 <m>\textbf{Surface are}=594\,\text{cm}^2</m>
             </p>
-            <p>
+            <p xml:id="auto_f7ho2oco">
                 <m>r=7\,cm</m>
             </p>
-            <p>
+            <p xml:id="auto_km0hpoc5">
                 <m>h=</m>?
             </p>
-            <p>
+            <p xml:id="auto_8wbounm2">
                 To find the height of the jar we substitute the above values in the formula below.
             </p>
-            <p>
+            <p xml:id="auto_hekigu5r">
                 <md>
                     <mrow> \text{Surface area}=\amp \pi r (r+2h) </mrow>
                     <mrow> 594\,\text{cm}^2=\amp \frac{22}{7} \times 7\,\text{cm} (7\,\text{cm} +2\times h)</mrow>
@@ -512,16 +512,16 @@
                     <mrow>h= \amp 10 \,\text{cm} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_qgf65gt3">
                 The height of the jar <m>= 10 \,\text{cm  }</m>
             </p>
         </solution>
     </example>
-    <p>
+    <p xml:id="auto_yb5pqpsa">
         <m>\textbf{Extended Exercise}</m>
     </p>
     <sidebyside>
-        <p>
+        <p xml:id="auto_ar3xxhh7">
            The figure alongside shows the roof of a motorbike shade. The roof is painted 
            on the outer curved surface and the two semi-circle faces. Calculate the surface area of the part of roof that is painted. 
         </p>
@@ -553,9 +553,9 @@
         </latex-image>
         </image>
     </sidebyside>
-        <example>
+        <example xml:id="auto_k3few7kw">
             <statement>
-                <p>
+                <p xml:id="auto_fe4m8w7t">
                     The cylinder below has a radius of 4 cm and a height of 10 cm. Use <m>\pi = 3.142</m>
                 </p>
                  <image width="45%">
@@ -578,7 +578,7 @@
         \end{tikzpicture}
      </latex-image>
     </image>
-                <p>
+                <p xml:id="auto_9qdh3l0x">
                     <md>
                         <mrow> V =\amp \text{Base Area }\times h  </mrow>
                         <mrow> V = \amp \pi r^2 \times h</mrow>
@@ -588,14 +588,14 @@
                 </p>
             </statement>
         </example> 
-        <example>
+        <example xml:id="auto_aoxcntgj">
             <statement>
-                <p>
+                <p xml:id="auto_sdul0s2q">
                     A pipe has a radius of 3 cm and a height of 15 cm. Find the volume of the pipe.
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_z1ns84bu">
                     <md>
                         <mrow> V =\amp \text{Base Area} \times h </mrow>
                         <mrow> V = \amp \pi r^2 \times h</mrow>
@@ -605,15 +605,15 @@
                 </p>
             </solution>
         </example>
-        <example>
+        <example xml:id="auto_tio8l84z">
             <statement>
-                <p>
+                <p xml:id="auto_cblpd42j">
                     Mueni's water tank has a radius of 7 m and a height of 20 m. Find the capacity of the water tank in litres.
                 </p>
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_9plp67z4">
                  <md>
                         <mrow> V =\amp \text{Base Area} \times h  </mrow>
                         <mrow> V = \amp \pi r^2 \times h</mrow>
@@ -621,7 +621,7 @@
                         <mrow> = \amp 3080\, \text{m}^3</mrow>
                     </md>   
                 </p>
-                <p>
+                <p xml:id="auto_4zu9z57g">
                     To convert from <m>m^3 </m> to litres we multiply by <m>1000 \, \text{m}^3</m>
                     <md>
                         <mrow> 1 \text{litre} = \amp 1000\, \text{m}^3 </mrow>
@@ -629,15 +629,15 @@
                         <mrow> = \amp 3,080,000 \, \text{ litres}</mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_faz2e95s">
                     
                 </p>
             </solution>
         </example> 
-        <p>
+        <p xml:id="auto_lb4s4hs4">
             <m>\textbf{Exercise}</m>
         </p>
-        <p>
+        <p xml:id="auto_ke16751t">
             1. A cylinder has a volume of 1,570 cm³ and a diameter of 30 cm.
           Find its height.Use (<m>\pi = 3.14</m>)
         </p>
@@ -686,7 +686,7 @@
             
                 
             </image>
-        <p>
+        <p xml:id="auto_zrhf6o7e">
             2. Alongside is a cross-sectional view of an open cylinder that has a radius of 7 cm and a height of 10 cm.
            Find its volume.
         </p>
@@ -735,15 +735,15 @@
             
                 
             </image>
-        <p>
+        <p xml:id="auto_37lpldaf">
           3. A hollow cylindrical pipe has an outer radius of 8 cm, an inner radius of 6 cm, and a length of 100 cm.
           Find the volume of material used to make the pipe.  
         </p>
-        <p>
+        <p xml:id="auto_d536sn2z">
             4. A cylindrical water tank has a radius of 2 m and a height of 5 m.
            How many liters of water can it hold when full?
         </p>
-        <p>
+        <p xml:id="auto_u3p2ohs2">
             5. If the radius of a cylinder is doubled while keeping the height the same, by what factor does the volume increase?
         </p>
 

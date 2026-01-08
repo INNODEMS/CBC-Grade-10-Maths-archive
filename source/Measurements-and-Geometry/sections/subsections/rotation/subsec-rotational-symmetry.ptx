@@ -1,7 +1,7 @@
 <subsection xml:id="subsec-rotational-symmetry">
     <title>Rotational Symmetry</title>
-    <!-- <introduction>
-    <p>
+    <!-- <introduction xml:id="auto_q1krox48">
+    <p xml:id="auto_sietnelq">
     <term>Rotational symmetry</term> refers to the property of an object where it can be rotated (turned) around a central point and
      still look the same. In other words, if you spin the shape around its center, 
     it matches its original position multiple times in a full <m>360^\circ</m> rotation.
@@ -10,32 +10,32 @@
 
   <subsubsection xml:id="subsubsec-determining-the-order-of-rotational-symmetry-of-plane-figures">
     <title>Determining the Order of Rotational Symmetry of Plane Figures</title>
-    <activity>
-    <p>
+    <activity xml:id="auto_g9q6y9te">
+    <p xml:id="auto_bc95jv7n">
         <term>Work in groups</term>
     </p>
-    <p>
+    <p xml:id="auto_i733i730">
       <term>Materials</term>
     </p>
-    <p>
-      <ul>
-        <li>
-          <p>
+    <p xml:id="auto_hqxj8l1v">
+      <ul xml:id="auto_ylr4c988">
+        <li xml:id="auto_5c9uackg">
+          <p xml:id="auto_si1z52hj">
             A printed copy of the figure.
           </p>
         </li>
-        <li>
-          <p>
+        <li xml:id="auto_tk07o8km">
+          <p xml:id="auto_yrhti1j0">
             Pencils, push pin. 
           </p>
         </li>
-        <li>
-          <p>
+        <li xml:id="auto_ay10xn9i">
+          <p xml:id="auto_7subprd4">
             Constuction paper.
           </p>
         </li>
-        <li>
-          <p>
+        <li xml:id="auto_ba0c2alh">
+          <p xml:id="auto_bsy42ieg">
             Pair of scissors.
           </p>
         </li>
@@ -52,48 +52,48 @@
           \end{tikzpicture}
         </latex-image>
       </image>
-    <p>
+    <p xml:id="auto_ywhtki00">
       <term>Instructions</term>
     </p>
-    <p>
-      <ul>
-        <li>
-          <p>
+    <p xml:id="auto_t9adgys8">
+      <ul xml:id="auto_vj2fcqmc">
+        <li xml:id="auto_vymmgtzf">
+          <p xml:id="auto_13idr60e">
              On a construction paper, trace and cut the figure above. 
           </p>
         </li>
-        <li>
-          <p>
+        <li xml:id="auto_m0o8hopw">
+          <p xml:id="auto_pwvn3mw8">
             Place the tracing on top the printed copy and place a pin through their centre such that the tracing can rotate.
           </p>
         </li>
-        <li>
-          <p>
+        <li xml:id="auto_d57mj0q6">
+          <p xml:id="auto_mrtzqoi3">
             Manually rotate the tracing around the centre and note how many times the shape looks exactly the same in one full turn <m>(360^\circ).</m>
           </p>
         </li>
       </ul>
     </p>
-    <p>
+    <p xml:id="auto_n41jo00m">
       <term>Key Takeaway</term>
     </p>
-    <p>
+    <p xml:id="auto_8h33roqf">
       The number of times the tracing of the star fits onto the printed copy in one complete turn is <m>5 </m> times.
        This is called the <term>order of rotational symmetry,</term> that is, the number of times the figure fits onto itself in one complete turn <m>(360^\circ).</m>
     </p>
-    <p>
+    <p xml:id="auto_jx41pc29">
       When given a figure with the measure of the angle between the identical parts, the order of rotational symmetry can be computed as shown.
     </p>
-    <p>
+    <p xml:id="auto_ts3f9aiz">
       <me>
         \text{ Order of rotational symmetry} = \frac{360^\circ}{\text{angle between the identical parts}}
       </me>
     </p>
   </activity>
 
-  <example>
+  <example xml:id="auto_1lvk98yl">
     <statement>
-      <p>
+      <p xml:id="auto_fwzd7jta">
         Find the order of rotational symmetry in the figure below.
       </p>
       <image width="50%">
@@ -117,17 +117,17 @@
       </image>
     </statement>
     <solution>
-      <p>
+      <p xml:id="auto_54w2odx3">
         <me>
         \text{ Order of rotational symmetry} = \frac{360^\circ}{\text{angle between the identical parts}}
       </me>
       </p>
-      <p>
+      <p xml:id="auto_j4tlrhlh">
         <me>
         \text{ Order of rotational symmetry} = \frac{360^\circ}{45^\circ}
       </me>
       </p>
-      <p>
+      <p xml:id="auto_649b70xi">
         <me>
         \text{ Order of rotational symmetry} = 8
       </me>
@@ -137,9 +137,9 @@
   </example>
 
   <exercises xml:id="exercises-determining-the-order-of-rotational-symmetry-of-plane-figures">
-    <exercise>
+    <exercise xml:id="auto_i30gzh8k">
       <statement>
-        <p>
+        <p xml:id="auto_mhdt9bng">
           State the order of symmetry in the figures below.
         </p>
         <sidebyside>
@@ -212,9 +212,9 @@
       </statement>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_rtw7wkkh">
       <statement>
-        <p>
+        <p xml:id="auto_8l5ip138">
           Find the order of rotational symmetry in the letters of the alphabet.
         </p>
       </statement>
@@ -225,55 +225,55 @@
 
   <subsubsection xml:id="subsubsec-determining-the-axis-of-rotation-and-order-of-rotational-symmetry-in-solids">
     <title>Determining the Axis of Rotation and Order of Rotational Symmetry in Solids</title>
-    <activity>
+    <activity xml:id="auto_ysp9ezcg">
       <statement>
-        <p>
+        <p xml:id="auto_y7cvx0y2">
           Here is an activity to explore on axis of rotation of a box (cuboid).
         </p>
-        <p>
+        <p xml:id="auto_3ri1qv0k">
           <term>Materials</term>
         </p>
-        <p>
-          <ul>
-            <li>
-              <p>
+        <p xml:id="auto_9eirlg3r">
+          <ul xml:id="auto_61smgxy9">
+            <li xml:id="auto_44ccx8nf">
+              <p xml:id="auto_ig65qmh3">
                 A cuboid shaped box
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_f0wuzedd">
+              <p xml:id="auto_zfb8931b">
                 Three strings
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_38a5iw4f">
+              <p xml:id="auto_6qxud1lk">
                 Pins, ruler and pencil
               </p>
             </li>
           </ul>
         </p>
-        <p>
+        <p xml:id="auto_p69md9gq">
           <term>Instructions</term>
         </p>
-        <p>
-          <ul>
-            <li>
-              <p>
+        <p xml:id="auto_zhqjt7t9">
+          <ul xml:id="auto_ims4fxaf">
+            <li xml:id="auto_1e752qz7">
+              <p xml:id="auto_84nlbvk7">
                 Measure and note down the cuboid’s dimensions (length, width, height).
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_fj8dy22c">
+              <p xml:id="auto_bkv7hnoe">
                 Mark the centre of box on each face using a pencil and make holes using pins through the centres. 
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_w7uslw7c">
+              <p xml:id="auto_dtvxtzyk">
                 Put the strings through the holes such that they appear as shown.
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_vps394f8">
+              <p xml:id="auto_avqabcxg">
                 Suspend the cuboid and spin it around each of the strings and observe the alignment of the cuboid.
                  Does the box appear to be the same as you rotate?
               </p>
@@ -303,18 +303,18 @@
       </statement>
     </activity>
 
-    <p>
+    <p xml:id="auto_7mmqmzqs">
       <term>Key Takeaway</term>
     </p>
-    <p>
-      <ul>
-        <li>
-          <p>
+    <p xml:id="auto_5y13kifv">
+      <ul xml:id="auto_npumea9a">
+        <li xml:id="auto_y8db22ya">
+          <p xml:id="auto_uyitvzhj">
             A solid has rotational symmetry if it can be rotated about a fixed straight line and still appears to be the same.
           </p>
         </li>
-        <li>
-          <p>
+        <li xml:id="auto_zj7v1nhv">
+          <p xml:id="auto_l2n2xhz8">
             The straight line around which the object is rotated is called <term>axis of rotation.</term>
              In the activity, the strings represents the axes of rotational symmetry for the cuboid.
           </p>
@@ -322,17 +322,17 @@
       </ul>
     </p>
 
-    <example>
+    <example xml:id="auto_3pq8pckq">
       <statement>
-        <p>
+        <p xml:id="auto_95f0u748">
           Find the axes of rotation for a triangular pyramid whose cross-section is an equilateral triangle.
         </p>
       </statement>
       <solution>
-      <p>
+      <p xml:id="auto_dqfxy9oq">
         The figure below shows a triangular prism whose cross-section is an equialteral triangle.
       </p>
-      <p>
+      <p xml:id="auto_ocgnmzc0">
         The axis of rotation passes through the traingular face. Therefore, the order of rotation through this axis is <m>3.</m>
       </p>
       <image width="50%">
@@ -369,7 +369,7 @@
         </latex-image>
       </image>
 
-      <p>
+      <p xml:id="auto_3fj5br1u">
         The prism also has other <m>3</m> axes of rotation  with each axis having <m>2</m> orders of rotational symmetry as shown in the figure below:
       </p>
 
@@ -389,14 +389,14 @@
       </solution>
     </example>
 
-    <example>
+    <example xml:id="auto_mqammm9g">
       <statement>
-        <p>
+        <p xml:id="auto_ptgttafb">
           Find the axis of rotation of a cone. What is the order of rotational symmetry?
         </p>
       </statement>
       <solution>
-        <p>
+        <p xml:id="auto_n2kfp2mi">
            A cone has one axis of rotation with infinite numbers of order of rotational symmetry since its base is circular.
         </p>
         <image width="50%">
@@ -420,9 +420,9 @@
       </solution>
     </example>
       <exercises xml:id="exercises-subsubsec-determining-the-axis-of-rotation-and-order-of-rotational-symmetry-in-solids">
-        <exercise>
+        <exercise xml:id="auto_bynkzfj6">
         <statement>
-          <p>
+          <p xml:id="auto_xeqwy8pe">
             Find the other  axes of rotation and order of rotational symmetry of the regular tetrehedron given one of the axes from
              <m>A</m> and passing at the center of the face <m>BDC.</m>.
           </p>
@@ -467,20 +467,20 @@
         </image>
         </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_lvcq71rk">
           <statement>
-            <p> 
+            <p xml:id="auto_ltno350f"> 
               Find the axes of rotation and order of rotational symmetry of a triangular base pyramid whose base is:
             </p>
-            <p>
-              <ul>
-                <li>
-                  <p>
+            <p xml:id="auto_f7mn2fev">
+              <ul xml:id="auto_eehpah39">
+                <li xml:id="auto_qqtwv63h">
+                  <p xml:id="auto_1voisitt">
                     Scalene triangle
                   </p>
                 </li>
-                <li>
-                  <p>
+                <li xml:id="auto_59qd42bi">
+                  <p xml:id="auto_b6ym9baq">
                     Isosceles triangle
                   </p>
                 </li>

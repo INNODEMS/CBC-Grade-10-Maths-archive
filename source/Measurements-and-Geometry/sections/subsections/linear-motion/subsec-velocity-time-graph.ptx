@@ -1,131 +1,131 @@
 <subsection xml:id="subsec-velocity-time-graph">
     <title>Velocity Time Graph</title>
-    <activity>
-        <p>
+    <activity xml:id="auto_gang2yjm">
+        <p xml:id="auto_o5aw30qy">
             <m>\textbf{Work in groups}</m>
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_brinblt5">
+            <ol xml:id="auto_fzsplctw">
+                <li xml:id="auto_27tbsg2h">
+                    <p xml:id="auto_g6xl4vs6">
                         A train moving at <m>40 \text{ m/s}</m> along a North-South railway track passes through a station R at <m>5:30 \textbf{ PM}</m>. The train is decelerating at <m>4 \textbf{ m/s²}</m> northward.
                     </p>
-                    <p>
+                    <p xml:id="auto_1pjpllrk">
                         Find the velocity of the train:
                     </p>
-                    <p>
-                        <ul>
-                            <li>
-                                <p>
+                    <p xml:id="auto_em0pkrku">
+                        <ul xml:id="auto_mz1olpur">
+                            <li xml:id="auto_a9oggg20">
+                                <p xml:id="auto_39noyxc2">
                                     <m>3 \textbf{ seconds}</m>  after <m>5:30 \textbf{ PM}</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_o8gddfzv">
+                                <p xml:id="auto_i74h09ru">
                                     <m>6 \textbf{ seconds}</m>  after <m>5:30 \textbf{ PM}</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_dv5uj9gc">
+                                <p xml:id="auto_0btxs76w">
                                     <m>2 \textbf{ seconds}</m>  after <m>5:30 \textbf{ PM}</m>
                                 </p>
                             </li>
                         </ul>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_3pec3ovw">
+                    <p xml:id="auto_4k569tvs">
                         Determine the average velocity of the train:
                     </p>
-                    <p>
-                        <ul>
-                            <li>
-                                <p>
+                    <p xml:id="auto_6dl731m1">
+                        <ul xml:id="auto_5727ui07">
+                            <li xml:id="auto_1lq8hpmb">
+                                <p xml:id="auto_ik13tnrs">
                                     In the first <m>5 \textbf{ seconds}</m>  after <m>5:30 \textbf{ PM}</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_lnka6u45">
+                                <p xml:id="auto_cp6wfvur">
                                     In the first <m>10 \textbf{ seconds}</m>  after <m>5:30 \textbf{ PM}</m>
                                 </p>
                             </li>
                         </ul>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_8w54mmqu">
+                    <p xml:id="auto_bqoufdho">
                         Draw a velocity-time graph, find the distance of the train from R at <m>12</m> seconds past <m>5:30 \textbf{ PM}</m>
                     </p>
                 </li>
             </ol>
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_okiin3zi">
         <m>\textbf{Key Takeaway}</m>
     </p>
-    <p>
+    <p xml:id="auto_sc3690oo">
         <m>\textbf{A velocity-time graph}</m> is a graph that shows how an object's velocity (speed with direction) changes over time.
     </p>
-    <p>
+    <p xml:id="auto_s69jy8lv">
         A velocity-time graph displays velocity on the y-axis and time on the x-axis, where the slope indicates acceleration and the area under the graph represents displacement. 
     </p>
-    <p>
+    <p xml:id="auto_qcgh850z">
         A horizontal line signifies constant velocity, an upward slope indicates acceleration, a downward slope indicates deceleration, and a line at zero velocity means the object is stationary.
     </p>
-    <p>
+    <p xml:id="auto_x7751ha2">
         <m>\textbf{Acceleration}</m> is the rate of change of velocity of an object over time. It occurs when an object speeds up, slows down, or changes direction.
     </p>
     
-    <p>
+    <p xml:id="auto_xu451v6o">
         <md>
             <mrow>\textbf{Acceleration} = \amp \frac{\textbf{Change in velocity}}{\textbf{Corresponding change in time}}</mrow>
             <mrow>\textbf{a} = \amp \frac{\textbf{Δv}}{\textbf{Δt}}</mrow>
             <mrow>\textbf{a} = \amp \frac{\textbf{v - u}}{\textbf{t}}</mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_3pi0fx8k">
         Where;
     </p>
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_9lm21up0">
+        <ul xml:id="auto_feq8tvvc">
+            <li xml:id="auto_nl8br3j9">
+                <p xml:id="auto_a9vscv55">
                     <m>\textbf{a}</m> = Acceleration which is measured in <m>\textbf{m/s²}</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_69i2ludd">
+                <p xml:id="auto_g660hmte">
                     <m>\textbf{Δv}</m> = <m>\textbf{v - u}</m> = change in velocity which is measured in metres per second <m>\textbf{m/s}</m>
                 </p>
-                <p>
+                <p xml:id="auto_7ggbg3zx">
                     <m>\textbf{v}</m> is the final velocity and <m>\textbf{u}</m> is the initial velocity.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_p86g900q">
+                <p xml:id="auto_1scpk0p3">
                     <m>\textbf{Δt}</m> = <m>\textbf{t}</m> = time taken which is measured in seconds(s)
                 </p>
             </li>
         </ul>
     </p>
-    <p>
+    <p xml:id="auto_yt56nn78">
         <m>\textbf{Deceleration}</m> is negative acceleration, meaning the object is slowing down. It happens when the velocity decreases over time.
     </p>
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_5d4bf19i">
+        <ul xml:id="auto_kt3yqfif">
+            <li xml:id="auto_ot2owfu7">
+                <p xml:id="auto_vwmwp2gq">
                     In a velocity-time graph, deceleration appears as a downward-sloping line.
                 </p>
             </li>
         </ul>
     </p>
-    <example>
+    <example xml:id="auto_3jmolsiq">
         <statement>
-            <p>
+            <p xml:id="auto_5cs8hepb">
                 Given the table below
             </p>
-            <table>
+            <table xml:id="auto_zycg51e2">
                 <title></title>
                 <tabular left="medium" right="medium" top="medium" bottom="medium">
                     <row halign="center" header="yes">
@@ -152,12 +152,12 @@
                     </row>
                 </tabular>
             </table>
-            <p>
+            <p xml:id="auto_p1mvwnk0">
                 Draw the velocity-time graph to represent the data.
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_zsb5q2a7">
                 This is a velocity-time graph that shows Acceleration, Constant Speed, and Deceleration.
             </p>
             <image width="60%">
@@ -223,30 +223,30 @@
             </image>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_b3qcsljx">
         <statement>
-            <p>
+            <p xml:id="auto_rch27rk2">
                 A car starts from rest and accelerates to a velocity of <m>40 \textbf{ m/s}</m> in <m>10 \textbf{ seconds}</m> . It then maintains this velocity for <m>15 \textbf{ seconds}</m> before decelerating to rest, with the total time of motion being <m>45 \textbf{ seconds}</m>
             </p>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_4vay8vha">
+                <ol xml:id="auto_t87j99sp" marker="a)">
+                    <li xml:id="auto_5bp5kum2">
+                        <p xml:id="auto_u6nqtwik">
                             Draw the velocity-time graph to represent its motion.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_0qw6kfj0">
+                        <p xml:id="auto_9cwzgeaz">
                             Find the total distance covered.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_nnlobidv">
+                        <p xml:id="auto_zczs06ru">
                             Determine the average velocity.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_5twlbrbl">
+                        <p xml:id="auto_un1hw6lb">
                             Calculate the acceleration and deceleration.
                         </p>
                     </li>
@@ -254,10 +254,10 @@
             </p>
         </statement>
         <solution>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_3v3ykn1m">
+                <ol xml:id="auto_j38tnl66" marker="a)">
+                    <li xml:id="auto_o9hb8oyj">
+                        <p xml:id="auto_mtoub9w9">
                             The velocity-time graph;
                         </p>
                         <image width="60%">
@@ -307,17 +307,17 @@
                             </latex-image>
                         </image>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ntwapnn1">
+                        <p xml:id="auto_dwsyreyi">
                             The total distance is the area under the velocity-time graph, which consists of a trapezium.
                         </p>
-                        <p>
-                            <ul>
-                                <li>
-                                    <p>
+                        <p xml:id="auto_g4cak6li">
+                            <ul xml:id="auto_djfntkmv">
+                                <li xml:id="auto_lxgimm09">
+                                    <p xml:id="auto_apj0z1i4">
                                         Distance during acceleration (triangle).
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_l9phw986">
                                         <md>
                                             <mrow>\textbf{Area} = \amp \frac{1}{2}\times \textbf{ base}\times \textbf{ height}</mrow>
                                             <mrow> \amp \frac{1}{2} \times 10 \times 40</mrow>
@@ -325,11 +325,11 @@
                                         </md>
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_r1blqb2q">
+                                    <p xml:id="auto_qxeyccny">
                                         Distance during constant velocity (rectangle)
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_k2n0ah4m">
                                     <md>
                                         <mrow>\textbf{Area} = \textbf{base} \times \textbf{ height}\amp </mrow>
                                         <mrow> \amp 15 \times 40</mrow>
@@ -337,11 +337,11 @@
                                     </md>
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_pzf10z3r">
+                                    <p xml:id="auto_u58i53js">
                                         Distance during deceleration (triangle)
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_30an7lmw">
                                         <md>
                                             <mrow>\textbf{Area} = \amp \frac{1}{2}\times \textbf{ base}\times \textbf{ height}</mrow>
                                             <mrow> \amp 20 \times 40</mrow>
@@ -349,87 +349,87 @@
                                         </md>
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_fi23z678">
+                                    <p xml:id="auto_z7ugxbyt">
                                         Total distance:
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_fnm2ym21">
                                         <m>200+600+400</m> = <m>1200\textbf{ m}</m>
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_vc24uumn">
                                         Therefore, the total distance is <m>1200\textbf{ m}</m>
                                     </p>
                                 </li>
                             </ul>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_y05vtyr3">
+                        <p xml:id="auto_2yv10r23">
                             Average Velocity
                         </p>
-                        <p>
+                        <p xml:id="auto_5f4jza2z">
                             <md>
                                 <mrow>\textbf{Average velocity} = \amp \frac{\textbf{Total distance}}{\textbf{ Total time}}</mrow>
                                 <mrow> =  \amp \frac{1200}{45}</mrow>
                                 <mrow> \amp = 26.67\textbf{ m/s}</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_x3d68e26">
                             Therefore, the average velocity is <m>26.67\textbf{ m/s}</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_juw8ysix">
+                        <p xml:id="auto_nbypvyzr">
                             Acceleration and Deceleration
                         </p>
-                        <p>
+                        <p xml:id="auto_phj3359z">
                             Using the equation:
                         </p>
-                        <p>
+                        <p xml:id="auto_edsqq48i">
                             <md>
                                 <mrow>\textbf{a} = \amp \frac{\textbf{v - u}}{\textbf{t}}</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_3heheazx">
                             Where;
                         </p>
-                        <p>
+                        <p xml:id="auto_4b3pqsf8">
                             <m>\textbf{v}</m> = is the final velocity (<m>40 \textbf{ m/s}</m>, from the graph)
                         </p>
-                        <p>
+                        <p xml:id="auto_oyx9yxim">
                             <m>\textbf{u}</m> = is the initial velocity (<m>0 \textbf{ m/s}</m>)
                         </p>
-                        <p>
+                        <p xml:id="auto_6vqvlkxf">
                             <m>\textbf{t}</m> = is the time taken during acceleration (<m>10 \textbf{ seconds}</m>).
                         </p>
-                        <p>
+                        <p xml:id="auto_kk5i53mk">
                             <md>
                                 <mrow> \amp \frac{40 - 0}{10}</mrow>
                                 <mrow>= \amp 4\textbf{ m/s²}</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_gs3f3e7z">
                             Therefore, acceleration is <m>4\textbf{ m/s²}</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_q6rffkn1">
                             Under deceleration;
                         </p>
-                        <p>
+                        <p xml:id="auto_nkcuooht">
                             <m>\textbf{v}</m> is the final velocity (<m>0 \textbf{ m/s}</m>, since the car comes to rest),
                         </p>
-                        <p>
+                        <p xml:id="auto_9tyf1pj7">
                             <m>\textbf{u}</m> is the initial velocity (<m>40 \textbf{ m/s}</m>, from the graph)
                         </p>
-                        <p>
+                        <p xml:id="auto_lrulg3ot">
                             <m>\textbf{t}</m> is the time taken during deceleration (<m>10 \textbf{ seconds}</m>).
                         </p>
-                        <p>
+                        <p xml:id="auto_ctk1cbv3">
                             <md>
                                 <mrow> \amp \frac{0 - 40}{10}</mrow>
                                 <mrow>= \amp -4\textbf{ m/s²}</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_gvxrgikf">
                             Therefore, the object is decelerating at  <m> 4\textbf{ m/s²}</m>
                         </p>
                     </li>
@@ -439,12 +439,12 @@
         </solution>
     </example>
     <exercises xml:id="exercises-velocity-time-graph">
-        <exercise>
+        <exercise xml:id="auto_oatww0y4">
             <statement>
-                <p>
+                <p xml:id="auto_djphkxqx">
                     Given the table below
                 </p>
-                <table>
+                <table xml:id="auto_cclzi11q">
                 <title></title>
                 <tabular left="medium" right="medium" top="medium" bottom="medium">
                     <row halign="center" header="yes">
@@ -471,20 +471,20 @@
                     </row>
                 </tabular>
                 </table>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_fauy005n">
+                    <ol xml:id="auto_9o139fbt" marker="a)">
+                        <li xml:id="auto_iluik27a">
+                            <p xml:id="auto_a16im4u0">
                                 Draw the velocity time graph to represent the data
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_m0jttejw">
+                            <p xml:id="auto_fvy743bu">
                                 Use the graph to describe the motion of the vehicle. Is the velocity constant, increasing, or decreasing? Explain your answer.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_6ffmcxg6">
+                            <p xml:id="auto_23stwxxg">
                                 Calculate the average velocity of the vehicle between <m>\textbf{t}</m> = <m>0 \textbf{ s}</m> and <m>\textbf{t}</m> = <m>3 \textbf{ s}</m>
                             </p>
                         </li>
@@ -492,30 +492,30 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_njf8ekyh">
             <statement>
-                <p>
+                <p xml:id="auto_3u34k95l">
                     A motorcycle starts from rest and accelerates uniformly to a speed of <m>30 \textbf{ m/s}</m> in <m>8 \textbf{ seconds}</m>. It then continues at this speed for <m>12 \textbf{ seconds}</m> before decelerating uniformly to rest over <m>10 \textbf{ seconds}</m>. The total time of motion is <m>30 \textbf{ seconds}</m>
                 </p>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_zg5oj2ut">
+                    <ol xml:id="auto_ltagcv75" marker="a)">
+                        <li xml:id="auto_f9waitpy">
+                            <p xml:id="auto_pjm057uy">
                                Draw the velocity-time graph to represent its motion. 
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_do743t3y">
+                            <p xml:id="auto_wnoxmenc">
                                 Find the total distance covered.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_nayd11bv">
+                            <p xml:id="auto_vl45wdbe">
                                 Determine the average velocity.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_47c6io4w">
+                            <p xml:id="auto_46dji53a">
                                 Calculate the acceleration and deceleration.
                             </p>
                         </li>
@@ -523,32 +523,32 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_h0nw3eok">
             <statement>
-                <p>
+                <p xml:id="auto_g8y12zia">
                     After takeoff, an airplane reaches a cruising speed of <m>250 \textbf{ m/s}</m> and maintains it for <m>30 \textbf{ minutes}</m>. Draw a velocity-time graph representing the motion of the airplane from <m>\textbf{t}</m> = <m>0</m> to <m>\textbf{t}</m> = <m>1800 \textbf{ seconds}</m>.
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_8e9k4x9g">
             <statement>
-                <p>
+                <p xml:id="auto_rby2ks37">
                     A cyclist starts at <m>5 \textbf{ m/s}</m> and increases speed to <m>20 \textbf{ m/s}</m> in <m>15 \textbf{ sconds}</m>.
                 </p>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_484nrbdr">
+                    <ol xml:id="auto_9xrad930" marker="a)">
+                        <li xml:id="auto_euo3hc48">
+                            <p xml:id="auto_9cxhqyjj">
                                 Draw the Velocity-Time Graph.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_8djux79x">
+                            <p xml:id="auto_hspwup8b">
                                 Calculate the acceleration of the cyclist.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_5wpeuqhu">
+                            <p xml:id="auto_1m03i1pi">
                                 What type of motion is represented by the velocity-time graph you drew?
                             </p>
                         </li>

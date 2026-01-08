@@ -1,17 +1,17 @@
 <subsection xml:id="subsec-position-vector">
     <title>Position Vectors</title>
-    <activity>
-        <introduction>
-            <p>
+    <activity xml:id="auto_zl7tvs7o">
+        <introduction xml:id="auto_rnina0ex">
+            <p xml:id="auto_jp25fgjl">
                 <alert>Work in groups</alert>
             </p>
-            <p>
+            <p xml:id="auto_xn8nclny">
                 <alert>What you require: </alert> Graph paper
             </p>
         </introduction>
-        <task>
+        <task xml:id="auto_jvnfqu7v">
             <statement>
-                <p>
+                <p xml:id="auto_v6tuhuhm">
                     Draw the <m>x</m> and <m>y</m> axis on the graph paper as shown below.
                 </p>
                 <image width="50%">
@@ -44,63 +44,63 @@
                 </image>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_i3rqupog">
             <statement>
-                <p>
+                <p xml:id="auto_d2zhzwsg">
                     Plot the following points <m>A(1,1),B(3,5),C(2,1),D(4,-3) </m> on the graph.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_2oe57gcp">
             <statement>
-                <p>
+                <p xml:id="auto_sdyk64nn">
                     Draw a directed line from <m>A</m> to <m>B</m> to represent <m>\overrightarrow{AB}</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_7ndjk8f8">
             <statement>
-                <p>
+                <p xml:id="auto_y30m1342">
                     Draw another directed line from <m>D</m> to <m>C</m> to represent <m>\overrightarrow{CD}</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_1ey11xw8">
             <statement>
-                <p>
+                <p xml:id="auto_k3q3i1qo">
                      Determine the position vector of <m>B</m> relative to point <m>A</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_a9gajzxt">
             <statement>
-                <p>
+                <p xml:id="auto_7gan9uxc">
                     Determine the position vector of <m>C</m> relative to point <m>D</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_d93z1xp4">
             <statement>
-                <p>
+                <p xml:id="auto_1k8pombx">
                     Discuss and share your findings with the rest of the class.
                 </p>
             </statement>
         </task>
     </activity>
-    <p>
+    <p xml:id="auto_g21fy9ck">
         <m>\textbf{Key Takeaway}</m>
     </p>
-    <p>
+    <p xml:id="auto_od6eislh">
         In <xref ref="illustration-position-vector-1"/> below, points <m>A(2,3)</m> and 
         <m>B(5,1)</m> are located in the plane relative to origin point O in the plane.
     </p>
-    <p>
+    <p xml:id="auto_frmg6wvy">
         The position vector of <m>A</m> is <m>\textbf{OA} = \begin{pmatrix} 2 - 0 \\ 3 - 0 \end{pmatrix} = \binom{2}{3}</m>
     </p>
-    <p>
+    <p xml:id="auto_9i5w32bf">
         The position vector of <m>B</m> is <m>\textbf{OB} = \begin{pmatrix} 5 - 0 \\ 1 - 0 \end{pmatrix} = \binom{5}{1}</m>
     </p>
-    <p>
+    <p xml:id="auto_m86loh58">
         Similarly, for point <m>A</m> in the plane its position vector <m>\textbf{OA}</m>
         is denoted by <m>\mathbf{a}</m>. Also for point <m>B</m> in the plane it's position vector 
         <m>\textbf{OB}</m> is denoted by <m>\mathbf{b}</m>.
@@ -155,9 +155,9 @@
             </latex-image>
         </image>
     </figure>
-    <example>
+    <example xml:id="auto_ygj36juz">
         <statement>
-            <p>
+            <p xml:id="auto_0loa34ar">
                 Find the position vector of <m>A</m> and <m>B</m>.
             </p>
             <image width="80%">
@@ -207,57 +207,57 @@
             </image>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_ck02ixel">
                 
             </p>
-            <p>
+            <p xml:id="auto_w2uhx6k6">
                 The position vector of A is <m>\textbf{OA } = \begin{pmatrix} 6 - 0 \\ -2 - 0\end{pmatrix} = \begin{pmatrix} 6  \\ -2 \end{pmatrix}</m>
             </p>
-            <p>
+            <p xml:id="auto_tzu4d5bj">
                 Similarly the position vector of B is <m> \textbf{OB }= \begin{pmatrix} 4 - 0 \\ -4 - 0\end{pmatrix} = \begin{pmatrix} 4  \\ -4 \end{pmatrix}</m>
             </p>
         </solution>
     </example>
     <exercises xml:id="exercises-position-vector">
-        <exercise>
+        <exercise xml:id="auto_4skhmhhf">
             <statement>
-                <p>
+                <p xml:id="auto_x7ngwri8">
                     Draw the following position vector on a graph paper:
                 </p>
                 <sidebyside>
-                    <p>
+                    <p xml:id="auto_ntqocf23">
                         <m>a = \left( \begin{matrix} 10 \\ -2 \end{matrix}\right)</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_db4uwxe5">
                         <m>b = \left( \begin{matrix} 2 \\ 5 \end{matrix}\right)</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_v8hn8637">
                         <m>c = \left( \begin{matrix} -3 \\ 8 \end{matrix}\right)</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_33ip4tpa">
                         <m>d = \left( \begin{matrix} -11 \\ 6 \end{matrix}\right)</m>
                     </p>
                 </sidebyside>
                 <sidebyside>
-                    <p>
+                    <p xml:id="auto_6yrv8z7p">
                         <m>e = \left( \begin{matrix} 4 \\ 4 \end{matrix}\right)</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_3ghm5t8v">
                         <m>f = \left( \begin{matrix} -1 \\ 12 \end{matrix}\right)</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_ss5lpwf3">
                         <m>g = \left( \begin{matrix} 5 \\ 3 \end{matrix}\right)</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_g2zcvfi6">
                         <m>h = \left( \begin{matrix} 0 \\ 13 \end{matrix}\right)</m>
                     </p>
                     
                 </sidebyside>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_55eju4uh">
             <statement>
-                <p>
+                <p xml:id="auto_umyulqey">
                     Use <xref ref="example-pos-vect1"/> below to write the position vectors 
                     of points <m>M,E,D,A</m>.
                 </p>

@@ -1,22 +1,22 @@
 <subsection xml:id="subsec-trigonometric-ratios-of-special-angles" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Trigonometric ratios of Special Angles((30°, 45° and 60°))</title>
-    <!-- <introduction>
-        <p>
+    <!-- <introduction xml:id="auto_idqni19c">
+        <p xml:id="auto_kq6qihnz">
             Trigonometry helps us understand the relationship between the angles and sides of a right-angled triangle. 
             Some angles are special because their trigonometric values 
             are easy to remember and frequently used in math and science. These special angles are <m>30^\circ,\, 45^\circ, \,\text{and}\, 60^\circ</m>.
         </p>
-        <p>
+        <p xml:id="auto_qbhmil7h">
             As we discussed earlier, the trigonometric ratios still apply in this situation as; 
         </p>
-        <p>
+        <p xml:id="auto_fey2n85f">
             <md>
                 <mrow> sin\,\theta=\amp \frac{\text{Opposite}}{\text{ Hypotenuse}} </mrow>
                 <mrow>cos\,\theta =\amp \frac{\text{Adjacent }}{\text{Hypotenuse}}</mrow>
                 <mrow> tan\,\theta=\amp \frac{\text{Opposite}}{\text{Adjacent }}</mrow>
             </md>
         </p>
-        <p>
+        <p xml:id="auto_4egluj9i">
             The trigonometrical ratios of <m>30^\circ,\, 45^\circ, \,\text{and}\, 60^\circ</m> 
             can be deduced by the use of an
             isosceles right-angled triangle and an
@@ -27,23 +27,23 @@
 
     <subsubsection xml:id="subsubsec-Tangent-cosine-and-Sine-of-45">
         <title>Tangent, Cosine and Sine of 45°</title>
-        <p>
+        <p xml:id="auto_255hkgav">
             In this section you will use isosceles right-angle triangle to explore on how to find Tangent, Cosine and Sine of <m>45^\circ</m>
         </p>
-        <p>
+        <p xml:id="auto_jp2qdkul">
            An <term>isosceles triangle</term> is a triangle whose two sides and base angles are equal.
         </p>
-        <activity>
-            <p>
+        <activity xml:id="auto_mmexhwg5">
+            <p xml:id="auto_9lejcqle">
                 <m>\textbf{Work in groups}</m>
             </p>
-            <p>
+            <p xml:id="auto_ilsn7jsn">
                 <term>What you require:</term> A ruler, a piece of paper and a protractor.
             </p>
-            <p>
-                <ol>
-                    <li>
-                        <p>
+            <p xml:id="auto_v11ffq96">
+                <ol xml:id="auto_e300j5f0">
+                    <li xml:id="auto_9xov774m">
+                        <p xml:id="auto_lf0tq264">
                             Draw the isosceles right-angle triangle like the one below,(ensure that two sides are equal)
                         </p>
                         <image width="50%">
@@ -78,56 +78,56 @@
                            
                         </image>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ob4twiwj">
+                        <p xml:id="auto_sybts2t0">
                             Measure the angle that substend the Hypotenues and the adjacent that is <m>\theta</m>.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_7mprtc74">
+                        <p xml:id="auto_gncgwexi">
                             Measure the length <m>PQ \, \text{and}\, QR</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_kp1nxq6b">
                             What do you notice about <m>PQ \, \text{and}\, QR</m>
                         </p>
                         
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_n7rqmrkd">
+                        <p xml:id="auto_8qtf8kw5">
                             Find the following trigonometrc ratios:
                         </p>
-                        <p>
-                            <ol>
-                                <li>
-                                    <p>
+                        <p xml:id="auto_vfvkyuj7">
+                            <ol xml:id="auto_4ytdsp93">
+                                <li xml:id="auto_ahcgtfu6">
+                                    <p xml:id="auto_3f4rmr05">
                                         <m>tan \, \theta</m>
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_8oajpvpl">
+                                    <p xml:id="auto_wf2rb5ua">
                                         <m>cos \, \theta</m>
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_6s481usn">
+                                    <p xml:id="auto_4ts9v0al">
                                         <m>sin \, \theta</m>
                                     </p>
                                 </li>
                             </ol>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_i1g694fe">
+                        <p xml:id="auto_y59tt1vg">
                             Compare the value of <m>cos \, \theta \, \text{and} \,sin \, \theta </m>, How do they relate?
                         </p>
                     </li>
                 </ol>
             </p>
         </activity>
-        <p>
+        <p xml:id="auto_k374qjlc">
            <m>\textbf{Key Takeaway}</m> 
         </p>
-        <p>
+        <p xml:id="auto_47fmur5p">
             Look at the figure below;
         </p>
         <image width="50%">
@@ -160,11 +160,11 @@
             
         </image>
         
-        <p>
+        <p xml:id="auto_dfneplws">
             To find the tangent, cosine and sine of <m>45^\circ</m>, find first the length <m>PR</m>
             
         </p>
-        <p>
+        <p xml:id="auto_722ho9mu">
             <md>
                 <mrow> PR^2=\amp 1^2+1^2 </mrow>
                 <mrow>= \amp 1+1 </mrow>
@@ -172,10 +172,10 @@
                 <mrow> PR=\amp \sqrt{2}</mrow>
             </md>
         </p>
-        <p>
+        <p xml:id="auto_1t9hxs7m">
             Therefore,
         </p>
-        <p>
+        <p xml:id="auto_5s6cq4rr">
             <md>
                 <mrow> Sin\,45^\circ=\amp \frac{1}{\sqrt{2}} </mrow>
                 <mrow> Cos\,45^\circ=\amp \frac{1}{\sqrt{2}}</mrow>
@@ -184,21 +184,21 @@
         </p>
         
         <!-- STACK Questions -->
-        <exercise>
+        <exercise xml:id="auto_0g3tzy44">
             <title>Finding Trigonometric Ratios in a Right Angled Triangle (45°)</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_mouk7k7b">
+                <p xml:id="auto_ht2uxl7o">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="trig-ratios-45-degrees" source="stack/2-0-Measurement-Geometry/2-4-Trigonometry-1/2-4-3-Trigonometric-ratios-of-Special-Angles-30-45-and-60/2-4-3-1-Tangent-Cosine-and-Sine-of-45/Finding-Trigonometric-Ratios-in-a-Right-Angled-Triangle.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_3r7eke1c">
             <title>Determining the Length of a Divider Arm from Vertical Height</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_y1if8327">
+                <p xml:id="auto_nybkl9d1">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="divider-arm-length-45" source="stack/2-0-Measurement-Geometry/2-4-Trigonometry-1/2-4-3-Trigonometric-ratios-of-Special-Angles-30-45-and-60/2-4-3-1-Tangent-Cosine-and-Sine-of-45/Determining-the-Length-of-a-Divider-Arm-from-Vertical-Height.xml"/>
@@ -211,104 +211,104 @@
     
     <subsubsection xml:id="subsubsec-Tangent-cosine-and-Sine-of-30-60">
         <title>Tangent, Cosins and Sine of 30° and 60°</title>
-        <p>
+        <p xml:id="auto_ye44fvlt">
             In this section, you will be using equilateral triangle to find the Tangent, Cosine and Sine of <m>30^\circ \, \text{and}\, 60^\circ</m> .
         </p>
         
-        <p>
+        <p xml:id="auto_5730ce13">
             <term>Equilateral triangle</term> is a triangle whose sides and angles are equal.
 
         </p>
         
-        <p>
+        <p xml:id="auto_sfc5iqyq">
             <m>\textbf{Work at home}</m>
         </p>
 
-        <p>
+        <p xml:id="auto_7un8shj0">
             Use the same procidure above to identify the Tangent, Cosine and Sine of <m>30^\circ \, \text{and}\, 60^\circ</m> using equilateral triangle.
         </p>
-        <p>
+        <p xml:id="auto_lrzjzahh">
             Discuss your work with other learners in your class.
         </p>
 
-         <p>
+         <p xml:id="auto_9vruuwrv">
             <m>\textbf{Further activity}</m>
         </p>
-        <activity>
-            <p>
+        <activity xml:id="auto_slpv1vn8">
+            <p xml:id="auto_cmli5t95">
                 <m>\textbf{Work in groups}</m>
             </p>
-            <p>
+            <p xml:id="auto_sv6a28yu">
                 <term>What you require:</term> Ruler, pencil, protractor, graph paper.
             </p>
-            <p>
-                <ol>
-                    <li>
-                        <p>
+            <p xml:id="auto_xve42tkv">
+                <ol xml:id="auto_vpu9k7m1">
+                    <li xml:id="auto_kx17dziw">
+                        <p xml:id="auto_jjm4tcbf">
                             Drawing a  <m>45-45-90</m>:
                         </p>
-                        <p>
-                            <ol marker="(i)">
-                                <li>
-                                    <p>
+                        <p xml:id="auto_dunc2hu6">
+                            <ol xml:id="auto_cr26til4" marker="(i)">
+                                <li xml:id="auto_iepqkgij">
+                                    <p xml:id="auto_fm1gfz6t">
                                         Draw a square.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_x2htqr29">
+                                    <p xml:id="auto_ltpni64z">
                                         Draw a diagonal to make two triangles.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_ns0h59kf">
+                                    <p xml:id="auto_zpjyxp0f">
                                         Label angles (<m>45^\circ, \,45^\circ,\, 90^\circ</m>).
                                     </p>
                                 </li>
                             </ol>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_vxkev6kg">
+                        <p xml:id="auto_wj2pse6u">
                             Draw <m>30-60-90</m>:
                         </p>
-                        <p>
-                            <ol marker="(i)">
-                                <li>
-                                    <p>
+                        <p xml:id="auto_0hajci0e">
+                            <ol xml:id="auto_wgkhkn69" marker="(i)">
+                                <li xml:id="auto_1hatj4hv">
+                                    <p xml:id="auto_8aop3a4s">
                                         Draw an equilateral triangle.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_79708mmy">
+                                    <p xml:id="auto_7hziei7b">
                                         Draw a line from a corner to the middle of the opposite side.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_pvu62bjr">
+                                    <p xml:id="auto_4ena9gbk">
                                         Label angles (<m>30^\circ, \,60^\circ,\, 90^\circ</m>).
                                     </p>
                                 </li>
                             </ol>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_n3gd6hac">
+                        <p xml:id="auto_flpuqtqm">
                             Measure and Calculate:
                         </p>
-                        <p>
-                            <ul>
-                                <li>
-                                    <p>
+                        <p xml:id="auto_l2p1dwjg">
+                            <ul xml:id="auto_qfmzoav0">
+                                <li xml:id="auto_vz88zkib">
+                                    <p xml:id="auto_1oj0sk8k">
                                         Measure sides of each triangle.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_kkysgp01">
+                                    <p xml:id="auto_zhpdz1go">
                                         Calculate sin, cos, tan for <m>30^\circ, 45^\circ, 60^\circ</m> angles.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_8xek11iz">
+                                    <p xml:id="auto_bl06gezm">
                                         Record your results in the table below.
                                     </p>
 
@@ -358,8 +358,8 @@
                             </ul>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_xj9sjbsl">
+                        <p xml:id="auto_hr9805eu">
                             Discuss your result with other . What do you notice for the <m>\textbf{Special Angles}</m> (<m>30^\circ, 45^\circ, 60^\circ</m>)?
                         </p>
                     </li>
@@ -368,10 +368,10 @@
         </activity>
 
         
-        <p>
+        <p xml:id="auto_5ckenxkj">
             <m>\textbf{Essential concepts.}</m>
         </p>
-        <p>
+        <p xml:id="auto_ruk9m2rn">
             The figure below shows an equilateral triangle <m>ABC</m>. <m>AD</m> Is the perpendicular bisector of
             <m>BC</m>.
         </p>
@@ -426,45 +426,45 @@
         </latex-image>
             
         </image>
-        <p>
+        <p xml:id="auto_37f999g6">
             <term>Notice that;</term>
         </p>
-        <p>
+        <p xml:id="auto_9kwpyfti">
             length <m>AD</m> is given by,
         </p>
-        <p>
+        <p xml:id="auto_xxdmvdb0">
             <md>
                 <mrow> AD^2=\amp 2^2-1^2</mrow>
                 <mrow>= \amp 4-1</mrow>
                 <mrow>AD= \amp \sqrt{3} </mrow>
             </md>
         </p>
-        <p>
+        <p xml:id="auto_bnmb945d">
             Therefore, <m>sin\,30^\circ=\frac{1}{2},\quad cos\,30^\circ=\frac{\sqrt{3}}{2},\quad \text{and} \quad tan\,30^\circ=\frac{1}{\sqrt{3}}</m>
         </p>
-        <p>
+        <p xml:id="auto_0tje98k2">
             Similarly,
         </p>
-        <p>
+        <p xml:id="auto_0377lqsx">
             <m>sin\,60^\circ=\frac{\sqrt{3}}{2},\quad cos\,60^\circ=\frac{1}{2},\quad \text{and} \quad tan\,60^\circ=\sqrt{3}</m>
         </p>
-        <p>
+        <p xml:id="auto_v13hhamr">
             <term>Conclusion</term>
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_7ud631qb">
+            <ul xml:id="auto_mu5ekrao">
+                <li xml:id="auto_m4f1781p">
+                    <p xml:id="auto_l6y3o0ed">
                         Sin and Cos are just swapped between <m>30^\circ </m> and <m>60^\circ </m>.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_p1kb062j">
+                    <p xml:id="auto_0aw2p5o1">
                         Tan <m>30^\circ </m> is small while tan <m>60^\circ </m> is large.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_n1hrhb4g">
+                    <p xml:id="auto_vmtz6z5j">
                         <m>sin\,\theta \times sin \, \theta </m>, can be written as <m>sin^2\,\theta</m> 
                     </p>
                 </li>
@@ -472,25 +472,25 @@
         </p>
 
        
-        <example>
+        <example xml:id="auto_a38v0qod">
             <statement>
-                <p>
+                <p xml:id="auto_c9l5ayey">
                    Simplify the following without using tables or calculator. 
                 </p>
-                <p>
-                    <ol>
-                        <li>
-                            <p>
+                <p xml:id="auto_z9ue1dlz">
+                    <ol xml:id="auto_0k1394qp">
+                        <li xml:id="auto_zmm6nn5w">
+                            <p xml:id="auto_mz8h87ps">
                                 <m>sin \,30^\circ \, cos\,45^\circ</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_vroqxzi0">
+                            <p xml:id="auto_8mfxnl81">
                                 <m>8\,cos\,45^\circ\, sin\,45^\circ </m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_y7ra5sd8">
+                            <p xml:id="auto_8odqkct3">
                                 <m>sin\,60^\circ\, cos\,45^\circ +sin\,30^\circ\,tan\,45^\circ</m>
                             </p>
                         </li>
@@ -498,10 +498,10 @@
                 </p>
             </statement>
             <solution>
-                <p>
-                    <ol>
-                        <li>
-                            <p>
+                <p xml:id="auto_1czxyalc">
+                    <ol xml:id="auto_0kh4snqw">
+                        <li xml:id="auto_w27kjtq7">
+                            <p xml:id="auto_rrke2wxt">
                                 <md>
                                     <mrow>sin \,30^\circ \, cos\,45^\circ=  \amp \frac{1}{2} \times \frac{1}{\sqrt{2}} </mrow>
                                     <mrow> =\amp \frac{1}{2\sqrt{2}} </mrow>
@@ -509,8 +509,8 @@
                                 </md>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_4ac10l09">
+                            <p xml:id="auto_aiss4fjv">
                                 <md>
                                     <mrow> 8\,cos\,45^\circ\, sin\,45^\circ=\amp \left( 8\times \frac{1}{\sqrt{2}} \right) \times \frac{1}{\sqrt{2}}</mrow>
                                     <mrow> =\amp \frac{8}{\sqrt{2}} \times \frac{1}{\sqrt{2}} </mrow>
@@ -520,8 +520,8 @@
                                 </md>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_vm9o8fsc">
+                            <p xml:id="auto_x20uhz6d">
                                 <md>
                                     <mrow>sin\,60^\circ\, cos\,45^\circ +sin\,30^\circ\,tan\,45^\circ =\amp  \left(\frac{\sqrt{3}}{3} \times \frac{1}{\sqrt{2}}\right) +\left(\frac{1}{2} \times 1 \right)</mrow>
                                     <mrow>= \amp \frac{\sqrt{3}}{2\sqrt{2}} + \frac{1}{2} </mrow>
@@ -534,22 +534,22 @@
                 </p>
             </solution>
         </example>
-        <example>
+        <example xml:id="auto_qfpaqexn">
             <statement>
-                <p>
+                <p xml:id="auto_j0tg2kem">
                     The angle at the vertex of a cone is
                     <m>90^\circ</m>. If the slant height is <m>3\sqrt{2\,cm}</m>. Find
                     without using tables:
                 </p>
-                <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_u3yijeud">
+                    <ol xml:id="auto_8qgaf57j" marker="(a)">
+                        <li xml:id="auto_jjysewqy">
+                            <p xml:id="auto_pk8t2rjd">
                                 The diameter of the cone
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_9eexugqj">
+                            <p xml:id="auto_gs32xa44">
                                 The height of the cone.
                             </p>
                         </li>
@@ -557,7 +557,7 @@
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_qjgjhvw9">
                     Since the vertex angle is <m>90^\circ</m>, the cone can be thought of as half of a right circular cone, meaning that the base of 
                     the cone forms the hypotenuse of a right-angled triangle.
                 </p>
@@ -598,45 +598,45 @@
                     
                     
                 </image>
-                <p>
+                <p xml:id="auto_cl95t7sm">
                     Let:
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_mhelx129">
+                    <ul xml:id="auto_hnkv8p2w">
+                        <li xml:id="auto_8ktvrj4x">
+                            <p xml:id="auto_4tz8q477">
                                 <m>r</m> be the radius of the base,
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_6h8ptfgf">
+                            <p xml:id="auto_wa4ltnzu">
                                 <m>h</m> be the height of the cone,
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_cil3b9ri">
+                            <p xml:id="auto_ng7dcwbw">
                                 <m>l=3\sqrt{2\,cm}</m> be the slant height (hypotenuse of the right-angled triangle).
                             </p>
                         </li>
                     </ul>
                 </p>
-                <p>
+                <p xml:id="auto_hbnscmag">
                     Since the triangle formed is a right-angled isosceles triangle 
                     (because of the <m>90^\circ</m> vertex angle), we can say:
                 </p>
-                <p>
+                <p xml:id="auto_qtv1q1r0">
                     <m>r=h</m>
                 </p>
-                <p>
+                <p xml:id="auto_c45rhjg0">
                     Since the right-angled triangle has radius <m>r</m> and height <m>h</m>, we use:
                 </p>
-                <p>
+                <p xml:id="auto_rntzlw4x">
                     <m>r^2=h^2=l^2</m>
                 </p>
-                <p>
+                <p xml:id="auto_x5hdp6vy">
                     Since <m>r=h</m>, we substitute:
                 </p>
-                <p>
+                <p xml:id="auto_yeasakcb">
                     <md>
                         <mrow> r^2+r^2=\amp \left(3\sqrt{2}\right) </mrow>
                         <mrow>2r^2= \amp 9 \times 2</mrow>
@@ -646,24 +646,24 @@
                         
                     </md>
                 </p>
-                <p>
-                    <ol>
-                        <li>
-                            <p>
+                <p xml:id="auto_g442zer2">
+                    <ol xml:id="auto_01yhiwp8">
+                        <li xml:id="auto_jyfixivc">
+                            <p xml:id="auto_frsfiu4k">
                                 The diameter of the cone is:
                             </p>
-                            <p>
+                            <p xml:id="auto_o3to14sd">
                                 Diameter <m>=2r=2(3)=6\,cm</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_mkv4ai5h">
+                            <p xml:id="auto_81bppts6">
                                 The height of the cone;
                             </p>
-                            <p>
+                            <p xml:id="auto_ld147905">
                                 Since <m>h=r</m>, we conclude:
                             </p>
-                            <p>
+                            <p xml:id="auto_l0tsamoo">
                                 <m>h=3\,cm</m>
                             </p>
                         </li>
@@ -673,23 +673,23 @@
         </example>
         
         <!-- STACK Question -->
-        <exercise>
+        <exercise xml:id="auto_scq48qol">
             <title>Finding the Trigonometry Ratios in a 30°, 60° and 90° Triangle</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_994tqofe">
+                <p xml:id="auto_tyhe83j9">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="trig-ratios-30-60-90" source="stack/2-0-Measurement-Geometry/2-4-Trigonometry-1/2-4-3-Trigonometric-ratios-of-Special-Angles-30-45-and-60/2-4-3-2-Tangent-Cosins-and-Sine-of-30-and-60/Finding-the-Trigonometry-Ratios-in-a-30-60-and-90-Triangle.xml"/>
         </exercise>
 
-        <p>
+        <p xml:id="auto_maar7dpb">
             <m>\textbf{Exercises}</m>
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_ix3f46jq">
+            <ol xml:id="auto_rjoc3074">
+                <li xml:id="auto_3013ufpo">
+                    <p xml:id="auto_kvbzrr9v">
                         The angle made by the arms of an
                         upright pair of dividers and the
                         horizontal is <m>45^\circ</m>. The vertical
@@ -697,57 +697,57 @@
                         vertex is <m>15\,cm</m>. Find without using
                         tables:
                     </p>
-                    <p>
-                        <ol marker="(a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_u2ha3yx8">
+                        <ol xml:id="auto_2zvs0fbr" marker="(a)">
+                            <li xml:id="auto_meg3tths">
+                                <p xml:id="auto_bdwijsqz">
                                     The horizontal distance between
                                     the tips of the arms.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_zb32rrf0">
+                                <p xml:id="auto_poiurkf9">
                                     The length of the arms.
                                 </p>
                             </li>
                         </ol>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_jahpf3ye">
+                    <p xml:id="auto_0p23uwfv">
                         Without using a calculator, find
                     </p>
-                    <p>
+                    <p xml:id="auto_w0vzp8sp">
                         <m>sin\,60^\circ+cos\,30^\circ</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_y4zxwj12">
+                    <p xml:id="auto_mjqgm153">
                         Given that <m>\theta=45^\circ</m>, calculate:
                     </p>
-                    <p>
+                    <p xml:id="auto_aurusqxa">
                         <m>tan^2\,\theta-sin^2\,\theta</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_xzwyybnm">
+                    <p xml:id="auto_uisufyfc">
                         Using the triangle below, calculate the value of:
                     </p>
                     
-                    <p>
-                        <ol marker="a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_hw1nf6ar">
+                        <ol xml:id="auto_62fping0" marker="a)">
+                            <li xml:id="auto_widrdxte">
+                                <p xml:id="auto_p4yqd5ao">
                                     <m>sin \,30^\circ</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_i5gkrncd">
+                                <p xml:id="auto_xtprly8x">
                                     <m>cos \,60^\circ</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_1jl70h9d">
+                                <p xml:id="auto_tniat62f">
                                     <m>tan \,30^\circ</m>
                                 </p>
                             </li>
@@ -776,11 +776,11 @@
                         
                     </image>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_s8vrza05">
+                    <p xml:id="auto_rf5aytwu">
                         Given: <m>sin\,\theta = \frac{1}{2}</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_bz8wcrso">
                         Find the angle <m>\theta</m>, where <m>\theta^\circ \leq \theta \leq 90^\circ</m>
                     </p>
                 </li>

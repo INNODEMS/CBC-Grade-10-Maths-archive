@@ -2,8 +2,8 @@
 
 <section xml:id="sec-section-similarity-and-enlargement" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Similarity and Enlargement</title>
-    <introduction>
-        <p>
+    <introduction xml:id="auto_2il1pgsc">
+        <p xml:id="auto_bb4a9o0u">
             Similarity and enlargement are key concepts in geometry that deal with proportional transformations of shapes.
         </p>
     </introduction>

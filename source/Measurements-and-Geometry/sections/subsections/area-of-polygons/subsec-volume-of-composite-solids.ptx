@@ -1,66 +1,66 @@
 <subsection xml:id="subsec-volume-of-composite-solids">
     <title>Volume of Composite solids</title>
-<activity>
+<activity xml:id="auto_p4zg9qc0">
         <statement>
-            <p>
+            <p xml:id="auto_yntedtln">
                 Constructing a real-world object using basic solids (cylinder, cube, cone, hemisphere, etc.) and calculate the total volume.
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_1g4lpxt2">
+                <ul xml:id="auto_mcycs0zf">
+                    <li xml:id="auto_c1hspfvm">
+                        <p xml:id="auto_pl6w2qtm">
                             <m>\textbf{Materials needed:}</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_jw2th3xg">
                             
 
                            🔹 Building blocks or 3D shape cut-outs (foam, paper nets, or toy blocks)
                         </p>
-                        <p>
+                        <p xml:id="auto_m4laup10">
                            🔹 Rulers or measuring tapes
                         </p>
-                        <p>
+                        <p xml:id="auto_rysgfi84">
 
                            🔹 Worksheets for drawings and calculations
                         </p> 
-                        <p>
+                        <p xml:id="auto_klmr22o1">
                        🔹 Volume formula sheet
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_px40jwx0">
+                        <p xml:id="auto_vu4rwlwk">
                             Review volume formulas for Cube/cuboid, cylinder, cone, sphere, Hemisphere, triangular prisms and pyramids.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_da9uetgb">
+                        <p xml:id="auto_spo1im66">
                             Work in groups of atleast four members.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_yba1itas">
+                        <p xml:id="auto_mo80y7dx">
                            🔹 Build UP a structure using 2 to 3 shapes. For example 
                         </p>
                     
-                        <p>
+                        <p xml:id="auto_2mxljlck">
                            🔹 A lighthouse (cylinder + cone)
                         </p>
                     
-                        <p>
+                        <p xml:id="auto_gxexmz0n">
                             An ice cream cone (cone + hemisphere)
                         </p>
                     
-                        <p>
+                        <p xml:id="auto_14zsh8nx">
                            🔹 A mailbox (cuboid + half-cylinder)
                         </p>
-                      <p>
+                      <p xml:id="auto_g5zg579u">
                            🔹 A robot body (cuboid + cylinder arms + sphere head)
                         </p>
-                        <p>
+                        <p xml:id="auto_56q7xocw">
                            🔹 After building up draw the structure, label the parts and measure dimensions. Then alculate the volume of each solid part using the correct formulas.
                         </p>
                     
-                        <p>
+                        <p xml:id="auto_el0t9nuu">
                            🔹 Then they add all volumes to get the total.
                         </p>
                     </li>
@@ -68,42 +68,42 @@
             </p>
         </statement>
     </activity>
-    <p>
+    <p xml:id="auto_vv3lwxcx">
         <m>\textbf{Key Takeaway}</m>
     </p>
-    <p>
+    <p xml:id="auto_00g1uay5">
        A composite solid is a three-dimensional shape made up of two or more simple solids (such as cubes, cylinders, cones, spheres, prisms, and pyramids). To find the volume of a composite solid, the volumes of the individual solids are calculated and then either added or subtracted, depending on the situation.
     </p>
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_pnrctdba">
+        <ul xml:id="auto_7259hntm">
+            <li xml:id="auto_xe8cfmq8">
+                <p xml:id="auto_b8ut9m2b">
                     
 
                   Identify the simple solids that make up the composite solid
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_60sv1oso">
+                <p xml:id="auto_hu7v9kf7">
                     
 
                  Calculate the volume of each individual solid using the appropriate formula
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_uifnawlp">
+                <p xml:id="auto_nrz50k1n">
                     Add or subtract the volumes i.e:
                 </p>
-                <p>
+                <p xml:id="auto_bq5vxoyu">
                    🔹 If the solids are joined together, add their volumes.
                 </p>
-                <p>
+                <p xml:id="auto_bcbs16gx">
 
                     🔹 If a part of one solid is removed (e.g., a hole), subtract its volume from the total.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_psh8568x">
+                <p xml:id="auto_xa7jp572">
                     
                     Examples of Composite Solids include  Cylinder with a Hemisphere on Top, Rectangular Prism with a Cylindrical Hole etc.
                 </p>
@@ -112,9 +112,9 @@
         </ul>
     </p>
     
-    <example>
+    <example xml:id="auto_5l8fks0r">
         <statement>
-            <p>
+            <p xml:id="auto_kasol88t">
                 A rectangular prism has dimensions length = 10 cm, width = 6 cm, and height = 15 cm. A cylindrical hole of radius 2 cm passes vertically through the entire height of the prism.
 
                 Find the volume of the remaining solid after the hole is removed.
@@ -170,7 +170,7 @@
     </image>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_k4yuqb6q">
                 Step 1: Find the Volume of the Rectangular Prism
                 <md>
                     <mrow>V_{\text{prism}} =\amp \text{length} \times \text{width }\times \text{height} </mrow>
@@ -193,10 +193,10 @@
             </p>
         </solution>
     </example>
-    <p>
+    <p xml:id="auto_ugboamf0">
         <m>\textbf{Exercise}</m>
     </p>
-        <p>
+        <p xml:id="auto_b1d0noig">
 
         1. A cylinder has a diameter of 14 cm and a height of 15 cm. A hemisphere with the same radius is attached to the top.
        Find the total volume of the composite solid. (Take <m> \pi = \frac{22}{7}</m>)
@@ -227,7 +227,7 @@
    
     
     <sidebyside>
-    <p>
+    <p xml:id="auto_nbosesvc">
          2.  A rectangular prism has dimensions 12 cm by 8 cm by 20 cm. A cylindrical hole with a radius of 3 cm is drilled vertically through the entire height of the prism.
      Find the volume of the remaining prism .
     </p>
@@ -282,7 +282,7 @@
     </image>
     </sidebyside>
      <sidebyside>
-        <p>
+        <p xml:id="auto_aq88z0uf">
         3. A cylinder has a radius of 5 cm and a height of 12 cm. A cone with the same radius and a height of 9 cm is placed on top.
         Find the total volume of the solid.
     </p>
@@ -304,11 +304,11 @@
         </image>
      </sidebyside>
     
-    <p>
+    <p xml:id="auto_qnml5dyz">
         4. A solid sphere with a radius of 6 cm is completely enclosed in a cube. 
       Find the volume of the space inside the cube but outside the sphere
     </p>
-    <p>
+    <p xml:id="auto_gqcotc5b">
        5. A rectangular prism has a base of 10 cm by 6 cm and a height of 15 cm. A square pyramid with a base of 10 cm by 10 cm and a height of 8 cm is placed on top of the prism. Find the total volume of the solid.
     </p>
 
@@ -316,13 +316,13 @@
   
     
     
-<technology>
-<p>
+<technology xml:id="auto_qhshr9lw">
+<p xml:id="auto_0s6mh2sj">
     "Geometry is not just about shapes—it's about seeing the invisible. With technology, we don’t just see more clearly—we explore more deeply."
  <em>Adapted for modern mathematics education</em>
 </p>
-<p>Visit the links below to have interactive exercises that will sharpen your mathematical skills to the uttermost!</p>
-   <p> <url href="https://www.mathsisfun.com/geometry/plane-geometry.html" /> </p>
+<p xml:id="auto_zuxwlxf0">Visit the links below to have interactive exercises that will sharpen your mathematical skills to the uttermost!</p>
+   <p xml:id="auto_umw1w9e6"> <url href="https://www.mathsisfun.com/geometry/plane-geometry.html" /> </p>
 </technology>
 
 

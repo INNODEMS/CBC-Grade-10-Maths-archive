@@ -1,13 +1,13 @@
 <subsection xml:id="subsec-interpretation-of-displacement-time-graph">
     <title>Interpretation of Displacement Time Graph</title>
-    <activity>
-        <p>
+    <activity xml:id="auto_iqfkv3n5">
+        <p xml:id="auto_uxy6xmto">
             <m>\textbf{Work in groups}</m>
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_pn22pyvd">
+            <ol xml:id="auto_vgyyzvfs">
+                <li xml:id="auto_kh3zsz2w">
+                    <p xml:id="auto_w7uxhpwl">
                         Consider the displacement time graph representing distance covered by a motorist traveling from Turkana to Nairobi.
                     </p>
                     <image width="60%">
@@ -64,43 +64,43 @@
                         </latex-image>
                     </image>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_y59uh6v7">
+                    <p xml:id="auto_9liicxmt">
                         How far was the motorist from the starting point at <m>2:30\textbf{ PM}</m>?
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_049at8pk">
+                    <p xml:id="auto_400u202i">
                         What was the total distance covered by the motorist?
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_5yt0cqi8">
+                    <p xml:id="auto_9355l7t4">
                         During which periods was the motorist stationary?
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_nb6aes4j">
+                    <p xml:id="auto_7wgi5gyf">
                         Calculate the average speed of the motorist between <m>12 \textbf{ noon}</m> and <m>2 \textbf{ PM}</m>.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_nq6ju27a">
+                    <p xml:id="auto_36ynqt2s">
                         What was the overall average speed for the entire journey?
                     </p>
                 </li>
             </ol>
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_3b33932r">
         <m>\textbf{Key Takeaway}</m>
     </p>
-    <p>
+    <p xml:id="auto_23rd3c6w">
         The graph's slope and shape reveal an object's velocity. A steeper or curved lines indicate changing or higher velocity, while horizontal or flat lines show the object is stationary.
     </p>
-    <example>
+    <example xml:id="auto_qe9clj7v">
         <statement>
-            <p>
+            <p xml:id="auto_yukd6eef">
                 Use the displacement-time graph for constant velocity to answer the following questions.
             </p>
             <image width="60%">
@@ -146,25 +146,25 @@
                     \end{tikzpicture}
                 </latex-image>
             </image>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_dca2cwhy">
+                <ol xml:id="auto_g0amo5i1" marker="a)">
+                    <li xml:id="auto_06jtd3zw">
+                        <p xml:id="auto_yxk8cjn2">
                             What type of motion does the graph represent? Explain your answer.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_rrggwkh4">
+                        <p xml:id="auto_7097z89q">
                             What is the displacement of the car at <m>\textbf{t}</m> = <m>8</m> seconds?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_klkk9o13">
+                        <p xml:id="auto_3thmx0vj">
                             What is the total displacement at <m>\textbf{t}</m> = <m>10</m> seconds
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_l7bbj1d5">
+                        <p xml:id="auto_02olja4q">
                             Determine the velocity of the car from the graph.
                         </p>
                     </li>
@@ -172,45 +172,45 @@
             </p>
         </statement>
         <solution>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_g6he6a58">
+                <ol xml:id="auto_zkbje7gd" marker="a)">
+                    <li xml:id="auto_zqldz9f0">
+                        <p xml:id="auto_h0ialx4c">
                             The graph shows a straight line with a constant slope, indicating uniform motion. This means the car is moving at a constant velocity with no acceleration.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_wjo3y9yr">
+                        <p xml:id="auto_0uyruutc">
                             From the graph, the displacement at <m>\textbf{t}</m> = <m>8</m> seconds is <m>48</m> meters.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_xe9jdmk9">
+                        <p xml:id="auto_figi1711">
                             Using the equation of motion: 
                         </p>
-                        <p>
+                        <p xml:id="auto_pu82quoa">
                             <md>
                                 <mrow>\textbf{s} =  \amp \textbf{t} \times \textbf{v}</mrow>
                                 <mrow>\textbf{s} =  \amp 6 \times 10</mrow>
                                 <mrow> =  \amp 60 \textbf{ meters}</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_3aqmi8od">
                             Therefore, <m>\textbf{t}</m> = <m>10</m> seconds, the car’s displacement is <m>60</m> meters.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_yb3pttel">
+                        <p xml:id="auto_3194zsvh">
                             Velocity is given by the slope of the displacement-time graph:
                         </p>
-                        <p>
+                        <p xml:id="auto_4qs2jj0g">
                             <md>
                                 <mrow>\textbf{Velocity} = \amp \frac{\textbf{Change in displacement}}{\textbf{Change in time}}</mrow>
                                 <mrow>\textbf{Velocity}  = \amp \frac{48 - 0}{8 - 0}</mrow>
                                 <mrow> =  \amp \frac{48}{8} = 6</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_aav9rrmx">
                             This confirms the car's velocity is <m>6</m> <m>\textbf{m/s}</m>.
                         </p>
                     </li>
@@ -218,9 +218,9 @@
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_jtckvnov">
         <statement>
-            <p>
+            <p xml:id="auto_nhw1ysvm">
                 Use the graph below to answer the questions.
             </p>
             <image width="60%">
@@ -271,20 +271,20 @@
                     \end{tikzpicture}
                 </latex-image>
             </image>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_9u95ohgm">
+                <ol xml:id="auto_717xrigu" marker="a)">
+                    <li xml:id="auto_18cnrjq3">
+                        <p xml:id="auto_q8kvn5r1">
                             What type of motion is represented by the graph? Explain your reasoning.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_k2cakuzb">
+                        <p xml:id="auto_vt6usjje">
                             If the train continued to accelerate at <m>4</m> <m>\textbf{ m/s²}</m>, what would be its approximate displacement at <m>\textbf{t}</m> = <m>8</m> seconds?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_u9y7coee">
+                        <p xml:id="auto_1gauq04z">
                             What is the displacement of the body at <m>\textbf{t}</m> = <m>7</m> seconds? 
                         </p>
                     </li>
@@ -292,21 +292,21 @@
             </p>
         </statement>
         <solution>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_bvaxqo6h">
+                <ol xml:id="auto_qtfocyhj" marker="a)">
+                    <li xml:id="auto_dghjo1ts">
+                        <p xml:id="auto_m5o2vbfs">
                             The graph represents uniformly accelerated motion.
                         </p>
-                        <p>
+                        <p xml:id="auto_iaxki4ka">
                             The line on the graph is curved, not straight. This means the object is not moving the same distance each second.  Its speed is changing. 
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_w7yzilvd">
+                        <p xml:id="auto_38cr26ab">
                             Using the equation:
                         </p>
-                        <p>
+                        <p xml:id="auto_hvy417sn">
                             <md>
                                 <mrow>\textbf{S} = \frac{1}{2}\textbf{at}^{2} + \textbf{ut}</mrow>
                                 <mrow>\textbf{S} = \amp \frac{1}{2}4(8)^{2} + (0)(8)</mrow>
@@ -314,12 +314,12 @@
                                 <mrow>\textbf{S} = \amp 128 \textbf{ m} </mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_sl9tmodh">
                             The approximate displacement at <m>\textbf{t}</m> = <m>8</m> seconds would be <m>128</m> meters.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_3ebrn2t0">
+                        <p xml:id="auto_eaqvdnng">
                             <m>98 \textbf{ m}.</m>
                         </p>
                     </li>
@@ -328,9 +328,9 @@
         </solution>
     </example>
     <exercises xml:id="exercises-interpretation-of-displacement-time-graph">
-        <exercise>
+        <exercise xml:id="auto_v9jxfpz7">
             <statement>
-                <p>
+                <p xml:id="auto_grl7bsgy">
                     The displacement-time graph below shows a train moving at a constant velocity.
                 </p>
                 <image width="60%">
@@ -375,23 +375,23 @@
                         \end{tikzpicture}
                     </latex-image>
                 </image>
-                <p>
+                <p xml:id="auto_4kx47hyy">
                     Use the graph to answer the following questions.
                 </p>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_dz7429gq">
+                    <ol xml:id="auto_vijugpsa" marker="a)">
+                        <li xml:id="auto_4u5xiy2q">
+                            <p xml:id="auto_uh86uh2k">
                                 What is the displacement at <m>\textbf{t}</m> = <m>4 \textbf{s}</m>?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_rarp1yge">
+                            <p xml:id="auto_wgi1ufdn">
                                 If the object continued moving for <m>15</m> seconds, what would be its total displacement?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_dkrms9yx">
+                            <p xml:id="auto_65od4tlo">
                                 What would the graph look like if the object stopped moving after <m>6</m> seconds?
                             </p>
                         </li>
@@ -399,9 +399,9 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_3654z77a">
             <statement>
-                <p>
+                <p xml:id="auto_fsp3cq78">
                     The displacement-time graph below shows a car accelerating smoothly from rest.
                 </p>
                 <image width="60%">
@@ -447,23 +447,23 @@
                         \end{tikzpicture}
                     </latex-image>
                 </image>
-                <p>
+                <p xml:id="auto_9yllb66r">
                     Use the graph to answer the following questions:
                 </p>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_hjk4n9ka">
+                    <ol xml:id="auto_6cdo8lwd" marker="a)">
+                        <li xml:id="auto_b5cyg5hh">
+                            <p xml:id="auto_hr7nvrap">
                                 Describe the motion of the car as shown in the graph. Is the velocity constant, increasing, or decreasing? Justify your answer.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ixjeq2q7">
+                            <p xml:id="auto_37nyrk0p">
                                 What does the y-intercept of the graph represent?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_crsgevg4">
+                            <p xml:id="auto_axx6nz5y">
                                 Calculate the average velocity of the object between <m>\textbf{t}</m> = <m>0 \textbf{ s}</m> and <m>\textbf{t}</m> = <m>3 \textbf{ s}</m>
                             </p>
                         </li>
@@ -472,10 +472,10 @@
             </statement>
 
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_u619xbs0">
             
             <statement>
-                <p>
+                <p xml:id="auto_zlwl3gfx">
                     The distance-time graph below shows a motorist traveling from Nairobi to Mombasa with varying speeds and periods of rest.
                 </p>
                 <image width="60%">
@@ -536,43 +536,43 @@
                         \end{tikzpicture}
                     </latex-image>
                 </image>
-                <p>
+                <p xml:id="auto_3xfv066r">
                     Use the graph to answer the following questions:
                 </p>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_9lhioxge">
+                    <ol xml:id="auto_r96qt3kg" marker="a)">
+                        <li xml:id="auto_ld73spfa">
+                            <p xml:id="auto_7bwt9ip6">
                                 What was the total distance traveled by the motorist?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_1g9gikhf">
+                            <p xml:id="auto_nprqd6g3">
                                 At what time did the motorist stop for a break?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_5ct9mvyt">
+                            <p xml:id="auto_5incvwsn">
                                 Calculate the speed of the motorist between <m>7:00</m> <m>\textbf{AM}</m> and <m>8:00</m> <m>\textbf{AM}</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_d3qkb5q8">
+                            <p xml:id="auto_jj8vnw7e">
                                 What was the speed of the motorist from <m>9:00</m> <m>\textbf{AM}</m> and <m>10:30</m> <m>\textbf{AM}</m>?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_jgtbhzs9">
+                            <p xml:id="auto_fz8669rm">
                                 Find the overall average speed of the entire journey.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_n65q9yad">
+                            <p xml:id="auto_qblstgsq">
                                 Identify a section of the graph where the motorist was stationary.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_q1uh0vbp">
+                            <p xml:id="auto_fzsw4sck">
                                 Describe what happens when the graph has a steeper slope.
                             </p>
                         </li>
@@ -581,9 +581,9 @@
             </statement>
 
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_tawsqzry">
             <statement>
-                <p>
+                <p xml:id="auto_xa2yee3x">
                     The displacement-time graph below shows a car parked on the roadside.
                 </p>
                 <image width="50%">
@@ -614,25 +614,25 @@
                         \end{tikzpicture}
                     </latex-image>
                 </image>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_98g18eiy">
+                    <ol xml:id="auto_ufgmopl0" marker="a)">
+                        <li xml:id="auto_bh4j1jiq">
+                            <p xml:id="auto_pu5qn39z">
                                 What is the displacement of the object throughout the time interval shown in the graph?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_58bs3it6">
+                            <p xml:id="auto_e1qgpxk7">
                                 During which time interval(s) is the object stationary?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_1wfdsg3m">
+                            <p xml:id="auto_pe25wn9c">
                                 What is the total distance covered by the car in <m>6</m> seconds?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_9x916k2x">
+                            <p xml:id="auto_s2bfkfmo">
                                 What is the speed of the car during the time interval shown?
                             </p>
                         </li>

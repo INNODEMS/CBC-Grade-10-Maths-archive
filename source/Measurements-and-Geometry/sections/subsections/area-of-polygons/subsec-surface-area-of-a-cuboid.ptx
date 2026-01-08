@@ -2,15 +2,15 @@
     <title>Surface area of a cuboid</title>
     
     
-        <activity>
+        <activity xml:id="auto_ydcxf021">
         
         
             <statement>
 
-                <p>
+                <p xml:id="auto_wp9044sp">
                    <m> \textbf{Surface area of a Cuboid}</m>
                 </p>
-                <p>
+                <p xml:id="auto_wleadih6">
                     View the net of a cuboid in order to understand how to find the surface area of the cuboid.
                 </p>
 
@@ -20,51 +20,51 @@
             </statement>
         </activity>
 
-        <activity>
+        <activity xml:id="auto_5729e2bg">
         <title>Brick wall construction.</title>
         <statement>
-            <p>
+            <p xml:id="auto_s761ee00">
                 
             </p>
-                <p>
+                <p xml:id="auto_ks40rsrq">
                 <m> \textbf{Materials needed;}</m>   
                 </p>
-                <p>
+                <p xml:id="auto_qdavp3rk">
                     ♦ Small bricks
                 </p>
 
-                <p>
+                <p xml:id="auto_ueufg21b">
                    ♦ Rulers
                 </p>
-                <p>
+                <p xml:id="auto_p4ae6j40">
                    ♦ Worksheets
                 </p>
 
-               <p>
+               <p xml:id="auto_xz174btg">
                 🔹 In your group build up a cuboid wall  by stacking similar small bricks to a desired height.
                </p> 
-               <p>
+               <p xml:id="auto_76fg0b35">
                 🔹 Add more columns and rows until the wall is entirely covered with bricks and it resembles a box.
                </p>
-               <p>
+               <p xml:id="auto_3y8m3bm5">
                🔹  Count the number of bricks that you used and record.
                </p>
-               <p>
+               <p xml:id="auto_9cq138wj">
                 🔹 Calculate the surface area of the cuboid using the formula: <m>2(\text{l} \times \text{w}) + 2(\text{l} \times \text{h}) + 2(\text{w} \times \text{h})</m>
                </p>
-               <p>
+               <p xml:id="auto_4krq2m1z">
                🔹 Compare their results. What do you notice? Share with your group members and discuss why builders need surface area e.g. for painting or tiling, building up walls and houses etc.
                </p>
 
             </statement>
         </activity> 
-        <p>
+        <p xml:id="auto_yftyrda0">
             <m>\textbf{Key Takeaway}</m>
         </p>
-        <p>
+        <p xml:id="auto_1yneksdp">
         A cuboid is also called a rectangular Prism.
     </p>
-    <p>
+    <p xml:id="auto_vu2u0c16">
         <m>\textbf{Rectangular Prism;}</m> It has a rectangle at its base. A cube is a rectangular prism with all sides of equal length.
     </p>
     <image width="30%">
@@ -96,24 +96,24 @@
             \end{tikzpicture}
         </latex-image>
     </image>
-        <p>
+        <p xml:id="auto_u5tg4241">
         The surface area of a cuboid is the total area of all six faces of the cuboid. 
        
         </p>
 
-        <p>
+        <p xml:id="auto_7umd3ho3">
             When learning about area, we calculated the surface area of a cuboid.
              Since the opposite faces of a cuboid are identical, the <m>\textbf{surface area of a cuboid}</m> can be calculated by finding the <m>\textbf{area of each face}</m> and <m>\textbf{then adding them together}</m>.
         </p>
 
-        <p>
+        <p xml:id="auto_igm10d9w">
             In this section, we will calculate the surface area of a cuboid from their nets.
         </p>
 
 
-          <example> 
+          <example xml:id="auto_54vum64d"> 
             <statement>
-                <p>
+                <p xml:id="auto_pt57mj63">
                    Find the surface area of the following rectangular prism:
                 </p>   
                    <image width="50%">
@@ -142,7 +142,7 @@
                    </image> 
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_28kd2p76">
                      Sketch and label the net of the prism.
                 </p>
                 <image width="50%">
@@ -171,10 +171,10 @@
                     \end{tikzpicture}
                 </latex-image>
                 </image>
-                <p>
+                <p xml:id="auto_rcevvumq">
                      Find the areas of the different shapes in the ne
                 </p>
-                <p>
+                <p xml:id="auto_g2ohziz8">
                     <md>
                         <mrow>\text{large rectangle} = \amp \text{ perimeter of small rectangle} \times \text{length} </mrow>
                         <mrow> = \amp (3+8+3+8)\text{cm} \times 14\text{cm} </mrow>
@@ -187,26 +187,26 @@
                         <mrow> = \amp 36\text{cm}^2 </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_eymakrdy">
                      Find the sum of the areas of the faces
                 </p>
-                <p>
+                <p xml:id="auto_1wblbvyz">
                     <md>
                     <mrow>\text{large rectangle}  + \text{small rectangle} = \amp (308 + 36)\text{cm}^2 </mrow>
                         <mrow> = \amp 344 \, \text{cm}^2</mrow>
                     </md> 
                 </p>
-                <p>
+                <p xml:id="auto_gruvswmz">
                     The surface area of the rectangular prism is <m>344 \, \text{cm}^2</m>
                 </p>
             </solution>
         </example>
         
-    <p>
+    <p xml:id="auto_rldijle8">
         <m>\textbf{Exercise}</m>
     </p>
    <sidebyside>
-     <p>
+     <p xml:id="auto_gx42bgj3">
         1. A rectangular cardboard box has dimensions of 10 cm by 8 cm by 5 cm. Calculate its total surface area, which represents the total material required to construct the box.
     </p>
      <image width="50%">
@@ -247,17 +247,17 @@
                 </latex-image>
                 </image>
    </sidebyside>
-    <p>
+    <p xml:id="auto_h5xvzct8">
         2. (a) A gift shop sells a rectangular gift box with dimensions 30 cm by 20 cm by 12 cm. If the shop owner wants to wrap the entire box, including all its faces, calculate the minimum amount of wrapping paper needed. If the wrapping paper is sold in rolls of 1 square meter, how many rolls would be needed to wrap 50 boxes?
         </p>
-        <p> (b) A gift box is being wrapped for a special occasion, and it has dimensions of 20 cm in length, 12 cm in width, and 10 cm in height. Calculate the exact amount of wrapping paper required to cover the entire box without any overlap.
+        <p xml:id="auto_xkiluk31"> (b) A gift box is being wrapped for a special occasion, and it has dimensions of 20 cm in length, 12 cm in width, and 10 cm in height. Calculate the exact amount of wrapping paper required to cover the entire box without any overlap.
     </p>
-    <p>
+    <p xml:id="auto_dwem7nm5">
         3. A metal box used for shipping measures 25 cm by 15 cm by 10 cm. Compute the total amount of sheet metal required to construct the box, assuming no material is wasted.
     </p>
     
    <sidebyside>
-    <p>
+    <p xml:id="auto_wute3xft">
         4. The total surface area of a cuboid is given as 484 cm² and two of its dimensions are 8 cm and 6 cm. Determine the missing height (h) of the cuboid.
     </p><image width="50%">
                 <latex-image label="cuboid-one-net-example-one">
@@ -298,10 +298,10 @@
                 </image>
    </sidebyside>
     
-    <p>
+    <p xml:id="auto_n3bmo2xp">
        5. A cuboidal storage room has dimensions of 4 m by 5 m by 3 m. If the walls, floor and ceiling need to be painted, determine the total area that will be covered with paint. 
     </p>
-    <p>
+    <p xml:id="auto_f1d5vqna">
         6. A rectangular classroom has a length of 10 meters, a width of 8 meters and a height of 4 meters. The four walls and the ceiling need to be painted, but the floor is covered with tiles. If one litre of paint covers 5 square meters, calculate the total area to be painted and determine the amount of paint required.
     </p>
     <image width="50%">
@@ -342,10 +342,10 @@
                 </latex-image>
                 </image>
 
-    <p>
+    <p xml:id="auto_s6zo7ls3">
         7. A company is designing a cuboidal packaging box with dimensions 25 cm by 15 cm by 10 cm. The company wants to reduce costs by using the minimum possible material while ensuring the entire box is covered. Calculate the total surface area of the box and determine the cost of producing 1,000 such boxes if the material costs Ksh. 135 per square centimeter.
     </p>
-    <p>
+    <p xml:id="auto_qquxte0o">
         8. A swimming pool in the shape of a cuboid has dimensions 12 meters in length, 5 meters in width, and 3 meters in depth. The interior of the pool, including the bottom and the four walls, needs to be covered with waterproof tiles. If each tile has an area of 0.25 square meters, determine the total number of tiles required to completely cover the pool’s surface.
     </p>
     
@@ -388,7 +388,7 @@
                       \end{tikzpicture}  
                 </latex-image>
                 </image>
-                 <p>
+                 <p xml:id="auto_039hcfbu">
         9. A metal storage container is shaped like a cuboid with dimensions 6 m by 4 m by 3 m. The container needs to be insulated on all its surfaces except for one of the 6 m by 4 m walls, which serves as the entrance. If the insulation material costs Ksh.295 per square meter, determine the total cost of insulating the container.
     </p>
    </sidebyside>

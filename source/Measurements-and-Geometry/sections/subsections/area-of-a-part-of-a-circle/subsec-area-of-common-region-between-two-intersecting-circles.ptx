@@ -1,52 +1,52 @@
 <subsection xml:id="subsec-area-of-common-region-between-two-intersecting-circles">
     <title>Area of Common Region between two Intersecting Circles</title>
     
-    <activity>
-        <p>
+    <activity xml:id="auto_4eul4fpl">
+        <p xml:id="auto_qbp5jevc">
             <m>\textbf{work in groups}</m>
         </p>
-        <p>
+        <p xml:id="auto_rlht2a3a">
             <term>What you require;</term> Compass, ruler, pencil, graph paper and Calculator.
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_fl856dw8">
+            <ol xml:id="auto_wyxu6pmq">
+                <li xml:id="auto_iqp9h7ca">
+                    <p xml:id="auto_ttqdmku5">
                         Use a compass to draw a circle with a radius of
                         <m>5\,cm</m> centered at point <m>O</m>.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_wi8wprjf">
+                    <p xml:id="auto_t7v2u2qh">
                         From a point <m>2 \,cm</m> to the right of <m>O</m>, 
                         draw another circle with the same radius (<m>5 cm</m>).
                     </p>
-                    <p>
+                    <p xml:id="auto_n3tq1cuj">
                         This should create an overlapping region.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_x34g6dg6">
+                    <p xml:id="auto_h98ber3e">
                         Name the intersection points of the two circles as P and Q.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_2z31qmcc">
+                    <p xml:id="auto_3f5svqqx">
                         Lightly shade the overlapping region between the two circles.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_jqliyczp">
+                    <p xml:id="auto_vzlxnjh2">
                         Finding the area of the common region.
                     </p>
-                    <p>
+                    <p xml:id="auto_mc5yik2l">
                         How does the distance between centers affect the common area?
                     </p>
 
                     
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_vgty3wm9">
+                    <p xml:id="auto_k8ikc7uk">
                         Discuss your result with other learners in class. 
                     </p>
                 </li>
@@ -57,14 +57,14 @@
     </activity>
 
 
-    <p>
+    <p xml:id="auto_lrn1ipm1">
         <m>\textbf{Key Takeaway}</m>
     </p>
 
-    <p>
+    <p xml:id="auto_pnxp9bq8">
         The <m>\textbf{common region between two intersecting circles}</m> refers to the overlapping area shared by both circles.
     </p>
-    <p>
+    <p xml:id="auto_z425a0ho">
         It is formed when two circles of different or equal radii intersect at two distinct points as shown below.
     </p>
     <image width="50%">
@@ -97,28 +97,28 @@
     </latex-image>
         
     </image>
-    <p>
+    <p xml:id="auto_zk582iuq">
         The area of the common region can be found by:
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_xf8upz83">
+        <ol xml:id="auto_vbinm12c">
+            <li xml:id="auto_1kbim10o">
+                <p xml:id="auto_vlcggv0z">
                     Calculating the area of the two circular segments formed by 
                     the chord joining the intersection points.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_uuszx2mt">
+                <p xml:id="auto_720szxqn">
                     Sum the areas of the two segments.
                 </p>
-                <p>
+                <p xml:id="auto_1zusu9yj">
                     <md>
                         <mrow>A= \amp A_\text{segment 1}+ A_\text{segment 2}</mrow>
                     </md>
                     
                 </p>
-                <p>
+                <p xml:id="auto_s0nvr76w">
                     The figure below shows the two segments.
                 </p>
                 <image width="50%">
@@ -181,9 +181,9 @@
 
 
 
-    <example>
+    <example xml:id="auto_q2qccmqa">
         <statement>
-            <p>
+            <p xml:id="auto_gdcafa2d">
                 The figure below shows two circles of radii <m>8\,
                 cm</m> and <m>6 \,cm</m> with centres <m>O_1</m> and <m>O_2</m>
                 respectively. The circles intersect at
@@ -197,36 +197,36 @@
 
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_pypsxumt">
                 From <m>\triangle AO_1M</m>;
             </p>
-            <p>
+            <p xml:id="auto_29ebgdmv">
                 <md>
                     <mrow> O_1M=\amp \sqrt{8^2-4.5^2} </mrow>
                     <mrow>= \amp \sqrt{43.75} </mrow>
                     <mrow> =\amp 6.14\,cm </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_w7qf7mjs">
                 From <m>\triangle AO_2M</m>;
             </p>
-            <p>
+            <p xml:id="auto_2c4106t3">
                  <md>
                     <mrow> O_2M=\amp \sqrt{6^2-4.5^2} </mrow>
                     <mrow>= \amp \sqrt{15.75} </mrow>
                     <mrow> =\amp 3.969\,cm </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_dvw09h9x">
                 The area of the shaded region is the sum
                 of the areas of segments <m>AP_1B</m> and
                 <m>AP_2B</m>. <m>\text{Area of segment }AP_1B = \text{area of
                 sector }C_2AP_1B – \text{area of }\triangle O_2AB.</m>
             </p>
-            <p>
+            <p xml:id="auto_o87y5p6p">
                 Using trigonometry,
             </p>
-            <p>
+            <p xml:id="auto_ve9jr9yx">
                 <md>
                     <mrow> \angle AO_2M=\amp\frac{AM}{AO_2} </mrow>
                     <mrow> =\amp \frac{4.5}{6} </mrow>
@@ -236,7 +236,7 @@
                     
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_jvg0wukd">
                 <md>
                     <mrow> \angle AO_2B=\amp 2\angle AO_2M</mrow>
                     <mrow> =\amp 2 \times 48.59^\circ </mrow>
@@ -244,16 +244,16 @@
                     
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_z5e4odyj">
                 Area
                 of
                 segment
                 <m>AP_1B</m>
             </p>
-            <p>
+            <p xml:id="auto_2gbrvf9y">
                Area sector.
             </p>
-            <p>
+            <p xml:id="auto_sbvvco6k">
                 <md>
                     <mrow>= \amp \frac{97.18}{360} \times 3.142 \times 6^2</mrow>
                     <mrow> =\amp 30.53 </mrow>
@@ -261,30 +261,30 @@
                 </md>
                 Area of triangle.
             </p>
-            <p>
+            <p xml:id="auto_s12cc3am">
                 <md>
                     <mrow> =\amp\frac{1}{2} \times 9 \times 3.969 </mrow>
                     <mrow> =\amp 17.86 </mrow>
                     
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_5dh6wan8">
                 Therefore,
             </p>
-            <p>
+            <p xml:id="auto_759nheat">
                 <md>
                     <mrow> \text{Area of segment}AP_1B=\amp  30.53 -17.86</mrow>
                     <mrow> =\amp 12.67\,cm^2 </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_damcftod">
               <m>\text{Area of segment }AP_2B = \text{area of
                 sector }0_1AP_2B – \text{area of }\triangle O_1AB.</m>
             </p>
-            <p>
+            <p xml:id="auto_65yvykb5">
                 Using trigonometry,
             </p>
-            <p>
+            <p xml:id="auto_94h28t45">
                 <md>
                     <mrow> \angle AO_1M=\amp\frac{AM}{AO_1} </mrow>
                     <mrow> =\amp \frac{4.5}{8} </mrow>
@@ -294,7 +294,7 @@
                     
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_7vlb7r3f">
                 <md>
                     <mrow> \angle AO_1B=\amp 2\angle AO_1M</mrow>
                     <mrow> =\amp 2 \times 34.23^\circ  </mrow>
@@ -302,16 +302,16 @@
                     
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_ody7ji2s">
                 Area
                 of
                 segment
                 <m>AP_2B</m>
             </p>
-            <p>
+            <p xml:id="auto_ymhwgrk1">
                Area sector.
             </p>
-            <p>
+            <p xml:id="auto_dalfhb3u">
                 <md>
                     <mrow>= \amp \frac{68.46}{360} \times 3.142 \times 8^2</mrow>
                     <mrow> =\amp 38.24 </mrow>
@@ -319,28 +319,28 @@
                 </md>
                 Area of triangle.
             </p>
-            <p>
+            <p xml:id="auto_gob556xl">
                 <md>
                     <mrow> =\amp\frac{1}{2} \times 9 \times 6.614 </mrow>
                     <mrow> =\amp 29.76 </mrow>
                     
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_v6kwyg0q">
                 Therefore,
             </p>
-            <p>
+            <p xml:id="auto_nfkt0lm2">
                 <md>
                     <mrow> \text{Area of segment}AP_2B=\amp 38.24-29.76</mrow>
                     <mrow> =\amp 8.48\,cm^2 </mrow>
                 </md>
             </p>
 
-            <p>
+            <p xml:id="auto_pyumlj8f">
                 Therefore, area of the shaded region is
                 given by; <m>\text{Area of segment}AP_1B+\text{Area of segment}AP_2B</m> 
             </p>
-            <p>
+            <p xml:id="auto_g1fnl7i3">
                 <md>
                     <mrow> =\amp 12.67\,cm^2+8.48\,cm^2</mrow>
                     <mrow> =\amp 21.15\,cm^2</mrow>
@@ -349,9 +349,9 @@
 
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_nkuvoktd">
         <statement>
-            <p>
+            <p xml:id="auto_c8jfev0f">
                 The figure below shows two
                 intersecting circles of radius <m>10\,cm</m>
                 each with centre <m>P_1</m> and <m>P_2</m>. The length of <m>P_1</m> and <m>P_2</m> is <m>6\,cm</m>.
@@ -393,19 +393,19 @@
                 
                 
             </image>
-            <p>
+            <p xml:id="auto_42gur54u">
                 Find:
             </p>
-            <p>
-                <ol marker="(a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_rkmb1wcu">
+                <ol xml:id="auto_r189zg5b" marker="(a)">
+                    <li xml:id="auto_gs356af5">
+                        <p xml:id="auto_vpo9e99n">
                             the length of the common chord <m>\textbf{PQ}</m>.
 
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_llprzg87">
+                        <p xml:id="auto_som3rk27">
                             the area common to the two circles.
 
                         </p>
@@ -415,66 +415,66 @@
 
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_ho7hx4ce">
                 We are given:
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_f31p2t8a">
+                <ul xml:id="auto_e3rzny0u">
+                    <li xml:id="auto_izrywrnu">
+                        <p xml:id="auto_i7up01pk">
                             Two intersecting circles with radius <m>r=10,cm.</m>.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_hmhzw408">
+                        <p xml:id="auto_t8efut7c">
                             Distance between the centers: <m>P_1P_2=6\,cm</m>.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_jbly1thq">
+                        <p xml:id="auto_ein1ewak">
                             The common chord PQ is perpendicular to <m>P_1P_2</m> at <m>T</m> (the midpoint of PQ).
                         </p>
                     </li>
                 </ul>
             </p>
-            <p>
-                <ol marker="(a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_fd70mgv2">
+                <ol xml:id="auto_bgcx4mbt" marker="(a)">
+                    <li xml:id="auto_takpzpg9">
+                        <p xml:id="auto_cyzct2v9">
                             Finding the Length of the Common Chord PQ
                         </p>
-                        <p>
+                        <p xml:id="auto_7s83jrme">
                             Applying the Right-angled triangle property
                         </p>
-                        <p>
+                        <p xml:id="auto_yohh888j">
                             Since the chord PQ is perpendicular to the line joining the centers, 
                             we can analyze the right-angled triangle <m>P_1TP</m>.
                         </p>
-                        <p>
+                        <p xml:id="auto_6k22v2ss">
                             Using the Pythagorean theorem in <m>\triangle P_1TP</m>; <me>P_1P^2=P_1T^2+PT^2</me>
                         </p>
-                        <p>
+                        <p xml:id="auto_uwyg1513">
                             Where:
                         </p>
-                        <p>
-                            <ul>
-                                <li>
-                                    <p>
+                        <p xml:id="auto_ka0dv45p">
+                            <ul xml:id="auto_tlguh0c3">
+                                <li xml:id="auto_3t27fbtv">
+                                    <p xml:id="auto_jjiakxvz">
                                         <m>P_1P=10\,cm</m>,
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_nvq6ljdm">
+                                    <p xml:id="auto_0qi81y7p">
                                         <m>P_1T=\frac{P_1P_2}{2}=\frac{6}{2}=3\,cm</m>.
                                     </p>
                                     
                                 </li>
                             </ul>
                         </p>
-                        <p>
+                        <p xml:id="auto_yxs6epmz">
                             Substituting values:
                         </p>
-                        <p>
+                        <p xml:id="auto_wgdm2k6d">
                             <md>
                                 <mrow> 10^2=\amp 3^2+PT^2 </mrow>
                                 <mrow> 100=\amp 9+PT^2 </mrow>
@@ -484,10 +484,10 @@
                                 <mrow> =\amp 9.54 \,cm </mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_7yyvfrmw">
                             Since PQ <m>=2PT</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_ehou67rs">
                            <md>
                               <mrow> \text{PQ}=\amp 2 \times  9.54 \,cm </mrow>
                               <mrow> =\amp 19.08\, cm</mrow>
@@ -496,18 +496,18 @@
                         </p>
 
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ps1oibm7">
+                        <p xml:id="auto_hjmpxmnh">
                             Finding the common area between the two circle.
                         </p>
-                        <p>
+                        <p xml:id="auto_7uo9a6ms">
                             The common area consists of two identical circular segments, each 
                             subtended by the central angle <m>2\theta</m> at <m>P_1</m> or <m>P_2</m>.
                         </p>
-                        <p>
+                        <p xml:id="auto_aisnjj3b">
                             Finding <m>\theta</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_axt24sjd">
                             <md>
                                 <mrow>  cos\,\theta=\amp \frac{P_1T}{P_1P} </mrow>
                                 <mrow> =\amp \frac{3}{10} </mrow>
@@ -517,36 +517,36 @@
                                 
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_lhi4gph9">
                             <m>\angle\,P_1=\angle \,P_2= 2\times 72.54^\circ</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_3kgdt1h8">
                             <me> =145.08^\circ</me>
                         </p>
-                        <p>
+                        <p xml:id="auto_2f2hpzl8">
                             Finding the segmet of <m>P_1 \,\text{and} \, P_1</m>. Since 
                             the segment are the same, it implies that area of segment <m>P_1=P_2</m>.
                         </p>
-                        <p>
+                        <p xml:id="auto_4qqye7m0">
                             Therefore,
                         </p>
-                        <p>
+                        <p xml:id="auto_2gu5rajd">
                             <m>\text{Area of segment}=\text{area of sector}-\text{area of triangle}</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_ldr9wtru">
                             Area of sector
                         </p>
-                        <p>
+                        <p xml:id="auto_1l81o5c6">
                             <md>
                                 <mrow> A=\amp  \frac{145.08^\circ}{360} \times 3.142 \times 10^2</mrow>
                                 <mrow>= \amp 126.62 \,cm^2 </mrow>
                                 
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_d4a8bp5p">
                             Area of triangle
                         </p>
-                        <p>
+                        <p xml:id="auto_3ska4kp5">
                             <md>
                                 <mrow> A=\amp \frac{1}{2} \times 10 \times 10 \times  sin\,145.08</mrow>
                                 <mrow>= \amp   \frac{1}{2} \times 10^2 \times  sin\,145.08</mrow>
@@ -554,19 +554,19 @@
                                 
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_1ch5mf88">
                             Area of segment <m>= 126.62 \,cm^2-28.62\,cm^2</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_tcb0xhxy">
                             <me>=98.00\,cm^2</me>
                         </p>
-                        <p>
+                        <p xml:id="auto_uo2s5ip2">
                             Therefore,
                         </p>
-                        <p>
+                        <p xml:id="auto_h5gj91uy">
                             Area of the common region <m> = 2\times 98.00\,cm^2</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_mi9ekd88">
                             <me>
                                 196.00\,cm^2
                             </me>
@@ -579,30 +579,30 @@
         </solution>
     </example>
     
-    <p>
+    <p xml:id="auto_72hm07dp">
         <m>\textbf{Exercises}</m>
     </p>
-    <p>
+    <p xml:id="auto_rmqymgfd">
         (Take <m>\pi=3.142</m>)
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_m06i5qz4">
+        <ol xml:id="auto_k9yb7g4t">
+            <li xml:id="auto_zaezo2rc">
+                <p xml:id="auto_imgz20ak">
                     If two circles of radius <m>r</m> overlap such that their centers are at a distance <m>0.5\,r</m>,
                     express the overlapping area in terms of <m>r</m>.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_bf0f89db">
+                <p xml:id="auto_1o5iusv7">
                     Two circular traffic islands of radius <m>10</m> meters
                     overlap so that the centers are <m>12</m> meters apart. The angle subtended at the center of each circle by the
                      chord of intersection is <m>120^\circ</m>. 
                     Find the area of the overlapping region.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_6t88enta">
+                <p xml:id="auto_72uou7c2">
                     Find the area of the figure below;
                 </p>
                 <image width="60%">
@@ -661,15 +661,15 @@
                     
                 </image>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_fsuayy1x">
+                <p xml:id="auto_zn64uubz">
                     In the Olympic symbol, circles of radius <m>5 \,cm</m> overlap,
                     forming intersections. If the central angle corresponding to the common 
                     region is <m>90^\circ</m>, find the area of the intersection.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_pvf8jqbx">
+                <p xml:id="auto_g2ollisq">
                     During a rare planetary alignment, two planets appear 
                     as overlapping circles in the sky. If both have an apparent 
                     radius of <m>5000\, km</m>, and their centers are <m>6000 \,km</m> apart, with a
@@ -682,64 +682,64 @@
     </p>
 
 
-    <p>
+    <p xml:id="auto_ekhk66yy">
         <m>\textbf{Technology Integration: Exploring Areas of Part of a Circle}</m>
     </p>
-    <p>
+    <p xml:id="auto_0gmvnblj">
         To deepen your understanding of how to find the area of different parts of a circle,
         explore the following interactive and insightful resources:
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_blatxr48">
+        <ol xml:id="auto_pra876gy">
+            <li xml:id="auto_ior3f7sy">
+                <p xml:id="auto_bh1p7q5j">
                     YouTube – Shifting Grades Online School
                 </p>
-                <p>
+                <p xml:id="auto_hang8h6z">
                     This video lesson offers a visual and step-by-step explanation on how to find the area of parts of a circle. It’s 
                     ideal for learners who prefer guided instruction with examples.
                 </p>
-                <p>
+                <p xml:id="auto_flsfhevv">
                     <url href="https://youtu.be/r5Pxjp-uZfA"></url>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_rqn8h9v8">
+                <p xml:id="auto_z0gipfti">
                     YouTube – Anil Kumar
                 </p>
-                <p>
+                <p xml:id="auto_k86f1rdb">
                     Learn about circle sectors 
                     and other related topics with this clear and concise 
                     tutorial. Great for quick revision or reinforcing concepts.
                 </p>
-                <p>
+                <p xml:id="auto_3pfu0j0f">
                     <url href="https://youtu.be/Qd4iqL3SMkY" />
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_y7p4ceux">
+                <p xml:id="auto_gc577jzn">
                     BBC Bitesize – Guide on Circles
                 </p>
-                <p>
+                <p xml:id="auto_rkd5niau">
                     This interactive webpage from BBC Bitesize explains how 
                     to calculate the area of 
                     parts of a circle using helpful visuals and explanations. 
                 </p>
-                <p>
+                <p xml:id="auto_ffa7becn">
                     <url href="https://www.bbc.co.uk/bitesize/guides/z9hsrdm/revision/4" />
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_cs21e3wr">
+                <p xml:id="auto_y9koypqs">
                     GeoGebra – Interactive Geometry Tool
                 </p>
-                <p>
+                <p xml:id="auto_bsourmph">
                     Use GeoGebra to explore and 
                     manipulate circle diagrams in real time. 
                     You can adjust radii and angles to see how the area of a sector or annulus 
                     changes perfect for visual learning and experimentation. 
                 </p>
-                <p>
+                <p xml:id="auto_1rb9brul">
                     <url href="https://www.geogebra.org/" />
                 </p>
             </li>

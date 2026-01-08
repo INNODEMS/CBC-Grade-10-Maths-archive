@@ -1,87 +1,87 @@
 <subsection xml:id="subsec-magnitude-of-a-vector">
     <title>Magnitude of a Vector</title>
-    <activity>
-        <introduction>
-            <p>
+    <activity xml:id="auto_j7972tl6">
+        <introduction xml:id="auto_oboswagr">
+            <p xml:id="auto_vs0t1wa6">
                <alert> Work in groups</alert>
             </p>
-            <p>
+            <p xml:id="auto_5ju8o8ua">
                 <alert>What you require: </alert> Graph paper
             </p>
         </introduction>
-        <task>
+        <task xml:id="auto_8eigclwp">
             <statement>
-                <p>
+                <p xml:id="auto_qrm88oiz">
                     Draw the <m>x</m> axis and <m>y</m> axis on the graph paper.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_gl38y2xr">
             <statement>
-                <p>
+                <p xml:id="auto_z5pw03ki">
                     Mark the coordinate <m>(0,0)</m> as the initial point <m>O</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_dkg1k06u">
             <statement>
-                <p>
+                <p xml:id="auto_v5vv3frl">
                     From Point <m>O</m>, move <m>3</m> units to the <alert>right</alert> along 
                     the <m>x</m> axis and <m>4</m> units upward in the <m>y</m> axis.
                      Mark this new position as Point <m>A</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_a0jhsbet">
             <statement>
-                <p>
+                <p xml:id="auto_sed9lihn">
                     Draw a directed line from point <m>O</m> to point <m>A</m> to represent <m>\overrightarrow{OA}</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_gx4earh7">
             <statement>
-                <p>
+                <p xml:id="auto_rx72ulq7">
                     Use a ruler to measure the length of <m>\overrightarrow{OA}</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_e9210re7">
             <statement>
-                <p>
+                <p xml:id="auto_n5jres25">
                     Analyze the relationship between the <m>x</m> displacement, 
                     <m>y</m> displacement, and the length of <m>\overrightarrow{OA}</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_d2aq4wok">
             <statement>
-                <p>
+                <p xml:id="auto_8blbn45y">
                     Discuss and share your findings with your classmates in the class.
                 </p>
             </statement>
         </task>
     </activity>
-    <p>
+    <p xml:id="auto_2q5d7a19">
         <m>\textbf{Key Takeaway}</m>
     </p>
-    <p>
+    <p xml:id="auto_0kps78a4">
         The <alert>magnitude</alert> of <m>\overrightarrow{AB}</m> in 
         <xref ref="magnitude-vect-1"/> can be denoted as <m>|\mathbf{AB}|</m>.
         The magnitude of <m>\overrightarrow{AB}</m> represents the distance between
         point <m>\text{A}</m> and point <m>\text{B}</m>.
     </p>
-    <p>
+    <p xml:id="auto_1puiq76b">
         We can represent the components of <m>\overrightarrow{AB}</m> as 
         <m>\begin{pmatrix} x \\ y \end{pmatrix}</m>, where 
         <m>x</m> represents the horizontal displacement and <m>y</m> 
         represents the vertical displacement.
     </p>
-    <p>
+    <p xml:id="auto_6fap0r6q">
         We determine the magnitude of <m>\overrightarrow{AB}</m>
         by applying <alert>Pythagorean theorem</alert> as shown below.
     </p>
-    <p>
+    <p xml:id="auto_29jkkl0i">
         <me>
             |\mathbf{AB}| =  \sqrt{x^2 + y^2}
         </me>
@@ -130,21 +130,21 @@
             </latex-image>
         </image>
     </figure>
-    <!-- <p>
+    <!-- <p xml:id="auto_ke8gc9o7">
         We use pythagorean formula to find the magnitude of a column vector.
         A vector <m>\mathbf{AB}</m> represented as 
         <m>\begin{pmatrix}x \\ y \end{pmatrix}</m> where <m>x</m> is the horizontal
         displacement and <m>y</m> is vertical displacement, we find its magnitude by 
         applying <m>\sqrt{x^2 + y^2}</m>.
     </p> -->
-    <p>
+    <p xml:id="auto_k0mvcdk9">
         The magnitude of a vector is always <alert>positive</alert>
         since <m>x</m> and <m>y</m> components are squared, 
         resulting in <m>x^2</m> and <m>y^2</m>, both of which are <alert>non-negative</alert>.
     </p>
-    <example>
+    <example xml:id="auto_7tfs897m">
         <statement>
-            <p>
+            <p xml:id="auto_j4easpta">
                 Determine the magnitude of <m>\overrightarrow{AB}</m> as shown in the <xref ref="magnitude-of-vect"/> below.
             </p>
             <figure xml:id="magnitude-of-vect">
@@ -184,10 +184,10 @@
             </figure>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_04xnrv3t">
                 To find the magnitude of <m>\overrightarrow{AB}</m>, we apply pythagora's theorem to find the length <m>\textbf{AB}</m>.
             </p>
-            <p>
+            <p xml:id="auto_f3h75gab">
                 <md>
                     <mrow> |\textbf{AB}| \amp = \sqrt{\text{(AC)}^2 + \text{(CB)}^2 } </mrow>
                     <mrow> \amp = \sqrt{7^2 + 24^2} </mrow>
@@ -196,84 +196,84 @@
                     <mrow> \amp = 25 </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_036ya33q">
                 Hence, the magnitude of <m>\overrightarrow{AB}</m> represented as <m>|\textbf{AB}|</m> is <m>25.</m>
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_20yyt8u1">
         <statement>
-            <p>
+            <p xml:id="auto_kz8ouape">
                 
             </p>
-            <p>
+            <p xml:id="auto_l7o0sz72">
                 Given that <m>a=\binom{2}{4}</m>, <m>b=\binom{-2}{2.5}</m>, <m>c=\binom{6}{-4}</m> and <m>r=a+2b-c</m>. Find <m>|r|</m>
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_2hrs5e7e">
                 <m>r=a+2b-c</m>.
             </p>
 
-            <p>
+            <p xml:id="auto_majwvll3">
                 Substituting the values of <m>a</m>, <m>b</m> and <m>c</m> into the equation;
             </p>
 
-            <p>
+            <p xml:id="auto_jc3voch3">
                 <m>r=\binom{2}{4}+ 2\binom{-2}{2.5}-\binom{6}{-4}</m>
             </p>
 
-            <p>
+            <p xml:id="auto_exo7lzei">
                 <m>r=\binom{2}{4}+ \binom{-4}{5}-\binom{6}{-4}</m>
             </p>
 
-            <p>
+            <p xml:id="auto_zmc3hpu0">
                 <m>r=\binom{2+(-4)-6}{4+5-(-4)}</m>
             </p>
 
-            <p>
+            <p xml:id="auto_pwbvrg6g">
                 <m>r=\binom{-8}{13}</m>
             </p>
 
-            <p>
+            <p xml:id="auto_jx1ycrzj">
                 <m>|r|=\sqrt{(-8)^2+13^2}=\sqrt{64+169}=\sqrt{233}</m>
             </p>
 
-            <p>
+            <p xml:id="auto_f7x196ks">
                 <m>r=15.26</m>
             </p>
         </solution>
     </example>
     <exercises xml:id="exercises-magnitude-of-vectors">
-        <introduction>
-            <p>
+        <introduction xml:id="auto_t238depx">
+            <p xml:id="auto_kwsuer85">
                 <!-- Find the magnitude of each of the following vectors: -->
             </p>
         </introduction>
-        <exercise>
+        <exercise xml:id="auto_hq2hime7">
             <statement>
-                <p>
+                <p xml:id="auto_3k50d3g8">
                     Find the magnitude of each of the following vectors:
                 </p>
-                <p>
-                    <ol marker="(a)" cols="4"> 
-                        <li>
-                            <p>
+                <p xml:id="auto_2nmk9ujf">
+                    <ol xml:id="auto_z6c8rnrf" marker="(a)" cols="4"> 
+                        <li xml:id="auto_j99335md">
+                            <p xml:id="auto_h3bpo03j">
                                 <m>\left( \begin{matrix} -6 \\ 8 \end{matrix}\right)</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_yfga72n8">
+                            <p xml:id="auto_vv91cmg6">
                                 <m>\left( \begin{matrix}  8 \\ 15 \end{matrix}\right)</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_27kz1hk2">
+                            <p xml:id="auto_8mi995ha">
                                 <m>\left( \begin{matrix}  -5 \\ 12 \end{matrix}\right)</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ruhfxmw3">
+                            <p xml:id="auto_h6iw29k9">
                                 <m>\left( \begin{matrix}  3 \\ 7 \end{matrix}\right)</m>
                             </p>
                         </li>

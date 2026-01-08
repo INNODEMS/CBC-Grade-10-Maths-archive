@@ -1,86 +1,86 @@
 <subsection xml:id="subsec-area-of-a-segment-of-a-circle">
     <title>Area of a Segment of a Circle</title>
     
-    <activity>
-        <p>
+    <activity xml:id="auto_dhtc0iii">
+        <p xml:id="auto_nb3pm90y">
             <m>\textbf{Work in groups}</m>
         </p>
-        <p>
+        <p xml:id="auto_i8cw8nfc">
             <term>What you require;</term> 
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_21nh8vt4">
+            <ul xml:id="auto_lrviv22r">
+                <li xml:id="auto_yv4tvkjw">
+                    <p xml:id="auto_hl79c4lc">
                         A compass,
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_4plzjy4d">
+                    <p xml:id="auto_396vgcuj">
                         A ruler,
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_wvp7o3qa">
+                    <p xml:id="auto_uwbqvuss">
                         A protractor,
                     </p>
                 </li>
                 
-                <li>
-                    <p>
+                <li xml:id="auto_8fpsvt1c">
+                    <p xml:id="auto_lpniqkb7">
                         A scientific calculator,
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_z4pbvo02">
+                    <p xml:id="auto_a832w0py">
                         A worksheet with given radii and angles
                     </p>
                 </li>
             </ul>
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_4bz2w4q8">
+            <ol xml:id="auto_7xk6au2g">
+                <li xml:id="auto_pvrt7l2g">
+                    <p xml:id="auto_sq9zalrz">
                          Use a compass to draw a circle of radius <m>r</m>.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_o5t4x3xg">
+                    <p xml:id="auto_wh69m1n7">
                         Draw a chord across the circle using a ruler.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_c7tkb24q">
+                    <p xml:id="auto_fm0s56ad">
                         Use a protractor to measure the angle subtended at the center by the chord.
                     </p>
-                    <p>
+                    <p xml:id="auto_jerx6pll">
                         Shade the segment formed
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_hqc2x3zv">
+                    <p xml:id="auto_obihy1bc">
                         Find the area of the segment part and record your results.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_wie5qlwq">
+                    <p xml:id="auto_7uup0n0j">
                         Perform the same process for different chords and angles eg <m>70^\circ, \,90^\circ,\,120^\circ,\,150^\circ...</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_6e6dq199">
+                    <p xml:id="auto_xlwqv598">
                         Discuss your work with other learners in your class.
                     </p>
                 </li>
             </ol>
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_kavwwtkq">
         <m>\textbf{Key Takeaway}</m>
     </p>
 
-    <p>
+    <p xml:id="auto_5dspgbjs">
         A <m>\textbf{segment} </m> is the region of a circle bounded by a chord and an arc as shown in the figure below.
     </p>
     <image width="50%">
@@ -128,23 +128,23 @@
         
         
     </image>
-    <p>
+    <p xml:id="auto_egcc3lxk">
         The shaded region is a segment of the circle with centre <m>O</m> and the radius <m>q</m>
     </p>
-    <p>
+    <p xml:id="auto_slnco0k7">
         <m>\textbf{Area of a segment of a circle.}</m>
     </p>
-    <p>
+    <p xml:id="auto_a0j28hof">
         The area of a segment is given by;
     </p>
-    <p>
+    <p xml:id="auto_bf7y282z">
         <m> \text{Area of a segment}=\text{Area of sector}-\text{Area of  triangle}</m>
     </p>
     
 
-    <example>
+    <example xml:id="auto_fcapy6dv">
         <statement>
-            <p>
+            <p xml:id="auto_gtpdx3tf">
                 A chord in a circle of radius <m>7\, cm</m> subtends an angle of <m> 75^\circ</m> at the center as shown below. Find the area of the segment.
             </p>
             <image width="50%">
@@ -184,16 +184,16 @@
             </image>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_iidoq14a">
                 To find the area of the segment, you the area of the triangle and subtract from the area of the sector.
             </p>
-            <p>
+            <p xml:id="auto_m6z7nm2d">
                 <m>\textbf{Area of sector }</m>
             </p>
-            <p>
+            <p xml:id="auto_8z8u1ey8">
                 <m>A= \frac{\theta}{ 360} \times \pi r^2</m>
             </p>
-            <p>
+            <p xml:id="auto_01r0zvjk">
                 <md>
                     <mrow> A=\amp \frac{75^\circ}{ 360} \times \frac{22}{7} \times  7^2 </mrow>
                     <mrow> =\amp \frac{5}{24} \times \frac{22}{7} \times 49</mrow>
@@ -204,16 +204,16 @@
                 
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_5mezwemr">
                 <m>\textbf{Area of a triangle }</m>
             </p>
-            <p>
+            <p xml:id="auto_kfme0a7a">
                 <m>A= \frac{1}{2} ab sin \,\theta</m>
             </p>
-            <p>
+            <p xml:id="auto_zqrausqc">
                 Where <m>a=7\,cm \,\text{and} \,b= 7 \,cm</m>
             </p>
-            <p>
+            <p xml:id="auto_t4w8enrw">
                 <md>
                     <mrow> A=\amp  </mrow>
                     <mrow> =\amp \frac{1}{2} \times  7 \times 7\times \times  sin \,75^\circ</mrow>
@@ -225,10 +225,10 @@
                 
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_3vvvzjbj">
                 Therefor,
             </p>
-            <p>
+            <p xml:id="auto_6gc53mlo">
                 <md>
                     <mrow>A= \amp 32.0833 \,cm^2- 23.6652 \,cm^2 </mrow>
                     <mrow>= \amp 8.4181\,cm^2</mrow>
@@ -236,9 +236,9 @@
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_8iw37flu">
         <statement>
-            <p>
+            <p xml:id="auto_24bgsha1">
                 A chord XY of length <m>14 \,cm</m> is
                 drawn in a circle with centre O and
                 radius <m>8 cm</m>, as in the figure below
@@ -288,33 +288,33 @@
                 
                 
             </image>
-            <p>
+            <p xml:id="auto_hpnrhhyg">
                 Calculate:
             </p>
-            <p>
-                <ol marker="(a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_1qie0it7">
+                <ol xml:id="auto_vhimws7t" marker="(a)">
+                    <li xml:id="auto_7706tyua">
+                        <p xml:id="auto_hsa8i0wd">
                             the distance ON.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_bk385uxf">
+                        <p xml:id="auto_9hnreilu">
                             the area of the sector OXPY.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ygrtn0ht">
+                        <p xml:id="auto_yr6begf3">
                             the area of triangle OXY
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_6oo0dz99">
+                        <p xml:id="auto_f07vul8t">
                             the area of the minor segment.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_xtwhwu3a">
+                        <p xml:id="auto_dmecfxmm">
                             the area of the major segment.
                         </p>
                     </li>
@@ -322,18 +322,18 @@
             </p>
         </statement>
         <solution>
-            <p>Given a circle with center <m>O</m>, radius 
+            <p xml:id="auto_svs2ekfy">Given a circle with center <m>O</m>, radius 
             <m>8</m> cm, and a chord <m>XY</m> of length <m>14\,cm</m> , 
             we find the required values step by step.</p>
-            <p>
-                <ol marker="(a)">
-                    <li>
-                        <p>Finding the Distance <m>\text{ON}</m></p>
-                        <p>
+            <p xml:id="auto_jvhf4y2v">
+                <ol xml:id="auto_hy0t5yca" marker="(a)">
+                    <li xml:id="auto_gi9uakzb">
+                        <p xml:id="auto_fo7l65vh">Finding the Distance <m>\text{ON}</m></p>
+                        <p xml:id="auto_lrjbw37o">
                             Since ON is the perpendicular bisector of XY, 
                             we use the right triangle ONX where:
                         </p>
-                        <p>
+                        <p xml:id="auto_y8xal4a6">
                             <md>
                                 <mrow> \text{OX}=\amp 8\,cm (\text{radius}) </mrow>
                                 <mrow> \text{NX}=\amp \frac{\text{XY}}{2} </mrow>
@@ -341,10 +341,10 @@
                                 <mrow>= \amp 7\,cm</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_7pll2uqi">
                             Using Pythagoras' Theorem in <m>\triangle</m> ONX:
                         </p>
-                        <p>
+                        <p xml:id="auto_mp7cmqji">
                             <md>
                                 <mrow>\text{ON}^2+ \text{NX}^2 =\amp \text{OX}^2</mrow>
                                 <mrow> \text{ON}^2+ 7^2= \amp 8^2 </mrow>
@@ -356,14 +356,14 @@
                             </md>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_dp15jmwq">
+                        <p xml:id="auto_8k1drarz">
                             Finding the area of sector OXPY.
                         </p>
-                        <p>
+                        <p xml:id="auto_v77fq9uc">
                             Finding the <m>\angle</m> XOY which is given by:
                         </p>
-                        <p>
+                        <p xml:id="auto_3vp9oxa2">
                             <md>
                                 <mrow> cos\,\theta= \amp  (\frac{\text{XN}}{\text{XO}} )</mrow>
                                 <mrow> =\amp \frac{7}{8} </mrow>
@@ -372,14 +372,14 @@
                                 <mrow> =\amp 28.9550^\circ </mrow>
                             </md>
                         </p>
-                        <p>therefor, <m>\angle \text{XOY}= 28.9550^\circ\times 2</m> </p>
-                        <p>
+                        <p xml:id="auto_2wac52je">therefor, <m>\angle \text{XOY}= 28.9550^\circ\times 2</m> </p>
+                        <p xml:id="auto_0dxlll35">
                             <me>=57.9100^\circ</me>
                         </p>
-                        <p>
+                        <p xml:id="auto_aubtk3j2">
                             The area of a sector is:
                         </p>
-                        <p>
+                        <p xml:id="auto_c33owhs0">
                             <md>
                                 <mrow> A=\amp  \frac{\theta}{360} \times \pi r^2</mrow>
                                 <mrow> =\amp \frac{57.9100}{360} \times \pi 8^2 </mrow>
@@ -389,16 +389,16 @@
                                 
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_0uqf4hh4">
                             Therefore, area of sector OXPY <m>=  32.3561 \,cm^2</m>
                         </p>
 
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_u21th3pd">
+                        <p xml:id="auto_4bmfl5mq">
                             Finding the area of triangle OXY
                         </p>
-                        <p>
+                        <p xml:id="auto_1zl5uxkr">
                             <md>
                                 <mrow> \text{Area}= \amp \frac{1}{2} \times \text{base} \times \text{height} </mrow>
                                 <mrow> =\amp  \frac{1}{2} \times 14 \times 3.87 \,cm </mrow>
@@ -407,14 +407,14 @@
                             </md>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_clu31w9w">
+                        <p xml:id="auto_bcyqxoff">
                             Finding the area of the minor segment.
                         </p>
-                        <p>
+                        <p xml:id="auto_vgq9ksyj">
                             <m>\text{Area of minor segment}=\text{Area of sector}- \text{Area of} \triangle \text{OXY}</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_opeyfur3">
                             <md>
                                 <mrow> \text{Area of minor segment}=\amp  </mrow>
                                 <mrow> =\amp 32.3561 \,cm^2-27.09 \,cm^2 </mrow>
@@ -422,17 +422,17 @@
                             </md>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_lvxousag">
+                        <p xml:id="auto_0h0r71t2">
                             Finding the area of the major segment
                         </p>
-                        <p>
+                        <p xml:id="auto_8ptsx95p">
                             Area of major segment <m>=</m> Total circle area<m>-</m>Area of minor segment
                         </p>
-                        <p>
+                        <p xml:id="auto_a8b11jxw">
                             Area of a circle.
                         </p>
-                        <p>
+                        <p xml:id="auto_86uuu3o8">
                             <md>
                                 <mrow>A=  \amp \pi r^2 </mrow>
                                 <mrow> =\amp \frac{22}{7} \times 8^2 </mrow>
@@ -441,10 +441,10 @@
                                 
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_t5cbpoo1">
                             Therefore, Area of major segment is 
                         </p>
-                        <p>
+                        <p xml:id="auto_k9g8l652">
                             <md>
                                 <mrow>= \amp 201.1429 \,cm^2- 5.2661\,cm^2</mrow>
                                 <mrow> =\amp 195.8768\,cm^2 </mrow>
@@ -460,13 +460,13 @@
 
 
 
-    <p>
+    <p xml:id="auto_tccl621e">
         <m>\textbf{Exercises}</m>
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_wqeug5zu">
+        <ol xml:id="auto_iolnikjt">
+            <li xml:id="auto_djbbcoch">
+                <p xml:id="auto_txuuw4pi">
                     In the figure below, ADC is a chord
                     of a circle with centre O passing
                     through A, B and C. BD is a
@@ -509,43 +509,43 @@
                 </image>
 
 
-                <p>
+                <p xml:id="auto_cm2o7ms4">
                     Calculate:
                 </p>
-                <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_f980nq76">
+                    <ol xml:id="auto_frbim5vi" marker="(a)">
+                        <li xml:id="auto_wmf992mj">
+                            <p xml:id="auto_m8gttaei">
                                 the radius OA of the circle.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ad9hqwlz">
+                            <p xml:id="auto_xny033p7">
                                 the area of the sector OABC.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_dgezws8d">
+                            <p xml:id="auto_v1e2xvhn">
                                 the area of the segment ABCD
                             </p>
                         </li>
                     </ol>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_l1azftql">
+                <p xml:id="auto_mjgbg928">
                     A circular table has a radius of <m>15 \,cm</m>. A slice of cake is cut out, forming a <m>75^\circ </m> segment. 
                     Find the area of the cake slice not covered by the straight cut
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_viunx8kw">
+                <p xml:id="auto_im9w8hmd">
                     A wheel of a car has a radius of <m>30 \,cm</m>. A mudguard covers a <m>60^\circ</m> segment of the wheel. 
                     Find the area of the covered segment.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_28169ver">
+                <p xml:id="auto_x97wgxhm">
                     A circular park has a radius of <m>20</m> meters. A walking path cuts across the park, 
                     forming a chord that subtends an angle of <m>120^\circ</m> at the center as shown below.
                 </p>
@@ -583,8 +583,8 @@
                    
                 </image>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_ntecezjz">
+                <p xml:id="auto_floyqa8q">
                     A chord XY subtends an angle of
                     <m>120^\circ</m> at the centre of a circle of
                     radius <m>13\, cm</m>. Calculate the area of

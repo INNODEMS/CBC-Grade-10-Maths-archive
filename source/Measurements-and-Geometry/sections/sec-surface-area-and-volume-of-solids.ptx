@@ -2,30 +2,30 @@
 
 <section xml:id="sec-section-surface-area-and-volume-of-solids" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Surface Area and Volume of Solids</title>
-    <introduction>
+    <introduction xml:id="auto_69xlhynb">
     <title>Surface Area </title>
-    <activity>
+    <activity xml:id="auto_0z7ggmp7">
         <statement>
-            <p>
+            <p xml:id="auto_w69rcyz5">
                 <m>\textbf{Materials Needed:}</m>
-                <ol>
-                    <li>
-                        <p>
+                <ol xml:id="auto_w2el02gy">
+                    <li xml:id="auto_p7xlq7c6">
+                        <p xml:id="auto_uhmwvsdi">
                             Solids made of cardboard or plastic (cube, rectangular prism, cylinder, cone, pyramid, sphere)
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_dwjxckc9">
+                        <p xml:id="auto_a9ucjgfu">
                             Grid paper or plain paper
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_lwg5h7ui">
+                        <p xml:id="auto_6xl3rd8m">
                             Scissors, rulers, tape, glue and String (for measuring curved edges like the circumference of a circle)
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_xk5bcr98">
+                        <p xml:id="auto_a5s0iwbc">
                             Pre-made nets of solids (optional)
 
 
@@ -33,40 +33,40 @@
                     </li>
                 </ol>
                 </p>
-                <p>
-                <ul>             
-                    <li>
-                        <p>
+                <p xml:id="auto_3q8of8ka">
+                <ul xml:id="auto_b0vipjcz">             
+                    <li xml:id="auto_d8qav8si">
+                        <p xml:id="auto_9hls4se0">
                             Worksheet to record observations and answers
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_2lbdmetd">
+                        <p xml:id="auto_cjiaclyh">
                             Choose one solid object (e.g., cube, cone, cylinder). 
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_77b6zhmd">
+                        <p xml:id="auto_tzxtxowj">
                             Create a net for their object (either by unfolding a model or using printed templates).
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_0d3fc5hh">
+                        <p xml:id="auto_pqqw0bjb">
                             Trace the faces onto grid paper or measure them using a ruler or string.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_mf637b96">
+                        <p xml:id="auto_lgd8qxax">
                             Calculate the area of each face using appropriate formulas.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_i5mg1xw4">
+                        <p xml:id="auto_yti8vykg">
                             Add up all face areas to find the total surface area.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_uh23pzsn">
+                        <p xml:id="auto_jcnebcib">
                             For cylinders and cones, use a string to measure the curved part.
                         </p>
                     </li>
@@ -74,28 +74,28 @@
             </p>
         </statement>
     </activity>
-    <p>
+    <p xml:id="auto_znr2umzp">
     <m>\textbf{Extended Activity}</m>
     </p>
-    <p>
+    <p xml:id="auto_ydab2vh2">
                     Wrap or cover real items (e.g., a cereal box, soda can) using calculated surface area. Design a custom box or can with a specific surface area for packaging a product.
         
     </p>
-    <p>
+    <p xml:id="auto_ck2iawvq">
 <m>\textbf{Study Questions}</m>
-        <ol>
-            <li>
-                <p>
+        <ol xml:id="auto_zmelliol">
+            <li xml:id="auto_2gioybig">
+                <p xml:id="auto_pzq4fnlb">
                     How did your net help you find the surface area?
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_fe719ffa">
+                <p xml:id="auto_ctoa2lff">
                    What would happen if your object was twice as big — would surface area double? 
                 </p>
-            </li><li>
+            </li><li xml:id="auto_wx7stxpt">
                 
-                <p>
+                <p xml:id="auto_hlyfuakj">
                   Derive and apply surface area formulas using practical reasoning and measurement.
                     
                 </p>
@@ -106,23 +106,23 @@
         
     </p>
 
-        <p><m>\textbf{Key Takeaway}</m></p>
-    <p>
+        <p xml:id="auto_2c1q1h4w"><m>\textbf{Key Takeaway}</m></p>
+    <p xml:id="auto_dqzpxpg7">
 
         Surface area is the total area of the exposed or outer surfaces of a prism.
     </p>
-    <p>
+    <p xml:id="auto_lb3ia2bf">
         🔹A right prism is a geometric solid that has a polygon as its base and vertical faces perpendicular to the base.
         The base and top surface are the same shape and size. It is called a “right” prism because the angles between
         the base and faces are right angles.
     </p>
-    <p>
+    <p xml:id="auto_72m51tlu">
         🔹 The name given to the solid that is unfolded this way is called a net. When a prism is unfolded into a net, we can clearly see each of its faces. 
     </p>
-    <p>
+    <p xml:id="auto_brtkfd28">
         🔹 We can thereby clearly calculate the surface area by finding the area of each faces and add them all together to get the surface area of the Prism.
     </p>
-    <p>
+    <p xml:id="auto_xojjjhta">
        🔹 For example, If we are given a cylinder, the top and bottom faces are circles and the curved area is like a rectangle. So when finding it's surface area we find the area of the two circles and the area of the rectangle then we add all these areas all together to compute the cylinder's surface area.
     </p>
 

@@ -2,36 +2,36 @@
 
 <section xml:id="sec-section-trigonometry-1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Trigonometry 1</title>
-    <introduction>
-        <p>
+    <introduction xml:id="auto_ou9fget6">
+        <p xml:id="auto_cfpnd5k7">
             By the end of this topic, you should be able to:
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_nca86re8">
+            <ol xml:id="auto_hzip4gb6">
+                <li xml:id="auto_sxhwc1wk">
+                    <p xml:id="auto_6vuiy1kb">
                        Define and apply trigonometric ratios (sine, cosine, tangent).
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_16tbhamu">
+                    <p xml:id="auto_0yq0cwkf">
                         Use the Pythagorean Theorem to find missing sides in right-angled triangles.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_3vl8wjyv">
+                    <p xml:id="auto_35i63sxp">
                        
                         Solve for unknown sides and angles using trigonometric ratios.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_0xodta1s">
+                    <p xml:id="auto_knmgj5db">
                         Apply trigonometric values of special 
                         angles (<m>30^\circ, \,45^\circ, \,60^\circ</m>) in solving geometric problems.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_7yeq0cf0">
+                    <p xml:id="auto_3p7khkun">
                         Analyze and interpret relationships between angles and side lengths 
                         in various contexts to solve application problems.
                     </p>
@@ -40,10 +40,10 @@
         </p>
        
 
-       <!-- <p>
+       <!-- <p xml:id="auto_fxz9ccjt">
         <m>\textbf{Defination}</m>
        </p>
-        <p>
+        <p xml:id="auto_4ypa3gqh">
             <m>\textbf{Trigonometry}</m> is a branch of mathematics that studies the 
             relationships between the angles and sides of triangles. It is primarily concerned with 
             right-angled triangles and uses trigonometric functions such as <m>\sin</m> (sine),
@@ -52,32 +52,32 @@
 
         
 
-        <p>Right-angled triangles can be found in various real-life structures and objects. Some examples include:</p>
+        <p xml:id="auto_dcjg6rl2">Right-angled triangles can be found in various real-life structures and objects. Some examples include:</p>
         
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_ycvdsrdf">
+            <ul xml:id="auto_ixq0gruh">
+                <li xml:id="auto_5iae8411">
+                    <p xml:id="auto_7tduq3l9">
                         Staircases
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_kh56o747">
+                    <p xml:id="auto_z30re1ux">
                         Roof structures
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_2ydmlwcw">
+                    <p xml:id="auto_k77d433u">
                         Ladders against a wall
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_27xm1y4t">
+                    <p xml:id="auto_1626c8po">
                         Bridges and ramps
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_250macy6">
+                    <p xml:id="auto_kvde32q5">
                         Tree shadows
                     </p>
                 </li>

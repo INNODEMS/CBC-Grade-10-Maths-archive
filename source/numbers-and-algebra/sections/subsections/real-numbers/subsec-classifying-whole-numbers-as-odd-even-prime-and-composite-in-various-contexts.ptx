@@ -1,57 +1,57 @@
 <subsection xml:id="subsec-classifying-whole-numbers-as-odd-even-prime-and-composite-in-various-contexts" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Classifying whole numbers as odd, even, prime and composite in different situations</title>
-    <p>
+    <p xml:id="auto_01uo22kv">
         Whole numbers can be classified as odd, even, prime or composite based on their divisibility and factor properties.
     </p>
-    <activity>
+    <activity xml:id="auto_2wofkc6n">
         <statement>
-            <p>
+            <p xml:id="auto_zbrb5y6w">
                 
             </p>
-            <p>
-            <ol>
-                <li>
-                    <p>
+            <p xml:id="auto_sf6k0vir">
+            <ol xml:id="auto_b1kyafek">
+                <li xml:id="auto_m6v4i54k">
+                    <p xml:id="auto_djkft08h">
                         Working in groups, write numbers from <m>1</m> to <m>100</m>.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_ta1jnj3p">
+                    <p xml:id="auto_nhr6f7v2">
                         Sort the numbers you wrote down into odd or even.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_azugmhy6">
+                    <p xml:id="auto_ig0iut7a">
                         What patterns do you notice between even and odd numbers?
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_6k6192rh">
+                    <p xml:id="auto_7z2qtid6">
                         Identify prime and composite numbers from the list of even and odd numbers you have.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_8qh42ryq">
+                    <p xml:id="auto_bn0fe6hs">
                         Discuss how a number is classified.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_l6riyozn">
+                    <p xml:id="auto_u75d0rm9">
                         Identify prime numbers that are even.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_9910qai8">
+                    <p xml:id="auto_ukge2gtg">
                         Brainstorm a real life example where you can find odd, even, prime and composite numbers e.g pairs of shoes are even numbers.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_c2z546r1">
+                    <p xml:id="auto_ru5e396t">
                         Describe why classifying numbers in real-life could be useful.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_02x34hag">
+                    <p xml:id="auto_8jzgu8t4">
                         Share your work with your fellow learners.
                     </p>
                 </li>
@@ -60,127 +60,127 @@
         </statement>
     </activity>
     
-    <p>
+    <p xml:id="auto_ngedsi45">
         <m>\textbf{Even and Odd numbers}</m>
     </p>
-    <p>
+    <p xml:id="auto_3dgh2ild">
       <m>\textbf{Even numbers}</m> are numbers that are divisible by <m>2</m>.
     </p>
-    <p>
+    <p xml:id="auto_0hi2gxfr">
         <m>\textbf{Odd numbers}</m> are numbers that when divided by two, you get a remainder. 
     </p>
-    <p>
+    <p xml:id="auto_s0ckg3qf">
         <m>\textbf{Properties}</m>
     </p>
-    <p>
+    <p xml:id="auto_xk2jtz8r">
         <m>\textbf{Remark:}</m> We can only talk about even and odd numbers if they are integers (i.e., elements of <m>\mathbb{Z}</m>).
     </p>
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_80t9up73">
+        <ul xml:id="auto_xy2f5mmu">
+            <li xml:id="auto_c19b4hb8">
+                <p xml:id="auto_wk6xq2tg">
                   The sum or difference of two even numbers is even.  
                 </p>
-                <p>
+                <p xml:id="auto_gwb2xe56">
                     Example: <m>6 + 4 = 10</m> and <m>6-2 = 4</m>.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_feczzgu0">
+                <p xml:id="auto_se7ogz44">
                    The sum or difference of two odd numbers is even. 
                 </p>
-                <p>
+                <p xml:id="auto_p1v4hl9x">
                     Example: <m>7+3 = 10 </m> and <m>11-9 = 2</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_scbxwc79">
+                <p xml:id="auto_4j9yl17o">
                   The sum or difference of an even and an odd number is always odd.  
                 </p>
-                <p>
+                <p xml:id="auto_3bhe6nno">
                     Example: <m>8+ 5 = 13</m> and <m>8-5 = 3</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_udzd9dfi">
+                <p xml:id="auto_no07m2cf">
                     When two odd integers are multiplied, the result is always an odd number.
                 </p>
-                <p>
+                <p xml:id="auto_bls0px4k">
                     Example: <m>3 \times 3 = 9</m>
                 </p>
             </li>
-            <!-- <li>
-                <p>
+            <!-- <li xml:id="auto_p6f587nb">
+                <p xml:id="auto_38hx082e">
                     When two odd integers are divided, the result is always an odd number.
                 </p>
-                <p>
+                <p xml:id="auto_13h3tbim">
                     Example: <m>21 \div 3 = 7</m>
                 </p>
             </li> -->
-            <li>
-                <p>
+            <li xml:id="auto_26xa7ff3">
+                <p xml:id="auto_cw9i7a02">
                     When two even integers are multiplied, the result is an even number.
                 </p>
-                <p>
+                <p xml:id="auto_bnpdfbg7">
                    Example: <m>12 \times 12 = 144</m> <m></m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_v6fhyodn">
+                <p xml:id="auto_yw9eqtbt">
                     An even number multiplied by an odd number equals an even number.
                 </p>
-                <p>
+                <p xml:id="auto_3taj881l">
                    Example:  <m>12 \times 3 = 36</m>
                 </p>
             </li>
         </ul>
     </p>
-    <p>
+    <p xml:id="auto_oqwwchix">
        <m>\textbf{Criterion 1: How to Identify Even or Odd Integers}</m>          
     </p>
-    <p>
+    <p xml:id="auto_igk83o5z">
         A number is even if it ends with one of the digits: <m>0, 2, 4, 6, 8. </m> 
     </p>
-    <p>
+    <p xml:id="auto_gud9rfk6">
         A number is odd if it ends with one of the digits: <m>1, 3, 5, 7, 9.</m>
     </p>
-    <p>
+    <p xml:id="auto_2g3bavni">
         <m>\textbf{Note}:</m> This method works only for integers (whole numbers, including zero and negatives).
     </p>
-    <example>
+    <example xml:id="auto_0tzdlyyf">
         <statement>
-            <p>
+            <p xml:id="auto_3leemy6k">
               Classify the following numbers as even or odd:                                 
             </p>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_r83k5d3l">
+                <ol xml:id="auto_n4lzaq42" marker="a)">
+                    <li xml:id="auto_hfbesi1u">
+                        <p xml:id="auto_6ywup9h6">
                             <m>1107</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_d2izjc7r">
+                        <p xml:id="auto_7qduwdnp">
                             <m>2028</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_i38hjhg9">
+                        <p xml:id="auto_uy0un99p">
                             <m>3333</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_01jx4z3k">
+                        <p xml:id="auto_9ouj7g0e">
                             <m>5052</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_7p6vewcr">
+                        <p xml:id="auto_p3h2u6jx">
                             <m>1800</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_svq5vktw">
+                        <p xml:id="auto_uinjd612">
                             <m>1349</m>
                         </p>
                     </li>
@@ -189,35 +189,35 @@
         </statement>
         <solution>
 
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_t14ktpdu">
+                <ol xml:id="auto_tuufisdk" marker="a)">
+                    <li xml:id="auto_g5dhl35a">
+                        <p xml:id="auto_9949m2vl">
                             <m>1107</m> is an odd number since its last digit is <m>7</m>.
                         </p> 
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_dc73aygg">
+                        <p xml:id="auto_ilpi0j7v">
                             <m>2028</m> is an even number since its last digit is <m>8</m>.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_uk7dj1kh">
+                        <p xml:id="auto_4fh2hsel">
                             <m>3333</m> is an odd number since its last digit is <m>3</m>.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_gwb0d5cp">
+                        <p xml:id="auto_zzravdhr">
                             <m>5052</m> is an even number since its last digit is <m>2</m> .
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_86pp7vxn">
+                        <p xml:id="auto_jgpeegjn">
                               <m>1800</m> is an even number since its last digit is <m>0</m>.
                         </p>                                   
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_li2xqjn4">
+                        <p xml:id="auto_u875sduw">
                            <m>1349</m> is an odd number since it ends with <m>9</m>.
                         </p>
                     </li>
@@ -225,93 +225,93 @@
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_fhqv9t43">
         <statement>
-            <p>
+            <p xml:id="auto_ptll3kvt">
                 Kirui  has <m>35</m> cows in his farm and wants to group them equally into <m>2</m> pens. Will each pen have an equal number of cows? Explain using even and odd number properties.
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_nci55xkb">
                 First we identify whether <m>35</m> is even or odd.
             </p>
-            <p>
+            <p xml:id="auto_g9ih6fqy">
                 Since the last digit is <m>5</m>, this makes <m>35</m> is an odd number.
             </p>
-            <p>
+            <p xml:id="auto_ptjoqaba">
                 An odd number cannot be divided evenly into equal groups.
             </p>
-            <p>
+            <p xml:id="auto_1czn0rdy">
                 The best we can do in this case is to divide the cows into two groups: one with <m>18</m> cows and the other <m>17</m> cows. This means it's not possible to split the cows evenly across all pens.
             </p>
         </solution>
     </example>
-    <p>
+    <p xml:id="auto_lwf0gmvs">
         <m>\textbf{ Exercise}</m>
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_yrm383dx">
+        <ol xml:id="auto_ohbs62co">
+            <li xml:id="auto_fnlw87lx">
+                <p xml:id="auto_3je4j8pk">
                     Classify the following numbers as even or odd using the given criterion.
                 </p>
-                <p>
-                    <ol marker="a)" cols="3">
-                        <li>
-                            <p>
+                <p xml:id="auto_wtsvw5rg">
+                    <ol xml:id="auto_8hbrqhv9" marker="a)" cols="3">
+                        <li xml:id="auto_m7y252e6">
+                            <p xml:id="auto_hutsw0hg">
                                 <m>1008</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_l55l8e67">
+                            <p xml:id="auto_t5yttat1">
                                 <m>1521</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_0xljwgna">
+                            <p xml:id="auto_i48qv4wk">
                                 <m>2117</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_lc0nyvzp">
+                            <p xml:id="auto_41qjdt36">
                                 <m>625</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_w6jb5fxy">
+                            <p xml:id="auto_2bctrfzj">
                                 <m>1314</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_78u3sxvq">
+                            <p xml:id="auto_lyja6h89">
                                 <m>1703</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_15ic6oh3">
+                            <p xml:id="auto_dniwav54">
                                 <m>9272</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_wy8fmfjj">
+                            <p xml:id="auto_ea4pp5ub">
                                 <m>22801</m>
                             </p>
                         </li>
                     </ol>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_9l3pz7l0">
+                <p xml:id="auto_wo2lpjdv">
                     List all the numbers between <m>8102</m> and <m>8130</m> and identify odd and even number from the range.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_yoktn1xw">
+                <p xml:id="auto_aia4nc57">
                     Find the sum of the first <m>20</m> numbers and determine if the result is odd or even.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_lm2bp80j">
+                <p xml:id="auto_zpksg1f6">
                     A grade <m>10</m> class has <m>52</m> students and their class teacher wanted to group them in pairs.
                     Will each group have an equal number of students? Explain using odd or even properties.
                 </p>
@@ -319,133 +319,133 @@
            
         </ol>
     </p>
-    <p>
+    <p xml:id="auto_1ol3gwi0">
         <m>\textbf{Further activity}</m>
     </p>
-    <p>
+    <p xml:id="auto_waituyby">
        Mutula is organizing a party, and he has <m>35</m> party hats. 
        Can Mutula arrange the hats in rows where each row has the same number of hats? What does this tell you about the number <m>35</m>? 
     </p>
-    <p>
+    <p xml:id="auto_t86debjb">
         <m>\textbf{Prime and composite numbers}</m>
     </p>
-    <p>
+    <p xml:id="auto_wafzytw0">
         <m>\textbf{A prime number}</m> is a number that has only two factors, that is, <m>1</m> and itself. Example:<m>2,3,5,7,11,...</m>
 
     </p>
-    <p>
+    <p xml:id="auto_mqfcs8xh">
         <m>\textbf{A factor}</m> of a number is a natural number that divides it exactly with no remainder.
     </p>
-    <p>
+    <p xml:id="auto_61ju2i2y">
         For example, <m>6</m> is not a prime number because it has more than two factors: <m>1, 2, 3,</m> and <m>6</m>. That is, <m>6 = 1 \times 6</m> and <m>6 = 2 \times 3</m>.
     </p>
-    <p>
+    <p xml:id="auto_3kmat4ob">
         To identify if a number is prime, check if the number has two factors: <m>1</m> and itself.
     </p>
-    <p>
+    <p xml:id="auto_rdr7souk">
         <m>\textbf{Composite numbers}</m> are natural numbers greater than <m>1</m> that have more than two factors.
     </p>
-    <p>
+    <p xml:id="auto_ttam72uw">
         Examples: <m>4(\text{factors}:\, 1,2,4), 6(\text{factors:} \,1,2,3,6), 9(\text{factors:} \,1,3,9)</m>. Hence <m>4,6</m> and <m>9</m> are composite numbers since they have more than <m>2</m> factors.
     </p>
-    <p>
+    <p xml:id="auto_56uf6w2n">
         To identify if a number is composite, check if the number has more than two factors.  In other words, if it can be divided exactly by numbers other than 1 and itself, then it is a composite number.
     </p>
-    <p>
+    <p xml:id="auto_shv3notq">
         Examples:
     </p>
-    <p>
-        <ol marker="a.">
-            <li>
-                <p>
+    <p xml:id="auto_5mksz9gd">
+        <ol xml:id="auto_pomgj5vw" marker="a.">
+            <li xml:id="auto_03l95thf">
+                <p xml:id="auto_dt3oncgp">
                     <m>4</m> is composite because <m>4 = 1 \times 4 </m> and <m>2 \times 2 </m>.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_3eji68cd">
+                <p xml:id="auto_u2pjy0pe">
                     <m>9</m> is composite because <m>9 = 1 \times 9</m> and <m>3 \times3</m>.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_4g63rx0y">
+                <p xml:id="auto_r9r07po8">
                     <m>10</m> is composite because <m>10 = 1 \times 10</m> and <m>2 \times 5</m>
                 </p>
             </li>
         </ol>
     </p>
-    <p>
+    <p xml:id="auto_nmqq8wdn">
         <m>\textbf{NOTE:}</m> <m>0</m> and <m>1</m> are neither prime nor composite.
     </p>
-    <p>
+    <p xml:id="auto_ujk7p2cb">
      <m>\textbf{Properties}</m>   
     </p>
-    <p>
+    <p xml:id="auto_fmh6qzsw">
         Every composite number has prime factors. That is, it can be broken down into a product of prime numbers.
     </p>
-    <p>
+    <p xml:id="auto_c1rm9acd">
         This helps reinforce the idea of prime factorization, which is a key property of composite numbers.
     </p>
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_iirj8ps2">
+        <ul xml:id="auto_6m2h0qfk">
+            <li xml:id="auto_w21cxkoh">
+                <p xml:id="auto_smtdul41">
                    The only even prime number is <m>2</m> .
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_p5vau3c4">
+                <p xml:id="auto_vjh67e61">
                     All other even numbers greater than <m>2</m> are composite. 
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_whu9x0pt">
+                <p xml:id="auto_itxkkuud">
                    The smallest composite number is <m>4</m>.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_vjb0yoou">
+                <p xml:id="auto_lh03wn1h">
                     Odd composite numbers are odd natural numbers greater than <m>1</m> that are not prime (e.g., <m> 9, 15, 21,...)</m>. 
                 </p>
             </li>
         </ul>
     </p>
-    <p>
+    <p xml:id="auto_42qcn89x">
         Think of prime numbers as building blocks, and composite numbers as being made by combining those blocks.
     </p>
-    <example>
+    <example xml:id="auto_uufvje05">
         <statement>
-            <p>
+            <p xml:id="auto_8omfow0j">
                Which of the following numbers are prime and which are composite? 
             </p>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_1ec1wb3b">
+                <ol xml:id="auto_7bbv4tll" marker="a)">
+                    <li xml:id="auto_r3tc8m3u">
+                        <p xml:id="auto_nj4mhirn">
                             <m>1021</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_jtifnxlb">
+                        <p xml:id="auto_4rkbcbt6">
                             <m>1111</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_sj84odqw">
+                        <p xml:id="auto_xvkr10q3">
                             <m>1999</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_nbmmy6ln">
+                        <p xml:id="auto_fn5pksb2">
                             <m>2000</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_w6xmgfxj">
+                        <p xml:id="auto_99jp900v">
                             <m>3011</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_cqash2dt">
+                        <p xml:id="auto_v0nqbf3s">
                             <m>3500</m>
                         </p>
                     </li>
@@ -453,50 +453,50 @@
             </p>
         </statement>
         <solution>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_u28c36ka">
+                <ol xml:id="auto_hzy3hpfo" marker="a)">
+                    <li xml:id="auto_556eq2ht">
+                        <p xml:id="auto_m98cd2lk">
                             <m>1021</m> has no factors other than <m>1</m> and <m>1021</m> itself.
                         </p>
-                        <p>
+                        <p xml:id="auto_gc1ka8jc">
                             Hence <m>1021</m> is a prime number.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_m94eipbz">
+                        <p xml:id="auto_btgctc6p">
                             <m>1111 = 11 \times 101</m> meaning it is divisible by both <m>11</m> and <m>101</m>. it is also divisible by <m>1</m> and itself.
                         </p>
-                        <p>
+                        <p xml:id="auto_73a7af7x">
                             Therefore, <m>1111</m> is a composite number.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_5cd2se0j">
+                        <p xml:id="auto_208e9945">
                             <m>1999</m> cannot be divided by any number other than <m>1</m> and <m>1999</m> itself.
                         </p>
-                        <p>
+                        <p xml:id="auto_v50uupff">
                             This means that <m>1999</m> is a prime number.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_njso2ax1">
+                        <p xml:id="auto_lie1vrdz">
                             <m>2000 = 2^4 \times 5^3</m> which implies that <m>2</m> and <m>5</m> are its factors. Also, it is divisible by <m>1</m> and itself, <m>20</m> and <m>100</m>, <m>2</m> and <m>1000</m>.
                         </p>
-                        <p>
+                        <p xml:id="auto_sjzu7dxk">
                             Therefore, <m>2000</m> is a composite number
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_nqv7plti">
+                        <p xml:id="auto_dzaa71qh">
                             <m>3011</m> has no factors other than <m>1</m> and <m>3011</m> itself, making it a prime number.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_nu1wnc55">
+                        <p xml:id="auto_wn4s5rxg">
                             <m>3500 = 2^2 \times 5^3 \times 7</m> meaning <m>3500</m> has other factors other than <m>1</m> and <m>3500</m>.
                         </p>
-                        <p>
+                        <p xml:id="auto_wzk1w72f">
                             Hence <m>3500</m> is a composite number.
                         </p>
                     </li>
@@ -505,155 +505,155 @@
             
         </solution>
     </example>
-    <exercise>
+    <exercise xml:id="auto_1a4uibuc">
         <title>Classifying Numbers as Even or Odd</title>
 
-        <introduction>
-            <p>Load the question by clicking the button below.</p>
+        <introduction xml:id="auto_37a2r3fn">
+            <p xml:id="auto_tjibnrqv">Load the question by clicking the button below.</p>
         </introduction>
 
         <stack label="classify-even-odd" source="stack/1-0-Numbers-Algebra/Real-Numbers/Classifying-whole-numbers-as-odd,-even,-prime-and-composite-in-d/Classifying-numbers-as-even-or-odd.xml"/>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_24fu17g6">
         <title>Classifying a Number as Odd, Even, Prime or Composite</title>
 
-        <introduction>
-            <p>Load the question by clicking the button below.</p>
+        <introduction xml:id="auto_vrbnwj5l">
+            <p xml:id="auto_7d1nbcmz">Load the question by clicking the button below.</p>
         </introduction>
 
         <stack label="classify-number-all" source="stack/1-0-Numbers-Algebra/Real-Numbers/Classifying-whole-numbers-as-odd,-even,-prime-and-composite-in-d/Classifying-a-given-number-as-odd,-even,-prime-or-composite.xml"/>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_2eyee9sa">
         <title>Classification of Prime and Composite Numbers</title>
 
-        <introduction>
-            <p>Load the question by clicking the button below.</p>
+        <introduction xml:id="auto_1ur9832o">
+            <p xml:id="auto_2d6tchg5">Load the question by clicking the button below.</p>
         </introduction>
 
         <stack label="classify-prime-composite" source="stack/1-0-Numbers-Algebra/Real-Numbers/Classifying-whole-numbers-as-odd,-even,-prime-and-composite-in-d/Classification-of-prime-and-composite-numbers-from-a-given-list.xml"/>
     </exercise>
-    <p>
+    <p xml:id="auto_mcyze5c1">
         <m>\textbf{ Exercise}</m>
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_y5ipt2v4">
+        <ol xml:id="auto_sybyn42f">
+            <li xml:id="auto_dxhlpz0v">
+                <p xml:id="auto_azc3gyh2">
                   Classify the following numbers as prime or composite.
                 </p>
-                <p>
-                    <ol marker="a)" cols="3">
-                        <li>
-                            <p>
+                <p xml:id="auto_hbyfso39">
+                    <ol xml:id="auto_cflfjnhf" marker="a)" cols="3">
+                        <li xml:id="auto_e42p40v3">
+                            <p xml:id="auto_gf6aeicy">
                                 <m>1004</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_2h70nws0">
+                            <p xml:id="auto_5kyhs9nt">
                                 <m>1009 </m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_omvt0d1r">
+                            <p xml:id="auto_5489w2ap">
                                 <m>1031</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_x19wap95">
+                            <p xml:id="auto_55ulgw2j">
                                 <m>1050</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_gy8edmvb">
+                            <p xml:id="auto_6fhh7zqo">
                                 <m>1061</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_myohguz3">
+                            <p xml:id="auto_d3k0xu20">
                                 <m>1033</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_5jfg96ef">
+                            <p xml:id="auto_60wxd89h">
                                 <m>1049</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_cydgcy0z">
+                            <p xml:id="auto_ei85zp93">
                                 <m>3092</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_c0j32qhy">
+                            <p xml:id="auto_friawloc">
                                 <m>2046</m>
                             </p>
                         </li>
                     </ol>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_1acltt7l">
+                <p xml:id="auto_i7qdo1hd">
                     Simplify each of the following expressions and state whether the result is a prime or composite number.
                 </p>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_kewru94c">
+                    <ol xml:id="auto_rklpa6od" marker="a)">
+                        <li xml:id="auto_b0rxtr0n">
+                            <p xml:id="auto_z3afp2t3">
                                 <m>1024 \times 5 \div 4</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_41lxm41a">
+                            <p xml:id="auto_y0cn2lkm">
                                 <m>\sqrt{144} \times 3 - 9 +4</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_aknroino">
+                            <p xml:id="auto_0a2yzc8s">
                                 <m>\sqrt{64} \times 5</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_c8ijy7as">
+                            <p xml:id="auto_6x6brcrb">
                                 <m>4^2 \times 2 + 4</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_hw7le662">
+                            <p xml:id="auto_h1yviw81">
                                 <m> 49^2 + 6 \div 7</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_bc6do63s">
+                            <p xml:id="auto_5b3qcb3u">
                                 <m>\sqrt{25} \times 2 - 8</m>
                             </p>
                         </li>
                     </ol>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_lywjv4ia">
+                <p xml:id="auto_ux0wsuyn">
                     The number <m>51</m> is suspected to be prime.  Use divisibility rules or the factorization method to determine whether it is a prime or composite number.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_7bmxawdv">
+                <p xml:id="auto_5b9xe6lx">
                     A teacher writes a two-digit number on the board. The number is prime and ends with <m>3</m>. List all possible numbers it could be.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_og0ppc0d">
+                <p xml:id="auto_3q4m43q4">
                     A marathon is divided into <m>42</m>-kilometer relay sections. Each runner must cover a distance (in km) that is a composite number. List three possible distances a runner could cover.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_xbav7gvm">
+                <p xml:id="auto_5pst6k0w">
                     A class of students forms a rectangular grid. The total number of students is <m>273</m>.  Determine whether this number is prime or composite and explain your reasoning.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_zl74bqbl">
+                <p xml:id="auto_o7imp71b">
                    If a number is divisible by <m>2</m> and <m>3</m>, what smallest composite number could it be?
                 </p>
             </li>

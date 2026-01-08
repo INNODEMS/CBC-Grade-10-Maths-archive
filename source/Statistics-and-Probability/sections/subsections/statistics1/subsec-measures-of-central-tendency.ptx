@@ -1,16 +1,16 @@
 <subsection xml:id="subsec-measures-of-central-tendency">
     <title>Measures of Central Tendency</title>
-    <introduction>
-        <p>
+    <introduction xml:id="auto_avc7v6p4">
+        <p xml:id="auto_uk4ee82g">
             Measures of central tendency are statistical values that describe the center or average of a set of data.
         </p>
-        <p>
+        <p xml:id="auto_dofqb13w">
             They help us identify a single number that represents the entire distribution of data, giving us an idea of what is “typical” or “common.”
         </p>
-        <p>
+        <p xml:id="auto_0e3hc85k">
             The three main measures are Mean, Median and Mode.
         </p>
-        <p>
+        <p xml:id="auto_abmwee25">
             Together, these measures give us different perspectives of the center of the data.
         </p>
     </introduction>
@@ -18,39 +18,39 @@
 
     <subsubsection xml:id="subsubsec-ungrouped-data-for-measures-of-central-tendency">
         <title>Ungrouped Data for Measures of Central Tendency</title>
-        <p>
+        <p xml:id="auto_jp96ds64">
             Ungrouped data is the raw form of data, where individual observations are listed as they are collected, without being organized into groups or classes
         </p>
-        <p>
+        <p xml:id="auto_2nsdpiur">
             It is simply a list of numbers, facts, or values recorded in the order they are obtained
         </p>
-        <activity>
-        <p>
+        <activity xml:id="auto_q41eq0j9">
+        <p xml:id="auto_wzgsl7zy">
             <m>\textbf{Work in groups}</m>
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_uuoior7s">
+            <ol xml:id="auto_c5gj0h4r">
+                <li xml:id="auto_n6buw3ie">
+                    <p xml:id="auto_hxvb2pu8">
                         Consider the following data set:
                     </p>
-                    <p>
+                    <p xml:id="auto_m4abompr">
                         <m> 32, 33, 35,36, 38, 40, 41, 42, 44, 45, 47, 48, 50,52, 54, 55, 56, 57,</m>
                         <m> 58, 60, 62, 63, 65,66, 68, 70, 72, 74, 75, 78, 80, 82, 85</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_fmivgyj3">
+                    <p xml:id="auto_t3191xfo">
                         Construct a frequency distribution table for the data. 
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_tuyfpna3">
+                    <p xml:id="auto_ymnia2yl">
                         Find the Mean, Mode and Median for the data.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_ae5uay7t">
+                    <p xml:id="auto_3yofc99i">
                         Discuss with other groups
                     </p>
                 </li>
@@ -58,124 +58,124 @@
         </p>
     </activity>
     
-    <p>
+    <p xml:id="auto_ekwd2ldg">
         <m>\textbf{Key Takeaway and Defintions}</m>
     </p>
-    <p>
+    <p xml:id="auto_jsdx85p3">
         There are  three main measures of central tendency:
     </p>
-    <p>
-    <ol>
-        <li>
-            <p>
+    <p xml:id="auto_uhcu6978">
+    <ol xml:id="auto_khc7b0n8">
+        <li xml:id="auto_nqyj30te">
+            <p xml:id="auto_8mi0t3bf">
                 <m>\textbf{Mean}</m>
             </p>
-            <p>
+            <p xml:id="auto_mhgf0miw">
                 Mean is the sum of all values divided by the total number of values. It is also known as Arithmetic Average.
             </p>
-            <p>
+            <p xml:id="auto_5h39tax4">
                 <md>
                     <mrow>\textbf{Mean}  = \amp \frac{ \textbf{∑X}}{ \textbf{N}} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_41g9mswu">
                 Where <m> \textbf{X}</m> represents the values in the dataset and <m>\textbf{N}</m> is the total number of values.
             </p>
-            <p>
+            <p xml:id="auto_3cf9k7ss">
                 Frequency distribution table can be used to find the mean for the ungrouped data. Using the formula below:
             </p>
-            <p>
+            <p xml:id="auto_xed2mkn3">
                 <md>
                     <mrow>\overline{\textbf{x}}  = \amp \frac{ \textbf{∑fx}}{ \textbf{∑f}} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_g8kcd9tv">
                 Where;
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_wkhnk1ga">
+                <ul xml:id="auto_5oauv7tf">
+                    <li xml:id="auto_3kazh9ub">
+                        <p xml:id="auto_2sn57c5c">
                             <m>\textbf{x}</m> represents the values in the dataset
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_8rpdf240">
+                        <p xml:id="auto_zrzb9wnp">
                             <m>\overline{\textbf{x}}</m> is the mean
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_p7859qo0">
+                        <p xml:id="auto_ho8aywt7">
                             <m>\textbf{∑fx}</m> is the sum of products of <m>\textbf{ x}</m> and <m>\textbf{ f}</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_i1lki49q">
+                        <p xml:id="auto_36y4kh6n">
                             <m>\textbf{∑f}</m> is the Sum of frequencies
                         </p>
                     </li>
                 </ul>
             </p>
         </li>
-        <li>
-            <p>
+        <li xml:id="auto_f6hrbx3p">
+            <p xml:id="auto_qszoof7h">
                 <m>\textbf{Median}</m>
             </p>
-            <p>
+            <p xml:id="auto_zzapcs79">
                 Median is the middle value when the data is arranged in ascending or descending order. If the dataset has an even number of values, the median is the average of the two middle values.
             </p>
-            <p>
+            <p xml:id="auto_76esp4ti">
                 To find the median for even numbers, the formula is; 
             </p>
-            <p>
+            <p xml:id="auto_jx2lccpy">
                 <m>\textbf{Median} </m> = <m>\frac{\left(\frac{n}{2}\right)^{\text{th}} + \left(\frac{n}{2} + 1\right)^{\text{th}}}{2}</m>
             </p>
         </li>
-        <li>
-            <p>
+        <li xml:id="auto_28eeugb5">
+            <p xml:id="auto_vkbouii7">
                 <m>\textbf{Mode}</m>
             </p>
-            <p>
+            <p xml:id="auto_wcmxnkfo">
                 Mode is the most frequently occurring value in the dataset. A dataset can have:
             </p>
-            <p>
-                <ul>
-                    <li>No mode: if no value repeats.</li>
-                    <li>One mode (Unimodal): if one value appears most frequently.</li>
-                    <li>Two modes (Bimodal): if two values appear equally most frequently.</li>
-                    <li>Multimodal: if more than two values appear frequently.</li>
+            <p xml:id="auto_hcmnhz7l">
+                <ul xml:id="auto_ov0hfz12">
+                    <li xml:id="auto_n4f0wzcq">No mode: if no value repeats.</li>
+                    <li xml:id="auto_c6w8ont3">One mode (Unimodal): if one value appears most frequently.</li>
+                    <li xml:id="auto_ylqdy6vx">Two modes (Bimodal): if two values appear equally most frequently.</li>
+                    <li xml:id="auto_e33o358g">Multimodal: if more than two values appear frequently.</li>
                 </ul>
             </p>
         </li>
     </ol>
     </p>
     
-    <example>
+    <example xml:id="auto_k2o8lg0h">
         <statement>
-            <p>
+            <p xml:id="auto_ip9eka0k">
                 In a class of <m>30</m> students, the test scores of students are:
             </p>
-            <p>
+            <p xml:id="auto_arbszypm">
                 <m>45, 67, 89, 56, 45, 78, 90, 67, 81, 73, 55, 62, 77, 84, 91,</m> 
                 <m> 69, 58, 72, 88, 95, 60, 75, 45, 67, 80, 92, 87, 79, 68, 55</m>
             </p>
-            <p>
+            <p xml:id="auto_23jvl8zf">
                 Find the:
             </p>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_kw64c3xd">
+                <ol xml:id="auto_oeuoo4q3" marker="a)">
+                    <li xml:id="auto_iit8eakc">
+                        <p xml:id="auto_k31tst1p">
                            Mean
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_l3geb9n1">
+                        <p xml:id="auto_orzq5gq8">
                             Median
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_rbgynybb">
+                        <p xml:id="auto_i3tsuin9">
                             Mode
                         </p>
                     </li>
@@ -183,121 +183,121 @@
             </p>
         </statement>
         <solution>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_3sgxdcd8">
+                <ol xml:id="auto_dhz1h2qe" marker="a)">
+                    <li xml:id="auto_p7hz5uqn">
+                        <p xml:id="auto_bs72s0dg">
                             The formula for the mean is:
                         </p>
-                        <p>
+                        <p xml:id="auto_miv1rqia">
                             <md>
                                 <mrow>\textbf{Mean}  = \amp \frac{ \textbf{∑X}}{ \textbf{N}} </mrow>
                             </md> 
                         </p>
-                        <p>
+                        <p xml:id="auto_xkphcjse">
                             Where;
                         </p>
-                        <p>
-                            <ul>
-                                <li>
-                                    <p>
+                        <p xml:id="auto_3x8ofctj">
+                            <ul xml:id="auto_nma1n8r0">
+                                <li xml:id="auto_d7zngyps">
+                                    <p xml:id="auto_gmeb3sbf">
                                         <m>∑X</m> is the sum of all values
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_c0hsy8m5">
+                                    <p xml:id="auto_3ezvl4uo">
                                         <m>N</m> is the total number of values
                                     </p>
                                 </li>
                             </ul>
                         </p>
-                        <p>
+                        <p xml:id="auto_jzivakr1">
                             <m>∑X</m> = <m>45+67+89+56+45+78+90+67+81+73+55+62</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_i4yx14ry">
                             <m>+77+84+91+69+58+72+88+95+60+75+45+67</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_k29qo55h">
                             <m>+80+92+87+79+68+55</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_5fw59c3e">
                             = <m>2096</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_wvl4ps9s">
                             <md>
                                 <mrow> =  \amp \frac{2096}{30}</mrow>
                                 <mrow> =  \amp 69.87</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_brgyay2r">
                             Therefore, the mean is <m>69.87</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_rdnp3yhx">
+                        <p xml:id="auto_d7e0hl4e">
                             Median
                         </p>
-                        <p>
+                        <p xml:id="auto_wpqhc8xs">
                             The median is the middle value when data is arranged in ascending or descending order.
                         </p>
-                        <p>
+                        <p xml:id="auto_d4r56bhc">
                             <m>45, 45, 45, 55, 55, 56, 58, 60, 62, 67, 67, 67, 68, 69, 72,</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_1kgw0976">
                             <m>73, 75, 77, 78, 79, 80, 81, 84, 87, 88, 89, 90, 91, 92, 95</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_f7z9ibpr">
                             Since there are <m>30</m> values (even number), the median is;
                         </p>
-                        <p>
+                        <p xml:id="auto_esw3y3vl">
                             <m>\textbf{Median} </m> = <m>\frac{\left(\frac{n}{2}\right)^{\text{th}} + \left(\frac{n}{2} + 1\right)^{\text{th}}}{2}</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_ockkxs0j">
                             = <m>\frac{\left(\frac{30}{2}\right)^{\text{th}} + \left(\frac{30}{2} + 1\right)^{\text{th}}}{2}</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_lk7bmjuo">
                             <m>15\textbf{th}</m> = <m>72</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_5xh2vbnq">
                             <m>16\textbf{th}</m> = <m>73</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_t5n2ccig">
                             <md>
                                 <mrow>\textbf{Median} =  \amp \frac{72+73}{2}</mrow>
                                 <mrow> =  \amp \frac{145}{2}</mrow>
                                 <mrow> =  \amp 72.5</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_7r71bvm3">
                             Therefore the median is <m>72.5</m>
                         </p>
 
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ix3ubid2">
+                        <p xml:id="auto_1ebdnoqu">
                             Mode
                         </p>
-                        <p>
+                        <p xml:id="auto_m9nr1x5d">
                             The mode is the most frequently occurring values.
                         </p>
-                        <p>
+                        <p xml:id="auto_fl2gr7un">
                             From the sorted data:
                         </p>
-                        <p>
-                            <ul>
-                                <li>
-                                    <p>
+                        <p xml:id="auto_jmcjy0ld">
+                            <ul xml:id="auto_chorw2u5">
+                                <li xml:id="auto_lqmj1t2i">
+                                    <p xml:id="auto_mhl7nyqn">
                                         <m>45</m> appears <m>3</m> times
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_puov29fg">
+                                    <p xml:id="auto_5julbwe8">
                                         <m>67</m> appears <m>3</m> times
                                     </p>
                                 </li>
                             </ul>
                         </p>
-                        <p>
+                        <p xml:id="auto_1ls4evl9">
                             Since <m>45</m> and <m>67</m> appear most frequently, this dataset is bimodal with modes: <m>45</m> and <m>67</m>.
                         </p>
                     </li>
@@ -305,12 +305,12 @@
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_xdqs9j0w">
         <statement>
-            <p>
+            <p xml:id="auto_5c3xtp9h">
                 The frequency distribution table below shows marks of <m>20</m> students in a Grade 10 class.
             </p>
-            <table>
+            <table xml:id="auto_xmsiiyda">
                 <title></title>
                 <tabular left="medium" right="medium" top="medium" bottom="medium">
                     <row halign="left" header="yes">
@@ -360,15 +360,15 @@
                     </row>
                 </tabular>
             </table>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_i73754kk">
+                <ol xml:id="auto_h5yjguw8" marker="a)">
+                    <li xml:id="auto_34bwzacm">
+                        <p xml:id="auto_kabwbana">
                             Find the mean
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_v9ej5olr">
+                        <p xml:id="auto_5ihj438m">
                             find the mode
                         </p>
                     </li>
@@ -376,28 +376,28 @@
             </p>
         </statement>
         <solution>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_1bo4keyc">
+                <ol xml:id="auto_28nle51o" marker="a)">
+                    <li xml:id="auto_exrwj5t9">
+                        <p xml:id="auto_rblhb6d4">
                             To find the mean
                         </p>
-                        <p>
+                        <p xml:id="auto_ylwp1z2v">
                             <md>
                                 <mrow>\overline{\textbf{x}}  = \amp \frac{ \textbf{∑fx}}{ \textbf{∑f}} </mrow>
                                 <mrow>=  \amp \frac{138}{20}</mrow>
                                 <mrow>=  \amp 6.9</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_4j0gmqlh">
                             Therefore, the mean is <m>6.9</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_a02u791e">
+                        <p xml:id="auto_adtzzebe">
                             The mode is the mark with the highest frequency. In this case, the highest frequency is <m>5</m>, which corresponds to <m>9</m>.
                         </p>
-                        <p>
+                        <p xml:id="auto_7wqezrqo">
                             Therefore, Mode is <m>9</m>
                         </p>
                     </li>
@@ -408,28 +408,28 @@
     </example>
     <exercises xml:id="exercises-ungrouped-data-for-measures-of-central-tendency">
         
-        <exercise>
+        <exercise xml:id="auto_oml5ecth">
             <statement>
-                <p>
+                <p xml:id="auto_6gt56hhz">
                     The number of books borrowed by students from a school library in a week is as follows:
                 </p>
-                <p>
+                <p xml:id="auto_ca41w2lk">
                     <m>3, 5, 2, 4, 6, 3, 5, 7, 4, 3, 6, 2, 4, 5, 3, 6</m>
                 </p>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_b9ah3089">
+                    <ol xml:id="auto_5zp9xpgq" marker="a)">
+                        <li xml:id="auto_jg5jq2ip">
+                            <p xml:id="auto_mcgiqnqo">
                                 Find the Mean (Average) number of books borrowed.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_vim3duqz">
+                            <p xml:id="auto_7g74lcus">
                                 Find the Median number of books borrowed.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_23dlrok6">
+                            <p xml:id="auto_gbsktbvw">
                                 Find the Mode of the books borrowed.
                             </p>
                         </li>
@@ -437,12 +437,12 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_euk1onn2">
             <statement>
-                <p>
+                <p xml:id="auto_aex96ahv">
                     The following frequency distribution table represents  volume of water (in liters) contained in different bottles:
                 </p>
-                <table>
+                <table xml:id="auto_8gdim8o6">
                     <title></title>
                     <tabular left="medium" right="medium" top="medium" bottom="minor">
                         <row halign="left" header="yes">
@@ -471,20 +471,20 @@
                         </row>
                     </tabular>
                 </table>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_um5agllu">
+                    <ol xml:id="auto_kz0l8uwy" marker="a)">
+                        <li xml:id="auto_fvioeaux">
+                            <p xml:id="auto_2zhqad3l">
                                 Find the mean volume of water in the bottles.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_jrpgp71g">
+                            <p xml:id="auto_r4wzo1te">
                                 Determine the mode of the data.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_92ngk4ro">
+                            <p xml:id="auto_izfos2qr">
                                 Find the median volume.
                             </p>
                         </li>
@@ -492,12 +492,12 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_n1krj79f">
             <statement>
-                <p>
+                <p xml:id="auto_fmntlupj">
                     A company records the monthly salaries (in KES) of its employees.
                 </p>
-                <table>
+                <table xml:id="auto_7izkn8f9">
                     <title></title>
                     <tabular left="medium" right="medium" top="medium" bottom="medium">
                         <row halign="left" header="yes">
@@ -526,34 +526,34 @@
                         </row>
                     </tabular>
                 </table>
-                <p>
+                <p xml:id="auto_14v9t0g8">
                     Calculate the mean, median and mode.
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_mciu84w4">
             <statement>
-                <p>
+                <p xml:id="auto_1w9321mv">
                     A factory records the number of products manufactured in a week:
                 </p>
-                <p>
+                <p xml:id="auto_lgsrer3t">
                     <m>150, 130, 220, 135, 180, 140, 125, 250, 145, 230, 200, 205, 145, 190, 155,</m>
                 </p>
-                <p>
+                <p xml:id="auto_0fpr1pm2">
                     <m>210, 225, 240, 135, 165, 245, 170, 175, 185, 130, 190, 195, 160, 170, 150,</m>
                 </p>
-                <p>
+                <p xml:id="auto_gmue6g63">
                     <m>160, 120, 200, 210, 220, 235, 180, 230, 240, 215</m>
                 </p>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_xi2apf6d">
+                    <ol xml:id="auto_bh1boqir" marker="a)">
+                        <li xml:id="auto_giogmpu1">
+                            <p xml:id="auto_efmbmk37">
                                 Make a frequency distribution table for the set of data.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_n6jxh9sg">
+                            <p xml:id="auto_h7fm8h4b">
                                 Calculate the mean, mode and median.
                             </p>
                         </li>
@@ -565,20 +565,20 @@
     </subsubsection>
     <subsubsection xml:id="subsubsec-grouped_data_for_measures_of_central_tendency">
         <title>Grouped Data for Measures of Central Tendency</title>
-        <p>
+        <p xml:id="auto_le65danu">
             Grouped data is data that has been organized into classes or intervals together with their frequencies.
         </p>
-        <p>
+        <p xml:id="auto_h0m70x2c">
             Instead of listing every single value (as in ungrouped data), the observations are arranged into groups (class intervals) to make large data sets easier to understand, analyze, and interpret.
         </p>
-        <activity>
-            <p>
+        <activity xml:id="auto_4obgedfp">
+            <p xml:id="auto_xg1etys7">
                 <m>\textbf{Work in groups}</m>
             </p>
-            <p>
+            <p xml:id="auto_x74v0kon">
                 The amount of pocket money, in shillings, that parents give to students per week.
             </p>
-            <table>
+            <table xml:id="auto_2p2yakzj">
                 <title></title>
                 <tabular left="medium" right="medium" top="medium" bottom="medium">
                     <row halign="left" header="yes">
@@ -599,145 +599,145 @@
                     </row>
                 </tabular>
             </table>
-            <p>
-                <ol>
-                    <li>
-                        <p>
+            <p xml:id="auto_j8p0a8eq">
+                <ol xml:id="auto_vj82rz1j">
+                    <li xml:id="auto_48h3fy5j">
+                        <p xml:id="auto_6oxzes8w">
                             What is the modal class of pocket money given to students?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_4meanh1t">
+                        <p xml:id="auto_7mvtfoqm">
                             Calculate the mean of pocket money given to students per week.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_sxvyb6wt">
+                        <p xml:id="auto_gh7xvq26">
                             Find the median amount of pocket money from the given data.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ws9yvzu2">
+                        <p xml:id="auto_yccw17ua">
                             Discuss with other groups.
                         </p>
                     </li>
                 </ol>
             </p>
         </activity>
-        <p>
+        <p xml:id="auto_84eht32x">
             <m>\textbf{Key Takeaway and Definitions}</m>
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_jaasgqi0">
+            <ol xml:id="auto_cjq4l8d4">
+                <li xml:id="auto_ubxs92s5">
+                    <p xml:id="auto_debqz5ys">
                         <m>\textbf{Mean}</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_xh2nyz7v">
                         Frequency distribution table can be used to find the mean for the grouped data. Using the formula below:
                     </p>
-                    <p>
+                    <p xml:id="auto_h659jnf6">
                         <md>
                             <mrow>\overline{\textbf{x}}  = \amp \frac{ \textbf{∑fx}}{ \textbf{∑f}} </mrow>
                         </md>
                     </p>
-                    <p>
+                    <p xml:id="auto_0ohqpfwp">
                         Where;
                     </p>
-                    <p>
-                        <ul>
-                            <li>
-                                <p>
+                    <p xml:id="auto_gtzlsihc">
+                        <ul xml:id="auto_m87oiuqj">
+                            <li xml:id="auto_enc29fr7">
+                                <p xml:id="auto_4xqemmbl">
                                     <m>\textbf{x}</m> is the midpoint 
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_176k5h4r">
+                                <p xml:id="auto_1p2w8fuz">
                                     <m>\overline{\textbf{x}}</m> is the mean
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_7o45zdft">
+                                <p xml:id="auto_aozx7ho3">
                                     <m>\textbf{∑fx}</m> is the sum of products of <m>\textbf{ x}</m> and <m>\textbf{ f}</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_yj9lcx04">
+                                <p xml:id="auto_wt96o8cs">
                                     <m>\textbf{∑f}</m> is the Sum of frequencies
                                 </p>
                             </li>
                         </ul>
                     </p>
-                    <p>
+                    <p xml:id="auto_0uh4648z">
                         <m>\textbf{Midpoint}</m> is the average of the lower and upper boundaries of a class interval. It represents the central value of each class.
                     </p>
-                    <p>
+                    <p xml:id="auto_fhqpm25b">
                         <md>
                             <mrow>\textbf{Midpoint} = \amp \frac{\textbf{Lower boundary + Upper boundary}}{2}</mrow>
                         </md>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_rio4wet8">
+                    <p xml:id="auto_z8kxqhlz">
                         <m>\textbf{Median}</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_udhnthic">
                         For grouped frequency data, we use interpolation to estimate the median using the following formula;
                     </p>
-                    <p>
+                    <p xml:id="auto_3d865z5k">
                         <md>
                             <mrow> \textbf{Median} = \amp  \textbf{L} + (\frac{\frac{n}{2} - \textbf{CF}}{\textbf{F}})\times \textbf{C}</mrow>
                         </md>
                     </p>
-                    <p>
+                    <p xml:id="auto_c5iua55a">
                         Where;
                     </p>
-                    <p>
-                        <ul>
-                            <li>
-                                <p>
+                    <p xml:id="auto_yx1oq5xe">
+                        <ul xml:id="auto_fa0eobtz">
+                            <li xml:id="auto_hq6l1fix">
+                                <p xml:id="auto_ojy3d0kn">
                                     <m>\textbf{L}</m> = Lower boundary of the median class.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_b4btikap">
+                                <p xml:id="auto_m2lri7lg">
                                     <m>\textbf{n}</m> = sum of all frequencies.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_o14q9jdb">
+                                <p xml:id="auto_juq37n7g">
                                     <m>\textbf{CF}</m> = Cumulative frequency before the median class.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_lpgi6umv">
+                                <p xml:id="auto_obodwlai">
                                     <m>\textbf{F}</m> = Frequency of the median class.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_snnfq6tj">
+                                <p xml:id="auto_1esihbpb">
                                     <m>\textbf{C}</m> = class width
                                 </p>
                             </li>
                         </ul>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_38ilkkfq">
+                    <p xml:id="auto_r8uwwbca">
                         <m>\textbf{Mode}</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_n4kl62wb">
                         The Modal class is the class with highest frequency.
                     </p>
                 </li>
             </ol>
         </p>
-        <example>
+        <example xml:id="auto_qzu8fumx">
         <statement>
-            <p>
+            <p xml:id="auto_xt85ibrh">
                 A company records the monthly salaries (in KES) of <m>50</m> employees in a frequency distribution table below:
             </p>
-            <table>
+            <table xml:id="auto_0tyapjzk">
                 <title></title>
                 <tabular left="medium" right="medium" top="medium" bottom="medium">
                     <row halign="left" header="yes">
@@ -782,16 +782,16 @@
                     </row>
                 </tabular>
             </table>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_srz4vbyv">
+                <ol xml:id="auto_fab15b02" marker="a)">
+                    <li xml:id="auto_4vv2xd9r">
+                        <p xml:id="auto_hgm5yt63">
                             Find the mean and mode of the data.
                         </p>
                         
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_f7rwbpmp">
+                        <p xml:id="auto_7kk2m8rb">
                             Find the modal class of the data.
                         </p>
                     </li>
@@ -799,27 +799,27 @@
             </p>
         </statement>
         <solution>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_kum2jxz9">
+                <ol xml:id="auto_np0mdzrn" marker="a)">
+                    <li xml:id="auto_l6n9izfx">
+                        <p xml:id="auto_zkp4cn5x">
                             To calculate the mean of the grouped data we need to find;
                         </p>
-                        <p>
-                            <ul>
-                                <li>
-                                    <p>
+                        <p xml:id="auto_8j9uqf9r">
+                            <ul xml:id="auto_en0rmz2z">
+                                <li xml:id="auto_1bofkdij">
+                                    <p xml:id="auto_6o3xrh22">
                                         <m>\textbf{∑fx}</m> which is the sum of products of <m>\textbf{x}</m> and  <m>\textbf{f}</m>
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_ey9skhlh">
+                                    <p xml:id="auto_cah8lt4n">
                                         <m>\textbf{∑f}</m> is the sum of frequencies
                                     </p>
                                 </li>
                             </ul>
                         </p>
-                        <table>
+                        <table xml:id="auto_vi5n8hnn">
                         <title></title>
                             <tabular left="medium" right="medium" top="medium" bottom="medium">
                                 <row halign="left" header="yes">
@@ -890,19 +890,19 @@
                                 </row>
                             </tabular>
                         </table>
-                        <p>
+                        <p xml:id="auto_pcxhs423">
                             <md>
                                 <mrow>\overline{\textbf{x}}  = \amp \frac{ \textbf{∑fx}}{ \textbf{∑f}} </mrow>
                                 <mrow>=  \amp \frac{ 3,070,000}{ 50}</mrow>
                                 <mrow>=  \amp 61,400</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_7dkmn8ii">
                             Therefore, the mean is <m>61,400</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_8mtx1szu">
+                        <p xml:id="auto_otqtryd0">
                             The modal class  is <m>50,000 - 59,999 \textbf{ KES}</m>, since is the one with the highest frequency.
                         </p>
                     </li>
@@ -910,52 +910,52 @@
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_5d72ql9d">
         <statement>
-            <p>
+            <p xml:id="auto_9kmixgd2">
                 The data below represents the times (in seconds) recorded in the heats of a <m>100 \textbf{ m}</m> race during an athletics event:
             </p>
-            <p>
+            <p xml:id="auto_ng0ndy55">
                 <m>14.5, 13.7, 14.8, 15.3, 15.1, 14.2, 14.9, 12.6, 11.9, 13.1, 12.3, 14.7, 14.1, 15.0,</m>
             </p>
-            <p>
+            <p xml:id="auto_kf0ak2w8">
                 <m>14.3, 15.2, 11.7, 12.9, 13.5, 15.4, 12.8, 12.1, 14.4, 13.2, 14.6, 11.6, 12.7, 15.5</m>
             </p>
-            <p>
+            <p xml:id="auto_osc42n98">
                 <m>14.0, 14.9, 13.9, 12.0, 13.8, 15.2, 13.3</m>
             </p>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_iubw56t1">
+                <ol xml:id="auto_80a7v80q" marker="a)">
+                    <li xml:id="auto_9jns5mon">
+                        <p xml:id="auto_90vnjmbb">
                             Create a frequency distribution table using class intervals:
                         </p>
-                        <p>
-                            <ul>
-                                <li><m>11.5 - 11.9</m></li>
-                                <li><m>12.0 - 12.4</m></li>
-                                <li><m>12.5 - 12.9</m></li>
-                                <li><m>13.0 - 13.4</m></li>
-                                <li><m>13.5 - 13.9</m></li>
-                                <li><m>14.0 - 14.4</m></li>
-                                <li><m>14.5 - 14.9</m></li>
-                                <li><m>15.0 - 15.4</m></li>
-                                <li><m>15.5 - 15.9</m></li>
+                        <p xml:id="auto_m9qd53gr">
+                            <ul xml:id="auto_dezyj7z3">
+                                <li xml:id="auto_n5xjzp57"><m>11.5 - 11.9</m></li>
+                                <li xml:id="auto_1xtma5pe"><m>12.0 - 12.4</m></li>
+                                <li xml:id="auto_1ot1qijn"><m>12.5 - 12.9</m></li>
+                                <li xml:id="auto_f6pvw8wh"><m>13.0 - 13.4</m></li>
+                                <li xml:id="auto_3vavhwun"><m>13.5 - 13.9</m></li>
+                                <li xml:id="auto_awalixa8"><m>14.0 - 14.4</m></li>
+                                <li xml:id="auto_5hm1qmex"><m>14.5 - 14.9</m></li>
+                                <li xml:id="auto_wd3wvkfy"><m>15.0 - 15.4</m></li>
+                                <li xml:id="auto_t9sfv947"><m>15.5 - 15.9</m></li>
                             </ul>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_z29asknb">
+                        <p xml:id="auto_ajcm3dqt">
                             Determine the modal class
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_0eoldwgh">
+                        <p xml:id="auto_s4sy35mb">
                             Estimate  median based on the frequency table.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_854pjrgl">
+                        <p xml:id="auto_csj9dgvs">
                             Find the mean based on the frequency table.
                         </p>
                     </li>
@@ -964,13 +964,13 @@
             
         </statement>
         <solution>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_tl6whoh7">
+                <ol xml:id="auto_9y23hudn" marker="a)">
+                    <li xml:id="auto_781cxzbu">
+                        <p xml:id="auto_i0bzq9gk">
                             To create a frequency distribution table We need to count how many values fall into each class interval.
                         </p>
-                        <table>
+                        <table xml:id="auto_vr88mg12">
                             <title></title>
                             <tabular left="medium" right="medium" top="medium" bottom="medium">
                                 <row halign="left" header="yes">
@@ -1053,68 +1053,68 @@
                             </tabular>
                         </table>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_w51tgejk">
+                        <p xml:id="auto_zvun89nb">
                             The modal class is the class interval with the highest frequency.
                         </p>
-                        <p>
+                        <p xml:id="auto_1mg9n2rz">
                             From the table, The highest frequency is <m>6</m>, which appears in class interval: <m>14.0 - 14.4</m>.
                         </p>
-                        <p>
+                        <p xml:id="auto_p5575l4i">
                             So, the modal class is  <m>14.0 - 14.4</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_x3yns9ho">
+                        <p xml:id="auto_045vcicv">
                             Total frequency (∑f) = <m>36</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_vyy6h2gm">
                             Median position is <m>\frac{36}{2}</m> = <m>18</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_w7b6hg40">
                             The cumulative frequency just before <m>18</m> is <m>15</m>, and the next class reaches <m>20</m>, so the median class is <m>13.5 - 13.9</m>.
                         </p>
-                        <p>
+                        <p xml:id="auto_40dfapwp">
                             Using the median formula:
                         </p>
-                        <p>
+                        <p xml:id="auto_1vgrldmh">
                             <md>
                                 <mrow> \textbf{Median} = \amp  \textbf{L} + (\frac{\frac{n}{2} - \textbf{CF}}{\textbf{F}})\times \textbf{C}</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_qu7uyuaw">
                             Where;
                         </p>
-                        <p>
-                            <ul>
-                                <li>
-                                    <p>
+                        <p xml:id="auto_zsn8m08f">
+                            <ul xml:id="auto_ffd5uz0a">
+                                <li xml:id="auto_x04m1cw9">
+                                    <p xml:id="auto_huafbpl1">
                                         L = <m>13.5</m> (lower boundary of median class)
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_r8b86ut5">
+                                    <p xml:id="auto_b7dpdnb1">
                                         <m>\frac{n}{2}</m> = <m>18</m>
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_xqculme3">
+                                    <p xml:id="auto_tgj60yo5">
                                         CF = <m>15</m> (cumulative frequency before the median class)
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_88f2ylcj">
+                                    <p xml:id="auto_gvyj94ta">
                                         F = <m>5</m> (frequency of the median class)
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_s3ul1ts7">
+                                    <p xml:id="auto_a5dbpnyp">
                                         C = <m>0.5</m> class width
                                     </p>
                                 </li>
                             </ul>
                         </p>
-                        <p>
+                        <p xml:id="auto_g2n0vgus">
                             <md>
                                 <mrow> \textbf{Median} = \amp  13.5 + (\frac{18 - 15}{5})\times 0.5</mrow>
                                 <mrow> =  \amp 13.5 + (\frac{3}{5}\times 0.5)</mrow>
@@ -1122,35 +1122,35 @@
                                 <mrow> =  \amp 13.8</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_8fdxuaw3">
                             Thus, the median time is <m>13.8 \textbf{ seconds}</m>.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_pfv9qjfh">
+                        <p xml:id="auto_u1pftngl">
                             The mean is given by;
                         </p>
-                        <p>
+                        <p xml:id="auto_fk4zot1e">
                             <md>
                                 <mrow>\overline{\textbf{x}}  = \amp \frac{ \textbf{∑fx}}{ \textbf{∑f}} </mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_wv8yn98n">
                             From the table;
                         </p>
-                        <p>
+                        <p xml:id="auto_l0eh9mpn">
                             <m>\textbf{∑fx}</m> = <m>491.2</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_826uz02m">
                             <m>\textbf{∑f}</m> = <m>36</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_xp57qzq8">
                             <md>
                                 <mrow>=  \amp \frac{ 491.2}{ 36}</mrow>
                                 <mrow>=  \amp 13.64</mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_jbdm7f6n">
                             Thus, the mean time is <m>13.64 \textbf{ seconds}</m>
                         </p>
                     </li>
@@ -1160,37 +1160,37 @@
         </solution>
     </example>
     <exercises xml:id="exercises-grouped-measures-of-central-tendency">
-        <exercise>
+        <exercise xml:id="auto_uzt89n4o">
             <statement>
-                <p>
+                <p xml:id="auto_n5kh2314">
                     Mathematics test scores for <m>60</m> students in a class from Ichina primary school are:
                 </p>
-                <p>
+                <p xml:id="auto_cz8ebc6i">
                     <m>32, 45, 12, 56, 38, 74, 60, 29, 41, 50, 55, 67, 72, 31, 47,</m>
                 </p>
-                <p>
+                <p xml:id="auto_0pycgmgd">
                     <m>39, 18, 26, 64, 42, 48, 52, 69, 77, 35, 58, 23, 19, 61, 54,</m>
                 </p>
-                <p>
+                <p xml:id="auto_fgkc639i">
                     <m>70, 33, 28, 37, 44, 46, 30, 49, 79, 62, 21, 16, 53, 57, 40,</m>
                 </p>
-                <p>
+                <p xml:id="auto_o9hojl8u">
                     <m>34, 25, 68, 66, 51, 59, 71, 27, 20, 36, 43, 63, 65, 75, 80</m>
                 </p>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_n5u4qdd5">
+                    <ol xml:id="auto_plb4abga" marker="a)">
+                        <li xml:id="auto_we4wu0hj">
+                            <p xml:id="auto_qoms9g7k">
                                 Create a frequency distribution table using class intervals of <m>10</m>, starting from <m>10 - 19</m>, <m>20 - 29</m>, <m>30 - 39</m>, ..., <m>70 - 79</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_p0k4y862">
+                            <p xml:id="auto_eeljzw49">
                                 Determine the modal class
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ag4huw2y">
+                            <p xml:id="auto_d5e4octr">
                                 Estimate the mean and median from the frequency table.
                             </p>
                         </li>
@@ -1198,37 +1198,37 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_e8u73go9">
             <statement>
-                <p>
+                <p xml:id="auto_9qpf68r7">
                     The population of <m>50</m> towns in Kakamega was recorded as follows:
                 </p>
-                <p>
+                <p xml:id="auto_ahxxc3bb">
                     <m>152, 168, 140, 155, 172, 184, 176, 193, 150, 160, 175, 143, 182, 164, 149,</m>
                 </p>
-                <p>
+                <p xml:id="auto_eamjy54u">
                     <m>170, 185, 157, 169, 188, 154, 178, 166, 147, 190,</m>
                 </p>
-                <p>
+                <p xml:id="auto_4sq3auvw">
                     <m>145, 180, 158, 137, 174, 192, 141, 165, 187, 144,</m>
                 </p>
-                <p>
+                <p xml:id="auto_ldh0eggv">
                     <m>162, 153, 171, 139, 148, 156, 183, 177, 186, 159</m>
                 </p>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_vwbr1900">
+                    <ol xml:id="auto_trl3f3z0" marker="a)">
+                        <li xml:id="auto_jkiwzwm5">
+                            <p xml:id="auto_4w09id47">
                                 Create a grouped frequency table with class intervals of <m>10</m>, starting from <m>135 - 144</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_mclq8xmr">
+                            <p xml:id="auto_urrenc7r">
                                 Determine the modal class.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_a7n9sns2">
+                            <p xml:id="auto_phreuysp">
                                 Estimate the mean and median from the distribution.
                             </p>
                         </li>
@@ -1237,12 +1237,12 @@
             </statement>
         </exercise>
         
-        <exercise>
+        <exercise xml:id="auto_i7ht57st">
             <statement>
-                <p>
+                <p xml:id="auto_zfus6dl5">
                     The monthly electricity bills (in KES) of households in a town are recorded in the table below:
                 </p>
-                <table>
+                <table xml:id="auto_hnddzn5i">
                     <title></title>
                     <tabular left="medium" right="medium" top="medium" bottom="medium">
                         <row halign="left" header="yes">
@@ -1271,15 +1271,15 @@
                         </row>
                     </tabular>
                 </table>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_wn63xq9a">
+                    <ol xml:id="auto_27gagyjo" marker="a)">
+                        <li xml:id="auto_w3sfm6mu">
+                            <p xml:id="auto_i5ad9lw1">
                                 Find the median electricity bill. 
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_owzb8059">
+                            <p xml:id="auto_7bx1qyip">
                                 Identify the modal class.
                             </p>
                         </li>
@@ -1287,12 +1287,12 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_c2dzvmxm">
             <statement>
-                <p>
+                <p xml:id="auto_px3u7sow">
                     A researcher collects data on daily rainfall (in mm) over a month and organizes it into <m>10</m> equal class intervals
                 </p>
-                <table>
+                <table xml:id="auto_uiy9knqx">
                     <title></title>
                     <tabular left="medium" right="medium" top="medium" bottom="medium">
                         <row halign="left" header="yes">
@@ -1341,20 +1341,20 @@
                         </row>
                     </tabular>
                 </table>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_4hozrga0">
+                    <ol xml:id="auto_vfhg3zgq" marker="a)">
+                        <li xml:id="auto_gxz6wefx">
+                            <p xml:id="auto_kmqx1dab">
                                 Identify the modal class.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_7h75i2yt">
+                            <p xml:id="auto_o1rqg047">
                                 Calculate the Mean rainfall.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ti5mgh6t">
+                            <p xml:id="auto_d9mfrp1u">
                                 Determine the Median rainfall.
                             </p>
                         </li>
@@ -1362,12 +1362,12 @@
                 </p>
             </statement>
         </exercise>
-        <!-- <exercise>
+        <!-- <exercise xml:id="auto_0uw1mbkp">
             <statement>
-                <p>
+                <p xml:id="auto_e9q1ic19">
                     The following table shows the ages of employees in a company.
                 </p>
-                <table>
+                <table xml:id="auto_ns9dli2l">
                     <title></title>
                     <tabular left="medium" right="medium" top="medium" bottom="medium">
                         <row halign="left" header="yes">
@@ -1396,20 +1396,20 @@
                         </row>
                     </tabular>
                 </table>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_g3ayg9mi">
+                    <ol xml:id="auto_sxvosped" marker="a)">
+                        <li xml:id="auto_enkehwwa">
+                            <p xml:id="auto_yxjh0peh">
                                 Find the median age.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_rlpn0obn">
+                            <p xml:id="auto_7824m6r1">
                                 Find the mean.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_4wdnqox3">
+                            <p xml:id="auto_w6fje9oq">
                                 Identify the modal class.
                             </p>
                         </li>

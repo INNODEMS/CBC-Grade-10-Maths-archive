@@ -1,45 +1,45 @@
 <subsection xml:id="subsec-properties-of-reflection">
     <title>Properties of Reflection</title>
-    <!-- <p>
+    <!-- <p xml:id="auto_gkqqc8ax">
       <term>Reflection</term> is the mirror image of an object over a line (line of reflection)
     </p> -->
-    <activity>
+    <activity xml:id="auto_b0ybll09">
       <statement>
-        <p>
+        <p xml:id="auto_ofgjzaa5">
         <term>Work in groups</term>
       </p>
-        <p>
+        <p xml:id="auto_aysyb74l">
           Exploring reflections with mirrors.
         </p>
-        <p>
+        <p xml:id="auto_182ghbqt">
           <term>Needed Materials</term>
         </p>
-        <p>
-          <ul>
-            <li>
-              <p>
+        <p xml:id="auto_gwzj26zq">
+          <ul xml:id="auto_zk1vryh2">
+            <li xml:id="auto_k48xyxvn">
+              <p xml:id="auto_fcczu840">
                 A small mirror.
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_14fycz96">
+              <p xml:id="auto_7wnrzznk">
                 Marker or pencil.
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_43c2na5w">
+              <p xml:id="auto_cmw7iiwo">
                 Piece of paper.
               </p>
             </li>
           </ul>
         </p>
-        <p>
+        <p xml:id="auto_435430ca">
           <term>Steps.</term>
         </p>
-        <p>
-          <ul>
-            <li>
-              <p>
+        <p xml:id="auto_ogf01t8y">
+          <ul xml:id="auto_omcfrs60">
+            <li xml:id="auto_5k7qehl6">
+              <p xml:id="auto_zbhdndd4">
                 Hold your hand about <m>10 \, cm</m> in front of the mirror, with your palm facing the mirror.
                  What do you notice?
               </p>
@@ -47,51 +47,51 @@
                 <shortdescription>Hand</shortdescription>
               </image>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_sjshnw23">
+              <p xml:id="auto_rwzboykf">
                 Turn your hand so that the back of your hand faces the mirror instead. Observe again. 
                 How does the reflection mimic the shape of your hand? Is there symmetry between your hand and its relection?
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_y77ay322">
+              <p xml:id="auto_m60h289d">
                 Hold your hand in front of the mirror with your palm facing the mirror, then fold your fingers to make a fist.
                  Does the reflection mimic your hand movements in the same direction?
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_igkehe80">
+              <p xml:id="auto_xaxhzz8b">
                 Slowly rotate your hand in different directions (up, down, sideways) while watching the mirror. 
                 Discuss how the mirror's reflection always mirrors the real movement.
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_hqybbxyj">
+              <p xml:id="auto_7qkdbugx">
                 Move your hand closer to the mirror until it touches the mirror. What do you notice?
               </p>
             </li>
           </ul>
         </p>
-        <p>
+        <p xml:id="auto_amv7d544">
           <term>Key Takeaway</term>
         </p>
-        <p>
-          <ul>
-            <li>
-              <p>
+        <p xml:id="auto_5zkyvdod">
+          <ul xml:id="auto_ulnjrqco">
+            <li xml:id="auto_d7dnw82u">
+              <p xml:id="auto_9ju66am1">
                 The mirror does not create a random image but produces a reversed copy of the object in front of it. 
                 From your activity, you will notice that when you hold your right hand in front of the mirror, the 
                 reflection is a reverse which appers as the left hand. This phenomena is called <term>lateral inversion.</term>
                  Lateral inversion is when a reflected object appears to be flipped along a vertical axis. 
               </p>
             </li>
-              <li>
-              <p>
+              <li xml:id="auto_1yy9hwfx">
+              <p xml:id="auto_i1lrr535">
                 You will also notice that the reflection mimics you hand movements when you flip, rotate it and when you fold it.
               </p>
             </li>
-              <li>
-              <p>
+              <li xml:id="auto_4bdznbt5">
+              <p xml:id="auto_bjyvzbz1">
                 As you move your hand closer to the mirror, you notice that the distance between reflection and the mirror
                  reduces. When you touch the mirror, the image appears to touch your hand. Your hand and its reflection are in symmetry.
               </p>
@@ -102,23 +102,23 @@
     </activity>
 
     <exercises xml:id="exercises-properties-of-reflection">
-    <exercise>
+    <exercise xml:id="auto_s6w4dfbl">
     <statement>
-      <p>
+      <p xml:id="auto_p8quy75o">
         Identify the parts of your body are the mirror images of one another.
       </p>
     </statement>
     </exercise>
-    <exercise>
+    <exercise xml:id="auto_b1589f33">
     <statement>
-      <p>
+      <p xml:id="auto_91iolft2">
         Draw a letter <m>E</m> on a paper using a marker. Show it to the mirror. Observe how the mirror flips the image.
       </p>
     </statement>
     </exercise>
-    <exercise>
+    <exercise xml:id="auto_rn1kc7kv">
       <statement>
-        <p>
+        <p xml:id="auto_dj91vauv">
           What other surface reflects images other than a mirror?
         </p>
       </statement>

@@ -1,9 +1,9 @@
 <subsection xml:id="subsec-surface-area-of-a-cube">
     <title>Surface area of Prisms</title>
-     <activity>
+     <activity xml:id="auto_j3d1rdld">
             <statement>
                 <sidebyside>
-                     <p>
+                     <p xml:id="auto_wfk0b13e">
                       A cube is unfolded to a net made up of 6 identical squares . 
                     </p>
                     <image width="70%">
@@ -43,45 +43,45 @@
                     
 
                 </sidebyside>
-                <p>
+                <p xml:id="auto_ycqbpeov">
                     <m>\textbf{Materials needed.}</m>
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_3dph6kr1">
+                    <ul xml:id="auto_t106rnbj">
+                        <li xml:id="auto_cm1x2rqs">
+                            <p xml:id="auto_jpqah808">
                                 Paper Folds of multiple cubes.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ofrbz09z">
+                            <p xml:id="auto_3mk31hj0">
                                 Rulers
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_umubst5t">
+                            <p xml:id="auto_8xz8213o">
                                 Glue
                             </p>
-                            <p>
+                            <p xml:id="auto_xu0s2d7m">
                                🔹 Measure the side length (s) of one smaller square on a face.
                             </p>
-                            <p>
+                            <p xml:id="auto_pxea3q4x">
                                🔹 Count how many squares make up one face for example, a 3x3 or 4x4
                             </p>
                         
-                            <p>
+                            <p xml:id="auto_50iftwmt">
                                🔹 Make an entire cuboid. 
                             </p>
                        
-                            <p>
+                            <p xml:id="auto_53vvxulc">
                                🔹 Count how many squares make up the cuboid.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ir0ipbe7">
+                            <p xml:id="auto_gwa8b0sy">
                                 Discuss in your groups what will happen if the surface area doubles in size.
                             </p>
-                            <p>
+                            <p xml:id="auto_w0lm8hro">
                               🔹 Why do bigger cubes have more surface area?
                             </p>
                         </li>
@@ -89,31 +89,31 @@
                 </p>
             </statement>
         </activity>
-        <p>
+        <p xml:id="auto_ocwg6u3i">
             <m>\textbf{Key Takeaway}</m>
         </p>
-    <p>
+    <p xml:id="auto_wsxyu6ke">
         🔹 A prism is a Geometric object with two identical, parallel bases and straight sides connecting them.
     </p>
-     <p>
+     <p xml:id="auto_hjot2y6n">
         🔹Examples of right prisms are  cylinders, rectangular prisms, cubes and triangular prisms.
     </p>
-    <p>
+    <p xml:id="auto_t60wob7m">
         <m>\textbf{Types of Prisms}</m>: Rectangular and cube prisms, Triangular Prisms and Cylinders.
     </p>
-    <p>
+    <p xml:id="auto_i2fvwcj2">
         <m>\textbf{Surface Area of a cube}</m>
     </p>
          
        
        
-        <p>  
+        <p xml:id="auto_qyff0n2i">  
           Observe the cuboid below whose side is 8cm.   
         </p>
-        <example>
+        <example xml:id="auto_eomcbbh8">
           <statement>
         
-          <p>
+          <p xml:id="auto_kksphbra">
                 (a). Work out the surface area of the cube whose side is 8cm.
          </p>        
         </statement>
@@ -164,10 +164,10 @@
                 </latex-image>
                 </image>
 
-             <p>
+             <p xml:id="auto_u1atj953">
                 (b).The surface area of the cube.
              </p>   
-                   <p>
+                   <p xml:id="auto_usqdzvnw">
                         The area of one face.
                     <md>
                         
@@ -180,17 +180,17 @@
                         <mrow> = \amp 384 \, \text{cm}^2</mrow>
                     </md> 
                     </p>
-                    <p>
+                    <p xml:id="auto_efqk9iho">
                         The surface area of the cube is 384 <m>\text{cm}^2</m>
                     </p>
                
         </solution>
       </example>
     
-<p>
+<p xml:id="auto_bg998tm8">
         <m>\textbf{Exercise}</m>
     </p>    
-    <p>
+    <p xml:id="auto_bcqn9fy3">
          1.A large wooden dice with sides measuring 12 cm each is to be painted on all six faces. If one milliliter of paint covers 5 cm², calculate the total amount of paint required to cover the dice completely.
     </p>  
                         <image width="50%">
@@ -223,7 +223,7 @@
                             \end{tikzpicture}
                         </latex-image>
                         </image>
-    <p>
+    <p xml:id="auto_4os6e2vr">
         2. A cube has a side length of 25 cm. If the cost of the cardboard material is Ksh.110 per square centimeter, determine the total cost of making one box. How much would it cost to produce 500 such boxes?
     </p>               
                          <image width="50%">      
@@ -257,19 +257,19 @@
                             \end{tikzpicture}
                         </latex-image>
                         </image>
-    <p>
+    <p xml:id="auto_o5cyq7hq">
         3. A decorative gift box is shaped like a cube with each side measuring 18 cm. To wrap it completely, calculate the total area of wrapping paper needed. If the shop sells wrapping paper in sheets of 1 square meter, how many sheets will be required to wrap 20 such gift boxes?
     </p>
-    <p>
+    <p xml:id="auto_edg0glza">
         4. A small storage room is designed in the shape of a cube with an edge length of 4 meters. The floor, four walls, and ceiling all need to be tiled. If each tile covers an area of 0.5 square meters, determine the total number of tiles required to fully cover the interior of the room
     </p>
-    <p>
+    <p xml:id="auto_5u8f0swn">
         5. A cube-shaped metal water tank with a side length of 2.5 meters is being coated with a protective layer on all its surfaces to prevent rusting. If the coating material costs Ksh.150 per square meter, calculate the total cost to coat the entire tank.
     </p>
-    <p>
+    <p xml:id="auto_7wam79bw">
         6. A pet shop wants to construct a cube-shaped aquarium with a side length of 1.2 meters. The aquarium needs to be made entirely of glass, including the base and all four vertical sides, <m> \textbf{but the top will remain open}.</m> If the cost of glass is Ksh. 750 per square meter, find the total cost of constructing the aquarium.
     </p>
-    <p>
+    <p xml:id="auto_rtuzd84i">
         7. A company is designing a cube-shaped promotional stand with a side length of 5 meters. The stand will be covered with high-quality wallpaper on all six faces. If one roll of wallpaper covers 10 square meters, determine the number of rolls required to fully cover the cube.
     </p>
 

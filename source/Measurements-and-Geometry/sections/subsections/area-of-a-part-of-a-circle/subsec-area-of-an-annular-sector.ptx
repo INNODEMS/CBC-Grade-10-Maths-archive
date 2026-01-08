@@ -1,110 +1,110 @@
 <subsection xml:id="subsec-area-of-an-annular-sector">
     <title>Area of an Annular Sector</title>
     
-    <activity>
-        <p>
+    <activity xml:id="auto_6w5rjg85">
+        <p xml:id="auto_2xrrtq7o">
             <m>\textbf{Work in groups}</m>
         </p>
-        <p>
+        <p xml:id="auto_2ou0jvhq">
             <term>What you require;</term> 
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_xl9tze1f">
+            <ul xml:id="auto_h3ffmk75">
+                <li xml:id="auto_jb4btjt8">
+                    <p xml:id="auto_7gz9c3df">
                         Two circular paper cutouts (one smaller, one larger),
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_7ulte32l">
+                    <p xml:id="auto_8r4w7a2s">
                         Scissors,
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_oerp7zu8">
+                    <p xml:id="auto_jtkyh5ah">
                         Protractor,
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_66npss07">
+                    <p xml:id="auto_jqnz956n">
                         Ruler,
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_8likln6h">
+                    <p xml:id="auto_d6n2nh9b">
                         Colored markers.
                     </p>
                 </li>
             </ul>
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_eayfcvi1">
+            <ol xml:id="auto_q72il8df">
+                <li xml:id="auto_p6j3ub1j">
+                    <p xml:id="auto_9xi5adel">
                         Take two circular cutouts of different sizes but with 
                         the same center.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_1kzufow1">
+                    <p xml:id="auto_breevqlz">
                         Use a protractor to mark the same central 
                         angle <m>\theta</m> on both circles.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_sn5qum7j">
+                    <p xml:id="auto_jhtcyp19">
                         Cut out the corresponding sectors from both circles.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_wq6kcgnu">
+                    <p xml:id="auto_s0ncmf0l">
                         Place the smaller sector on the larger 
                         one and observe the remaining shape.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_yvz2smi4">
+                    <p xml:id="auto_785ppvkp">
                         Measure and calculate the area of each sector using the 
                         formula and compare with your actual cutout.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_boix0rc0">
+                    <p xml:id="auto_zpg4dvhl">
                         Discuss with other groups how to get the area of the figure you have formed.
                     </p>
                 </li>
             </ol>
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_xatg7hqy">
         <m>\textbf{Extended Activity}</m>
     </p>
-    <activity>
-        <p>
+    <activity xml:id="auto_bcsn7be9">
+        <p xml:id="auto_w1enokmx">
             <m>\textbf{Work in groups}</m>
         </p>
-        <p>
+        <p xml:id="auto_rcoxqweq">
             <term>Materials Needed:</term>
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_wjt7jnyv">
+            <ul xml:id="auto_6i5l36ci">
+                <li xml:id="auto_7csl59bb">
+                    <p xml:id="auto_zryporck">
                         A car wiper blade (or a picture of one) like the one drawn below;
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_f14c09so">
+                    <p xml:id="auto_hoor6q7q">
                         A protractor
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_jckack5b">
+                    <p xml:id="auto_x1br4iwo">
                         A ruler
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_x769rd2d">
+                    <p xml:id="auto_gsi9l15w">
                         A notebook and calculator
                     </p>
                 </li>
@@ -140,38 +140,38 @@
            
             
         </image>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_3omte0wq">
+            <ol xml:id="auto_da6opsau">
+                <li xml:id="auto_w4fch2is">
+                    <p xml:id="auto_agykcpr9">
                         Find the dimensions of the following;
                     </p>
-                    <p>
+                    <p xml:id="auto_58glf333">
                         The length of the wiper blade.
                     </p>
-                    <p>
+                    <p xml:id="auto_42q3jhb0">
                         The pivot point to the base of the wiper blade.
                     </p>
-                    <p>
+                    <p xml:id="auto_gvd44hph">
                         The angle <m>\theta</m> is the angle through which the wiper moves.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_969lihmq">
+                    <p xml:id="auto_vrt1w425">
                         Use the formula:
                     </p>
-                    <p>
+                    <p xml:id="auto_m2nw6ewt">
                         <md>
                             <mrow>A= \amp \frac{\theta}{360} \times \pi(R^2-r^2) </mrow>
                         </md>
                         to calculate the area cleaned by the wiper.
                     </p>
-                    <p>
+                    <p xml:id="auto_ol8j3cow">
                         
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_86p7kkmk">
+                    <p xml:id="auto_uvh8bln3">
                         Ask students in your group to observe whether the wiper 
                         covers all parts of the windshield equally.
                     </p>
@@ -179,10 +179,10 @@
             </ol>
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_6o14qbvk">
         <m>\textbf{Key Takeaway}</m>
     </p>
-     <p>
+     <p xml:id="auto_7km3im6r">
         An <m>\textbf{annular sector}</m> is the region enclosed between two concentric sectors of a circle with different radii but
         the same central angle. It is similar to a sector but with a smaller sector removed from a larger one.
     </p>
@@ -225,24 +225,24 @@
         
     </image>
 
-    <p>
+    <p xml:id="auto_zw40okv3">
         Having the knowledge of the area of a sector and the area of an annulus it is very easy to identify the area of an 
         annular sector.
     </p>
             
    
-    <p>
+    <p xml:id="auto_57xml7z7">
         <m>\textbf{Area of an annular sector}</m>
     </p>
 
-    <p>
+    <p xml:id="auto_7mqp9f9o">
         Area of an annular sector is: <me>A=\frac{\theta}{360} \times \pi(R^2-r^2)</me>
     </p>
 
     
-    <example>
+    <example xml:id="auto_0vtjpy39">
         <statement>
-            <p>
+            <p xml:id="auto_ene59kuy">
                 A wind turbine blade sweeps through a central angle of <m>140^\circ</m>. The length 
                 of the blade is <m>50\, m</m>, and the inner radius (distance from the 
                 pivot to the base of the blade) is <m>10\, m</m>. Find the swept area.
@@ -250,16 +250,16 @@
             
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_c5e3nn38">
                 The learger radius (<m>R</m>) <m>=50\,m</m>
             </p>
-            <p>
+            <p xml:id="auto_mdssix9c">
                 The inner radius (<m>r</m>)  <m>=10\,m</m>
             </p>
-            <p>
+            <p xml:id="auto_tyshs14q">
                 Angle subtended <m>=140^\circ</m>
             </p>
-            <p>
+            <p xml:id="auto_jts93wfs">
                 <md>
                     <mrow>A= \amp \frac {140}{360} \times \pi (50^2-10^2)</mrow>
                     <mrow>= \amp \frac{7}{18} \times \frac{22}{7} (2\,500-100) </mrow>
@@ -268,14 +268,14 @@
                     <mrow> ≈\amp 2\,933.3 \,m^2 </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_mqhdhpnp">
                 The turbine sweeps an area of approximately <m>2\,933.3 \,m^2</m>.
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_qclm3fmn">
         <statement>
-            <p>
+            <p xml:id="auto_yhj0f3de">
                 Find the area of the annular sector shown below. (Use <m>\pi= 3.142</m>)
             </p>
             <image width="60%">
@@ -317,10 +317,10 @@
             </image>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_wzir8ta8">
                 <m>A= \frac{\theta}{360} \times \pi(R^2-r^2)</m>
             </p>
-            <p>
+            <p xml:id="auto_465fziff">
                 <md>
                     <mrow> A=\amp \frac{60}{360} \times \pi(12^2-8^2) </mrow>
                     <mrow> =\amp \frac{60}{360} \times 3.142 (144-64)</mrow>
@@ -335,61 +335,61 @@
     </example>
 
     
-    <p>
+    <p xml:id="auto_ge56bf3o">
         <m>\textbf{Exercise}</m>
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_affs1mlv">
+        <ol xml:id="auto_zns83asd">
+            <li xml:id="auto_weismbz6">
+                <p xml:id="auto_izr2rdoc">
                     A clock's minute hand moves <m>150^\circ </m> in <m>25</m> minutes. The minute 
                     hand is <m>15 \,cm</m> long, and the inner radius is <m>5 \,cm</m> Calculate the cleaned area.
                 </p>
                 
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_g44akrca">
+                <p xml:id="auto_i8ehy568">
                     A windshield wiper moves through <m>110^\circ</m>. 
                     The blade is <m>45 \,cm</m> long, and the pivot distance is <m>15\, cm</m>.  Calculate the cleaned area.
                 </p>
                 
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_tdmcykmp">
+                <p xml:id="auto_coz90wnd">
                    A car wiper has:
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_6gjyslj6">
+                    <ul xml:id="auto_21h1zg85">
+                        <li xml:id="auto_tjt1r61h">
+                            <p xml:id="auto_le0dhvjy">
                                 Outer radius <m>=40 \,cm</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_oaedofa2">
+                            <p xml:id="auto_kh3nnsa1">
                                 Inner radius <m>r=10\,cm</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_jq1hggtn">
+                            <p xml:id="auto_b45yy4vl">
                                 Central angle <m>=120^\circ</m>
                             </p>
                         </li>
                     </ul>
                 </p>
-            <p>
+            <p xml:id="auto_btpi62od">
                 Find the area cleaned by the wiper.
             </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_9bwlvu9h">
+                <p xml:id="auto_j3f051wc">
                     A mechanical arm sweeps through 180°. 
                     The outer radius is <m>8\, m</m>, and the inner radius is 
                     <m>2 \,m</m>. Determine the area covered.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_zkxo3c5w">
+                <p xml:id="auto_2noo3eh4">
                 The shaded region in the figure
                 below shows the area swept out on a
                 flat windscreen by a wiper.

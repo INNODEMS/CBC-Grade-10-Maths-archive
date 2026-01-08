@@ -1,61 +1,61 @@
 <subsection xml:id="subsec-multiplication-of-vector-by-a-scalar">
     <title>Multiplication of Vectors by a Scalar</title>
-    <activity>
-        <introduction>
-            <p>
+    <activity xml:id="auto_zuhaq8y5">
+        <introduction xml:id="auto_r73naht6">
+            <p xml:id="auto_3ilwcebd">
                 <alert>Work in groups</alert>
             </p>
         </introduction>
-        <task>
+        <task xml:id="auto_wr8bwqal">
             <statement>
-                <p>
+                <p xml:id="auto_8ooorzrc">
                     On a graph paper, draw the <m>x</m> axis and <m>y</m> axis.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_ksuvcn2u">
             <statement>
-                <p>
+                <p xml:id="auto_tuhk6ywl">
                     Draw a directed line passing through point <m>A(0,2)</m> and <m>B(2,2)</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_wnjew8cb">
             <statement>
-                <p>
+                <p xml:id="auto_wct9qk3h">
                     From point <m>B(2,2)</m>, draw directed line to point <m>C(4,2)</m>. 
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_1bl2zyky">
             <statement>
-                <p>
+                <p xml:id="auto_z891d398">
                     Determine the coordinate representations of <m>\overrightarrow{AB}</m> and <m>\overrightarrow{AC}</m>..
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_nef8e8tq">
             <statement>
-                <p>
+                <p xml:id="auto_1l3eyobo">
                     How does <m>\overrightarrow{AB}</m> relate to <m>\overrightarrow{AC}</m>?
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_4thl41i9">
             <statement>
-                <p>
+                <p xml:id="auto_svf28kwm">
                     Discuss and share your findings with the rest of the class.
                 </p>
             </statement>
         </task>
     </activity>
-    <p>
+    <p xml:id="auto_4pdohtv7">
         <m>\textbf{Key Takeaway}</m>
     </p>
-    <p>
+    <p xml:id="auto_9oitsrck">
         <term>Positive Scalar</term>
     </p>
-    <p>
+    <p xml:id="auto_s0vpxdi9">
         In <xref ref="multiplication-vectors-scalar"/>, the vector <m>\mathbf{PQ}</m> is represented
         as <m>\mathbf{a}</m>.
         When we multiply <m>\mathbf{a}</m> by a positive scalar, say <m>2</m>,
@@ -83,7 +83,7 @@
             </latex-image> 
         </image>
     </figure>
-    <p>
+    <p xml:id="auto_xqj372e3">
         In <xref ref="multiplication-vectors-scalar-1"/>, the vector <m>\mathbf{PN}</m> is given by:
         <m>\mathbf{PN} = \mathbf{a} + \mathbf{a} = 2\mathbf{a}</m>.
         This means <m>\mathbf{PN}</m> has the same direction as <m>\mathbf{PQ}</m>, but its magnitude
@@ -122,10 +122,10 @@
             </latex-image> 
         </image>
     </figure>
-    <p>
+    <p xml:id="auto_ryiwzlwq">
         <term>Negative Scalar</term>
     </p>
-    <p>
+    <p xml:id="auto_qbg0505e">
         Consider the vector <m>\mathbf{AB}</m>,denoted as <m>\mathbf{a}</m>, in <xref ref="multiplication-vectors-negative-scalar-1"/>
         The vector points to the right and has a magnitude of <m>\mathbf{a}</m>.
     </p>
@@ -150,18 +150,18 @@
             </latex-image> 
         </image>
     </figure>
-    <p>
+    <p xml:id="auto_p12mcbhc">
         In <xref ref="multiplication-vectors-negative-scalar-2"/>, the 
         vector <m>\mathbf{AB}</m> is obtained by multiplying <m>\mathbf{AB}</m>
         by <m>-2</m>, giving:
     </p>
-    <p>
+    <p xml:id="auto_z7d7ybdb">
         <me>
             \mathbf{AC} = \mathbf{-2} \times \mathbf{a} = \mathbf{-2a}
         </me>
         
     </p>
-    <p>
+    <p xml:id="auto_kjq0d7em">
         This means that <m>\mathbf{AC}</m> has <alert>twice</alert> the magnitude of <m>\mathbf{AB}</m>,
         but its direction is <alert>reversed</alert>.
     </p>
@@ -197,14 +197,14 @@
             </latex-image> 
         </image>
     </figure>
-    <p> 
+    <p xml:id="auto_sag03668"> 
         Multiplying a vector by a <alert>negative scalar</alert> reverses its direction,
         making it point in the <alert>opposite direction</alert>. 
     </p>
-    <p>
+    <p xml:id="auto_umtvc1fb">
         <alert>Zero Scalar</alert>
     </p>
-    <p>
+    <p xml:id="auto_n3dx9mpv">
         When a vector <m>\mathbf{a}</m>, as shown in <xref ref="multiplication-vectors-zero-scalar-1"/>,
         is multiplied by <m>0</m>, its magnitude becomes <m>0</m>, resulting in a <alert>zero vector</alert>.
     </p>
@@ -229,31 +229,31 @@
             </latex-image> 
         </image>
     </figure>
-    <p>
+    <p xml:id="auto_6zrg4002">
         <me>
             \mathbf{a} \cdot 0 = 0
         </me>
     </p>
-    <example>
+    <example xml:id="auto_yig0dnok">
         <statement>
-            <p>
+            <p xml:id="auto_r8fpgsks">
                 Given the vectors <m>u = 2p + 5q</m> and <m>v = p - 3q</m>, express <m>3u + 2v </m> in terms of <m>p</m> and <m>q:</m>
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_byvyuwiv">
                 Substitute the given expressions for u and v.
             </p>
-            <p>
+            <p xml:id="auto_vfaiv8bf">
                 <md>
                     <mrow> 3u + 2v \amp = 3(2p + 5q) + 2(p - 3q) </mrow>
                     <mrow> \amp = 6p + 15q + 2p - 6q </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_64dpu44j">
                 Combine like terms (terms with p and terms with q).
             </p>
-            <p>
+            <p xml:id="auto_n3xqngow">
                 <md>
                     <mrow> 3u + 2v \amp = (6p + 2p) + (15q - 6q) </mrow>
                     <mrow> \amp = 8p + 9q </mrow>
@@ -262,25 +262,25 @@
         </solution>
     </example>
     <exercises xml:id="exercises-multiplication-of-vectors-by-a-scalar">
-        <exercise>
+        <exercise xml:id="auto_1bxs2q6l">
             <statement>
-                <p>
+                <p xml:id="auto_pu72ycrb">
                     Simplify the following:
                 </p>
-                <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_76wxobq2">
+                    <ol xml:id="auto_iex651h8" marker="(a)">
+                        <li xml:id="auto_oorpdes9">
+                            <p xml:id="auto_r08349qy">
                                 <m>5x + 3y - z + 2(3x - z) + (8x - 6y)</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_xmeym0d8">
+                            <p xml:id="auto_xo960jab">
                                 <m>(\mathbf{a} - \mathbf{b}) + (c - \mathbf{a}) + (\mathbf{b} - c)</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_yznlnuiy">
+                            <p xml:id="auto_odb62nke">
                                 <m>4m - 2n + 5(k - m) + 2(m + n)</m>
                             </p>
                         </li>
@@ -288,31 +288,31 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_k3ufdzwq">
             <statement>
-                <p>
+                <p xml:id="auto_rsf6lyai">
                     Given that <m>x = 3m - n</m> and <m>y = n +4m</m>, express 
                     the following vectors in terms of <m>m</m> and <m>n:</m>
                 </p>
-                <p>
-                    <ol marker="(a)" cols="2">
-                        <li>
-                            <p>
+                <p xml:id="auto_m4j2xsbq">
+                    <ol xml:id="auto_m8hltlwn" marker="(a)" cols="2">
+                        <li xml:id="auto_3n1oriby">
+                            <p xml:id="auto_jqkb4b2v">
                                 <m>3x</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_rgh1hmkm">
+                            <p xml:id="auto_0wzl3wkg">
                                 <m>\frac{2}{3} y</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_h1jf1vr5">
+                            <p xml:id="auto_v1ii17j3">
                                 <m>6x - 9y</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_toufh9j0">
+                            <p xml:id="auto_3yz1ewdv">
                                 <m>3y - x</m>
                             </p>
                         </li>
@@ -320,26 +320,26 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_dbmmt4gh">
             <statement>
-                <p>
+                <p xml:id="auto_uelis8ii">
                     A pentagon <m>ABCDE</m> with <m>\overrightarrow{AB} = m</m>, <m>\overrightarrow{BC} = n</m>, and 
                     <m>\overrightarrow{CD} = k</m>. Express the following vectors in terms of <m>m</m>, <m>n</m>, and <m>k:</m>
                 </p>
-                <p>
-                    <ol cols="3" marker="(a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_j4apw15k">
+                    <ol xml:id="auto_rhu5yshz" cols="3" marker="(a)">
+                        <li xml:id="auto_em38o5vc">
+                            <p xml:id="auto_xfaqygh6">
                                 <m>\overrightarrow{AC}</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_nj6yk3u6">
+                            <p xml:id="auto_9oofdoou">
                                 <m>\overrightarrow{AD}</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_7ei2olti">
+                            <p xml:id="auto_r982kxqa">
                                 <m>\overrightarrow{AE}</m>
                             </p>
                         </li>

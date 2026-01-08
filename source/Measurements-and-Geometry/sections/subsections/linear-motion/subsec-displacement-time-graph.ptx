@@ -1,10 +1,10 @@
 <subsection xml:id="subsec-displacement-time-graph">
     <title>Displacement Time Graph of Different Situations</title>
-    <activity>
-        <p>
+    <activity xml:id="auto_2zw2ybcm">
+        <p xml:id="auto_9p9yd17f">
             <m>{\color{black} \textbf{Work in groups}}</m>
         </p>
-        <p>
+        <p xml:id="auto_s8w2n148">
             A motorist travels from Limuru to Kisumu. The table below shows the distances covered at different times:
         </p>
         <tabular halign="left" top="medium" left="medium" right="medium" bottom="medium">
@@ -33,67 +33,67 @@
                 <cell><m>210</m></cell>
             </row>
         </tabular>
-        <p>
+        <p xml:id="auto_vu47gpps">
             Plot the graph using the data given in the table and use it to answer the questions below
-            <ol marker="a).">
-                <li>
-                    <p>
+            <ol xml:id="auto_zp16c7nt" marker="a).">
+                <li xml:id="auto_fkgo5u78">
+                    <p xml:id="auto_ohwm60iw">
                         How far was the motorist from Limuru at 10:30 AM?
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_j42pld9n">
+                    <p xml:id="auto_edqo7nr7">
                         What was the average speed during the first part of the journey?
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_6nj5ce0o">
+                    <p xml:id="auto_7agusdj9">
                         What was the overall average speed?
                     </p>
                 </li>
             </ol>
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_x2l8z3kr">
          <m>{\color{black} \textbf{Key Takeaway}}</m>
     </p>
-    <p>
+    <p xml:id="auto_2qzjwqfw">
         <m>\text{Distance}</m> is the total length of the path traveled by an object. 
     </p>
-    <p>
+    <p xml:id="auto_fosq03jf">
         <m>\text{Displacement}</m> is the shortest distance from the initial to the final position of an object, represented as a vector.
     </p>
 
-    <p>
+    <p xml:id="auto_axvx3e3z">
         When distance is plotted against time, a distance-time graph is obtained.
     </p>
-    <example>
+    <example xml:id="auto_jzp6ess5">
         <statement>
-            <p>
+            <p xml:id="auto_hw8u5iih">
                 A car moves with a constant velocity of <m>\textbf{5 m/s}</m> for <m>8</m> seconds. 
             </p>
-            <p>
+            <p xml:id="auto_wt763u60">
                 Draw the displacement-time graph and determine the displacement at <m>\textbf{t = 6s}</m>.
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_sr8zs4v1">
                 Since the velocity is constant, the displacement increases linearly with time
             </p>
-            <p>
+            <p xml:id="auto_sfnvz0s8">
                 Hence , <md>
                     <mrow> \textbf{s = vt} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_dvn1w43f">
                 at <m>\textbf{t = 6s}</m>
             </p>
-            <p>
+            <p xml:id="auto_kzd4sg6c">
                 <md>
                     <mrow> \textbf{ S = 5} \, \times \, \textbf{6 = 30} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_q2lmfhcp">
                 
             </p>
             <image width="60%">
@@ -133,25 +133,25 @@
         </solution>
 
     </example>
-    <example>
+    <example xml:id="auto_9277ym1q">
         <statement>
-            <p>
+            <p xml:id="auto_nqcyr2ad">
                 A car starts from rest and accelerates uniformly at <m>\textbf{2 m/s²}</m>  for <m>5</m> seconds. 
             </p>
-            <p>
+            <p xml:id="auto_jl477v7b">
                 Draw the displacement-time graph.
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_hooj5aer">
                 Since acceleration is constant, the displacement follows the equation
             </p>
-            <p>
+            <p xml:id="auto_1gihavu6">
                 <md>
                     <mrow> \textbf{s} = \frac{1}{2}at^{2} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_46kzhxtr">
                 for different time values:
             </p>
             <tabular halign="left" top="medium" left="medium" right="medium" bottom="medium">
@@ -180,7 +180,7 @@
                     <cell><m>12.5</m></cell>
                 </row>
             </tabular>
-            <p>
+            <p xml:id="auto_o1kscah5">
                 Here is the graph
             </p>
             <image width="60%">
@@ -219,30 +219,30 @@
             </image>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_9tquatvr">
         <statement>
-            <p>
+            <p xml:id="auto_99x5q7br">
                 A car moves in three different phases as shown below;
             </p>
-            <p>
+            <p xml:id="auto_woy73vx9">
                 The car starts from rest and accelerates uniformly.
                 The car moves at a constant velocity.
                 The car comes to a stop and remains at a fixed position.
             </p>
-            <p>
-                <ol marker="a).">
-                    <li>
-                        <p>
+            <p xml:id="auto_f0qnvq0j">
+                <ol xml:id="auto_cc1d83ch" marker="a).">
+                    <li xml:id="auto_yqydc1pb">
+                        <p xml:id="auto_b2isxo8r">
                             Sketch a displacement-time graph for the motion.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ao5j94v8">
+                        <p xml:id="auto_c98yc0sa">
                             Identify the type of motion in each phase.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_rsj781a9">
+                        <p xml:id="auto_7cq9ewhw">
                             Determine the displacement at <m> \textbf{t = 3s, t = 6s, and t = 9s }. </m>
                         </p>
                     </li>
@@ -250,13 +250,13 @@
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_xy28urfo">
                 <m>\textbf{0s to 3s}</m> - The displacement follows a curved path because the car is accelerating.
             </p>
-            <p>
+            <p xml:id="auto_8py9onoq">
                 <m>\textbf{3s to 6s}</m> - The displacement increases linearly since the velocity is constant.
             </p>
-            <p>
+            <p xml:id="auto_zp6uc4vp">
                 <m>\textbf{6s to 9s}</m> - The displacement remains constant because the car has stopped.
             </p>
             <image width="60%">
@@ -300,12 +300,12 @@
         </solution>
     </example>
     <exercises xml:id="exercises-displacement-time-graph">
-        <exercise>
+        <exercise xml:id="auto_e1jn35w2">
             <statement>
-                <p>
+                <p xml:id="auto_bs4e6yem">
                     A car moves along a straight road, and its displacement from the starting point is recorded at different times.
                 </p>
-                <p>
+                <p xml:id="auto_vl22g5s1">
                     The data is shown below;
                 </p>
                 <tabular halign="left" top="medium" left="medium" right="medium" bottom="medium">
@@ -350,47 +350,47 @@
                         <cell><m>0</m></cell>
                     </row>
                 </tabular>
-                <p>
-                    <ol>
-                        <li>
-                            <p>
+                <p xml:id="auto_6hw24oj1">
+                    <ol xml:id="auto_sqp1s56i">
+                        <li xml:id="auto_ec91ijte">
+                            <p xml:id="auto_72kwhqlw">
                                 Plot a displacement-time graph using the data above
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_16qq25q9">
+                            <p xml:id="auto_ehi6uy83">
                                 Describe the motion of the car based on the graph.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_r7h3n0qi">
+                            <p xml:id="auto_8llvjbrh">
                                 Identify the time intervals when the car is at rest
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_agvqbsps">
+                            <p xml:id="auto_ppbr9z8r">
                                 Find the velocity of the car at the following intervals
-                                <ul>
-                                    <li>
-                                        <p>
+                                <ul xml:id="auto_fgaogp5e">
+                                    <li xml:id="auto_matpqp28">
+                                        <p xml:id="auto_au4r4gu9">
                                             0 to 6 seconds
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_hpxip5ow">
+                                        <p xml:id="auto_bssrpd7p">
                                             6 to 10 seconds
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_mffpj42l">
+                                        <p xml:id="auto_i3m6mk0e">
                                             10 to 16 seconds
                                         </p>
                                     </li>
                                 </ul>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_fq5enlks">
+                            <p xml:id="auto_i7xvps1g">
                                 Determine the total distance traveled by the car.
                             </p>
                         </li>
@@ -398,52 +398,52 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_9u60wxxn">
             <statement>
-                <p> Study the following description of a runner’s motion and sketch the corresponding displacement-time graph
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_b9s86w20"> Study the following description of a runner’s motion and sketch the corresponding displacement-time graph
+                    <ul xml:id="auto_ezhoyi69">
+                        <li xml:id="auto_xh9f7mr3">
+                            <p xml:id="auto_0br0ut0e">
                                 The runner starts from rest and accelerates uniformly for <m>\textbf{ 5 seconds}</m>, covering a displacement of <m>\textbf{25 meters}</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_m5234vwa">
+                            <p xml:id="auto_zhxhdhcq">
                                 The runner maintains a constant speed for the next <m>\textbf{ 10 seconds}</m>, covering an additional <m>\textbf{ 50 metres}</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_yclg88hp">
+                            <p xml:id="auto_3ui1pgdx">
                                 The runner then decelerates uniformly for <m>\textbf{ 5 seconds}</m> until stopping at <m>\textbf{ 100 meteres}</m>.
                             </p>
                         </li>
                     </ul>
 
                 </p>
-                <p>
-                    <ol>
-                        <li>
-                            <p>
+                <p xml:id="auto_tucjhcuj">
+                    <ol xml:id="auto_e8wxevv2">
+                        <li xml:id="auto_x4cy8io8">
+                            <p xml:id="auto_o3phdxue">
                                 Sketch the displacement-time graph based on this motion.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_orxxih4i">
+                            <p xml:id="auto_6are9d65">
                                 Determine the velocity during the constant speed phase.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_pp8btrc4">
+                            <p xml:id="auto_ub4pugk7">
                                 Calculate the acceleration during the first <m>\textbf{ 5 seconds}</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_84y6mi1j">
+                            <p xml:id="auto_p8ipxz9u">
                                 Find the total time taken to complete the journey.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_mvewmeop">
+                            <p xml:id="auto_tafqz79y">
                                 What is the average velocity for the entire motion?
                             </p>
                         </li>
@@ -451,52 +451,52 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_o5qyrvin">
             <statement>
-                <p>
+                <p xml:id="auto_koi09u02">
                     The displacement-time graph represents the motion of a cyclist
-                    <ul>
-                        <li>
-                            <p>
+                    <ul xml:id="auto_tm9dgnxv">
+                        <li xml:id="auto_2l6mlhks">
+                            <p xml:id="auto_yzg1w3vk">
                                 From <m>\textbf{0 to 4 seconds}</m>, the cyclist moves forward at a uniform velocity.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_7p9k5jyy">
+                            <p xml:id="auto_zphgpvhl">
                                 From <m>\textbf{4 to 8 seconds}</m>, the cyclist is stationary.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_qhnc51ji">
+                            <p xml:id="auto_7b7zh871">
                                 From  <m>\textbf{8 to 12 seconds}</m>, the cyclist moves back towards the starting point at a uniform velocity.
                             </p>
                         </li>
                     </ul>
                 </p>
-                <p>
-                    <ol>
-                        <li>
-                            <p>
+                <p xml:id="auto_yamqsjmp">
+                    <ol xml:id="auto_jr6inpj3">
+                        <li xml:id="auto_hfbazkso">
+                            <p xml:id="auto_6wub45o8">
                                 Sketch the graph for this motion.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_zx5itb3n">
+                            <p xml:id="auto_hnp66ojj">
                                 What is the velocity during the first <m>\textbf{4 seconds}</m>?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_urrb36aa">
+                            <p xml:id="auto_a5t2mjm0">
                                 What does the flat section of the graph indicate?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_8ogot8so">
+                            <p xml:id="auto_wbyxbacw">
                                 Find the velocity during the last  <m>\textbf{4 seconds}</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_jr7h7mwk">
+                            <p xml:id="auto_p9u2d2tg">
                                 Calculate the total displacement at the end of <m>\textbf{12 seconds}</m>.
                             </p>
                         </li>

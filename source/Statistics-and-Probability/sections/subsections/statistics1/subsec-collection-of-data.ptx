@@ -1,115 +1,115 @@
 <subsection xml:id="subsec-collection-of-data">
     <title>Collection of Data</title>
-    <introduction>
-        <p>
+    <introduction xml:id="auto_4xdy64ye">
+        <p xml:id="auto_gdxob875">
             Collection of data is the process of gathering information or facts for analysis. In statistics, data can be collected to answer questions, test ideas or solve problems in real-life situations.
         </p>
     </introduction>
     <subsubsection xml:id="subsubsec-sources-of-data">
         <title>Sources of Data</title>
-        <activity>
-            <p>
+        <activity xml:id="auto_2su5lu6z">
+            <p xml:id="auto_5m52x5pp">
                 <m>\textbf{Work in groups}</m>
             </p>
-            <p>
+            <p xml:id="auto_dolbpimx">
                 A teacher assigned students a research topic on the effects of social media on teenage mental health in Kenya.
             </p>
-            <p>
-                <ol>
+            <p xml:id="auto_jdif7aqf">
+                <ol xml:id="auto_b12bmly6">
 
-                    <li>
-                        <p>
+                    <li xml:id="auto_p4z5gydl">
+                        <p xml:id="auto_xi3zfc37">
                             Suggest one potential primary data collection method that could be used.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_vmk9w0gt">
+                        <p xml:id="auto_jqji03cz">
                             Suggest one potential secondary data source that could be used.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_2z7o4tka">
+                        <p xml:id="auto_d7ckqilh">
                             What is the difference between primary and secondary data?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_rgals030">
+                        <p xml:id="auto_8n70ghpv">
                             Why is secondary data important for research and decision-making?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_autx5zf1">
+                        <p xml:id="auto_ni2wxy9i">
                             Discuss and share with other groups.
                         </p>
                     </li>
                 </ol>
             </p>
         </activity>
-        <p>
+        <p xml:id="auto_qqhmtnkn">
             <m>\textbf{Key Takeaway and Definitions}</m>
         </p>
-        <p>
+        <p xml:id="auto_a529crit">
             Data can be obtained from primary sources, which are original first-hand data collected directly for a specific purpose (e.g., surveys, interviews),    
         </p>
-        <p>
+        <p xml:id="auto_pcl1ldqn">
             secondary sources, which are previously collected data used for a different purpose (e.g., government reports, research articles), 
         </p>
-        <p>
+        <p xml:id="auto_iqrasb8n">
             and tertiary sources, which summarize and compile information from primary and secondary sources (e.g., dictionaries, textbooks, encyclopedias).
         </p>
-        <example>
+        <example xml:id="auto_3ex2ohrl">
             <statement>
-                <p>
+                <p xml:id="auto_8v3hjajf">
                     Classify the Following as Primary or Secondary Data Sources:
                 </p>
-                <p>
-                    <ol>
-                        <li>A student conducts a survey to find out the favorite sports of their classmates.</li>
-                        <li>A teacher uses last year’s national exam results to analyze student performance trends.</li>
-                        <li>A researcher reads a government report on the most common diseases in Kenya.</li>
-                        <li> A doctor observes a patient’s symptoms and records them for a medical study.</li>
-                        <li>A scientist conducts an experiment to test the growth rate of plants under different conditions.</li>
+                <p xml:id="auto_ir99grdr">
+                    <ol xml:id="auto_9z9pw13t">
+                        <li xml:id="auto_fdqevbm9">A student conducts a survey to find out the favorite sports of their classmates.</li>
+                        <li xml:id="auto_15z4x0d2">A teacher uses last year’s national exam results to analyze student performance trends.</li>
+                        <li xml:id="auto_2t6aqihq">A researcher reads a government report on the most common diseases in Kenya.</li>
+                        <li xml:id="auto_qil9ejtu"> A doctor observes a patient’s symptoms and records them for a medical study.</li>
+                        <li xml:id="auto_nw7u58c9">A scientist conducts an experiment to test the growth rate of plants under different conditions.</li>
                         
                     </ol>
                 </p>
             </statement>
             <solution>
-                <p>
-                    <ol>
-                        <li>Primary because the student is collecting first-hand data directly from people.</li>
-                        <li>Secondary because the exam results were already collected and recorded by an external body.</li>
-                        <li>Secondary because The report was collected and published by someone else for a different purpose.</li>
-                        <li>Primary because The doctor is directly collecting new data from real-life observation.</li>
-                        <li>Primary because The scientist is generating new data through an experiment.</li>
+                <p xml:id="auto_qnu6dg7q">
+                    <ol xml:id="auto_n44t23kn">
+                        <li xml:id="auto_frpxgeud">Primary because the student is collecting first-hand data directly from people.</li>
+                        <li xml:id="auto_frdeo3el">Secondary because the exam results were already collected and recorded by an external body.</li>
+                        <li xml:id="auto_1i595jib">Secondary because The report was collected and published by someone else for a different purpose.</li>
+                        <li xml:id="auto_mh8910eu">Primary because The doctor is directly collecting new data from real-life observation.</li>
+                        <li xml:id="auto_9ab99ohr">Primary because The scientist is generating new data through an experiment.</li>
                         
                     </ol>
                 </p>
             </solution>
         </example>
-        <example>
+        <example xml:id="auto_3jlknm9j">
             <statement>
-                <p>
+                <p xml:id="auto_ilev4cw9">
                     A community group wants to understand the needs of youth in their area.
                 </p>
-                <p>
-                   <ol marker="a)">
-                    <li>
-                        <p>
+                <p xml:id="auto_lblo6m5m">
+                   <ol xml:id="auto_bmbue8os" marker="a)">
+                    <li xml:id="auto_xp3l4nwv">
+                        <p xml:id="auto_ov9fuxdc">
                             What primary data collection methods could the group use?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_vgw2hafy">
+                        <p xml:id="auto_es6w5g0g">
                             What problems might they have when trying to find this information? 
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ybsnhxfz">
+                        <p xml:id="auto_vbsueznn">
                             How can they use the information they find to help the community?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_a17mjo7n">
+                        <p xml:id="auto_n19v8e5z">
                             What secondary data sources could be useful to this community group?
                         </p>
                     </li>
@@ -117,23 +117,23 @@
                 </p>
             </statement>
             <solution>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_e1rt8gf3">
+                    <ol xml:id="auto_ht0wa3kh" marker="a)">
+                        <li xml:id="auto_nmbiknam">
+                            <p xml:id="auto_hxqf128l">
                                 Focus groups, surveys, interviews.
                             </p>
                         </li>
-                        <li>
-                            <p>
-                                <ul>
-                                    <li>
-                                        <p>
+                        <li xml:id="auto_xdw3rccl">
+                            <p xml:id="auto_l88lu2or">
+                                <ul xml:id="auto_p24bl9t3">
+                                    <li xml:id="auto_j4ryd6fj">
+                                        <p xml:id="auto_dvjfwn1s">
                                             Overcoming language barriers.
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_0u943lzc">
+                                        <p xml:id="auto_tp5b3y5e">
                                             Getting honest responses.
                                         </p>
                                     </li>
@@ -141,32 +141,32 @@
                             </p>
 
                         </li>
-                        <li>
-                            <p>
-                                <ul>
-                                    <li>
-                                        <p>
+                        <li xml:id="auto_ilz1ml8t">
+                            <p xml:id="auto_q3jeaay3">
+                                <ul xml:id="auto_0clzkqch">
+                                    <li xml:id="auto_zd7gu4x9">
+                                        <p xml:id="auto_lnssqdwc">
                                             They can start new programs for young people.
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_nydahemp">
+                                        <p xml:id="auto_qvg1s1yl">
                                             They can tell leaders what young people need.
                                         </p>
                                     </li>
                                 </ul>
                             </p>
                         </li>
-                        <li>
-                            <p>
-                                <ul>
-                                    <li>
-                                        <p>
+                        <li xml:id="auto_7bmuv4db">
+                            <p xml:id="auto_85xvlfwj">
+                                <ul xml:id="auto_lk819x1g">
+                                    <li xml:id="auto_7w2yp6rb">
+                                        <p xml:id="auto_apr3mm1n">
                                             Academic studies on youth issues.
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_fivymwp0">
+                                        <p xml:id="auto_4ar7gc5z">
                                             Government reports on youth.
                                         </p>
                                     </li>
@@ -178,20 +178,20 @@
             </solution>
         </example>
         <exercises xml:id="exercises-sources-of-data">
-            <exercise>
+            <exercise xml:id="auto_6fn1y0e2">
                 <statement>
-                    <p>
+                    <p xml:id="auto_s7v2v4fw">
                         Grade <m>10</m> students from Korinyang Primary School went to Lake Nakuru National Park and counted the flamingos they saw for their Biology project.
                     </p>
-                    <p>
-                        <ol marker="a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_r816owzz">
+                        <ol xml:id="auto_kcfv8gt1" marker="a)">
+                            <li xml:id="auto_o3vnss67">
+                                <p xml:id="auto_5wr5ce3t">
                                     Is this a primary or secondary data source?
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_fqlw1bjy">
+                                <p xml:id="auto_sdjrp1x7">
                                     Give reason.
                                 </p>
                             </li>
@@ -199,35 +199,35 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_qo8qifn7">
                 <statement>
-                    <p>
+                    <p xml:id="auto_3zhdnf0n">
                         In a market, a shop owner watches what customers buy most often and looks for trends based on what they see in the store.
                     </p>
-                    <p>
+                    <p xml:id="auto_6apoy4jy">
                         Which sources of data can the shop owner use to collect the data?
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_04eyu4lk">
                 <statement>
-                    <p>
+                    <p xml:id="auto_9g21bsws">
                         Define the following terms.
                     </p>
-                    <p>
-                        <ol marker="a)">
-                            <li>Data Source</li>
-                            <li>Raw Data</li>
-                            <li>Tertiary Sources</li>
-                            <li>Primary sources</li>
+                    <p xml:id="auto_xyci7sso">
+                        <ol xml:id="auto_qdamu51b" marker="a)">
+                            <li xml:id="auto_xgi00vm7">Data Source</li>
+                            <li xml:id="auto_45mfuhw5">Raw Data</li>
+                            <li xml:id="auto_hlcw4sv8">Tertiary Sources</li>
+                            <li xml:id="auto_1ncm2mb5">Primary sources</li>
 
                         </ol>
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_gtr3x9jp">
                 <statement>
-                    <p>
+                    <p xml:id="auto_0vytjkcn">
                         What are the advantages of using secondary data over primary data in some research situations?
                     </p>
                 </statement>
@@ -237,90 +237,90 @@
     </subsubsection>
     <subsubsection xml:id="subsubsec-methods-of-data-collection">
         <title>Methods of Data Collection</title>
-        <activity>
-            <p>
+        <activity xml:id="auto_kte47j8y">
+            <p xml:id="auto_vgzeg4t0">
                 <m>\textbf{Work in groups}</m>
             </p>
-            <p>
-                <ol>
-                    <li>
-                        <p>
+            <p xml:id="auto_m89yubie">
+                <ol xml:id="auto_nq6x8ivy">
+                    <li xml:id="auto_ae543mii">
+                        <p xml:id="auto_gkna6mbq">
                             The following data represents the number of hours people spend watching television per week. 
                         </p>
-                        <p>
-                        <ul>
-                            <li>
-                                <p>
+                        <p xml:id="auto_f1cmyje4">
+                        <ul xml:id="auto_nop09jsf">
+                            <li xml:id="auto_x7cr1phn">
+                                <p xml:id="auto_fo4s15zl">
                                     <m>0 - 5</m> hours: <m>20</m> people
                                 </p>
                             </li>
-                            <li>
-                            <p>
+                            <li xml:id="auto_f4vy5r6t">
+                            <p xml:id="auto_t9z13clw">
                                 <m>6 - 10</m> hours: <m>35</m> people
                             </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_7myah3xa">
+                                <p xml:id="auto_y8fsyp17">
                                     <m>11 - 15</m> hours: <m>25</m> people
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_k32tvyp1">
+                                <p xml:id="auto_gzrz3m89">
                                     <m>16 - 20</m> hours: <m>10</m> people
                                 </p>
                             </li>
                         </ul>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_n0b3gt1g">
+                        <p xml:id="auto_ld3zzs39">
                             Create a table to organize this data.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_vqubk89s">
+                        <p xml:id="auto_004wyik5">
                             What type of data collection method was most likely used to gather this data?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_yo8csqht">
+                        <p xml:id="auto_h3dzlrn4">
                             What are some other questions that could be asked to further explore this topic?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ma37mf9k">
+                        <p xml:id="auto_v60fo7wy">
                             Discuss and share with other groups.
                         </p>
                     </li>
                 </ol>
             </p>
         </activity>
-        <p>
+        <p xml:id="auto_t2urz6eq">
             <m>\textbf{Key Takeaway and Definitions}</m>
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_elt69npi">
+            <ul xml:id="auto_138w6nkr">
+                <li xml:id="auto_ogrrbmr0">
+                    <p xml:id="auto_rxzm30eq">
                         Methods of collecting data help us gather information. We can collect data directly through surveys, interviews, or experiments, or indirectly from books, reports, and online sources.
                     </p>
                 </li>
             </ul>
         </p>
-        <example>
+        <example xml:id="auto_8g9dtpv4">
             <statement>
-                <p>
+                <p xml:id="auto_l96gknf7">
                      A student wants to find out the most popular extracurricular activities among their classmates.
                 </p>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_6oirhepk">
+                    <ol xml:id="auto_03kmekir" marker="a)">
+                        <li xml:id="auto_k8ipfl5c">
+                            <p xml:id="auto_gl4054xz">
                                 What data collection method would be most appropriate?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_7oknt5ek">
+                            <p xml:id="auto_qoz4byp0">
                                 What are two examples of specific questions they could ask?
                             </p>
                         </li>
@@ -328,26 +328,26 @@
                 </p>
             </statement>
             <solution>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_jjuymlgd">
+                    <ol xml:id="auto_91se9myf" marker="a)">
+                        <li xml:id="auto_gtnisjcs">
+                            <p xml:id="auto_vpwp2h7z">
                                  Survey/Questionnaire.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_rpjgyxyh">
+                            <p xml:id="auto_xbdzj9c0">
                                 Questions for students to ask are;
                             </p>
-                            <p>
-                                <ul>
-                                    <li>
-                                        <p>
+                            <p xml:id="auto_clr799sb">
+                                <ul xml:id="auto_fej9p4zy">
+                                    <li xml:id="auto_pqiy3me1">
+                                        <p xml:id="auto_trvneb0r">
                                             What extracurricular activities do you participate in?
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_8pvv62yn">
+                                        <p xml:id="auto_61d3nela">
                                             How often do you participate in these activities?
                                         </p>
                                     </li>
@@ -358,54 +358,54 @@
                 </p>
             </solution>
         </example>
-        <example>
+        <example xml:id="auto_se3387rg">
             <statement>
-                <p>
+                <p xml:id="auto_i896qp02">
                     A local bakery, conducted a study asking customers about their favorite types of pastries. The results are: 
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_6l7mq325">
+                    <ul xml:id="auto_uqonemeb">
+                        <li xml:id="auto_7vizph7m">
+                            <p xml:id="auto_oqx0s50e">
                                 Cakes: <m>45</m>%
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ore40swm">
+                            <p xml:id="auto_z412cyp8">
                                 Cookies: <m>30</m>%
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_0q7pt7l6">
+                            <p xml:id="auto_nvf2rtr4">
                                 Breads: <m>20</m>%
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_756w85zb">
+                            <p xml:id="auto_4t3e1c8e">
                                 Doughnuts: <m>5</m>%
                             </p>
                         </li>
                     </ul>
                 </p>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_7turvjnx">
+                    <ol xml:id="auto_f5296b9y" marker="a)">
+                        <li xml:id="auto_ysn22b32">
+                            <p xml:id="auto_lr79hcg0">
                                 What type of data collection method was most likely used to gather this data?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_wyjoev2v">
+                            <p xml:id="auto_nud5okes">
                                 What is the most popular type of pastry among customers?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_wqmdo263">
+                            <p xml:id="auto_81a1atvr">
                                 What percentage of customers prefer either Cakes or Cookies?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_xys3vbnp">
+                            <p xml:id="auto_ygwsxfk0">
                                 What type of pastry is the least popular among  customers?
                             </p>
                         </li>
@@ -413,28 +413,28 @@
                 </p>
             </statement>
             <solution>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_h6hymm72">
+                    <ol xml:id="auto_ns3e0h5o" marker="a)">
+                        <li xml:id="auto_oaj4aqxk">
+                            <p xml:id="auto_w3arrnvg">
                                A survey. 
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_woxkfmoc">
+                            <p xml:id="auto_nu8lfos5">
                                 Cakes
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_n8zvmfpl">
+                            <p xml:id="auto_qdwgqzhy">
                                 <m>45% </m> + <m>30%</m>= <m>75%</m>
                             </p>
-                            <p>
+                            <p xml:id="auto_ste3m6e2">
                                 Therefore, the percentage of customers who prefer either Cakes or Cookies are <m>75%</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_hqrw62yr">
+                            <p xml:id="auto_e5ittdnh">
                                 Doughnuts
                             </p>
                         </li>
@@ -443,30 +443,30 @@
             </solution>
         </example>
         <exercises xml:id="exercises-methods-of-data-collection">
-            <exercise>
+            <exercise xml:id="auto_wpfrw67h">
                 <statement>
-                    <p>
+                    <p xml:id="auto_iosqimif">
                         Which data collection method would be most suitable for finding out the most common types of litter found in your school compound?
                     </p>
-                    <p>
-                        <ol marker="a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_q73oquws">
+                        <ol xml:id="auto_tghr5t5g" marker="a)">
+                            <li xml:id="auto_y5l0ay0f">
+                                <p xml:id="auto_whhwsw5z">
                                     Interviews
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_0o9ib2za">
+                                <p xml:id="auto_ommmbrv9">
                                     Surveys sent to parents
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_9z7v13xc">
+                                <p xml:id="auto_u3l6nheh">
                                     Observations
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_ato8680h">
+                                <p xml:id="auto_cahnp0c2">
                                     Analyzing government reports
                                 </p>
                             </li>
@@ -475,24 +475,24 @@
                 </statement>
             </exercise>
             
-            <exercise>
+            <exercise xml:id="auto_bmy8z16c">
                 <statement>
-                    <p>
+                    <p xml:id="auto_wployna4">
                         Describe one ethical consideration you should keep in mind when conducting interviews with community members.
                     </p>
                 </statement>
             </exercise>
             
-            <exercise>
+            <exercise xml:id="auto_c33sxsvf">
                 <statement>
-                    <p>
+                    <p xml:id="auto_zkchaxbl">
                         Why is it important to keep accurate records when conducting observations?
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_an73nxo2">
                 <statement>
-                    <p>
+                    <p xml:id="auto_guj3ktr6">
                         Give one example of a situation where you would use secondary data collection in a Geography class.
                     </p>
                 </statement>

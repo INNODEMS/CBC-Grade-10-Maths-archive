@@ -1,102 +1,102 @@
 <subsection xml:id="subsec-adding-vectors-in-different-situations">
     <title>Addition of Vectors</title>
-    <activity>
-        <introduction>
-            <p>
+    <activity xml:id="auto_qv6tvxr4">
+        <introduction xml:id="auto_e1nobcrk">
+            <p xml:id="auto_n1cpo6dl">
                 <alert>Work in groups</alert>
             </p>
-            <p>
+            <p xml:id="auto_9nyf2b42">
                 <alert>What you require:</alert> Graph paper,ruler
             </p>
         </introduction>
-        <task>
+        <task xml:id="auto_cd69mnru">
             <statement>
-                <p>
+                <p xml:id="auto_p0ni2ln4">
                     Draw the <m>x</m> and <m>y</m> axis on the graph paper.
                 </p>
             </statement> 
         </task>
-        <task>
+        <task xml:id="auto_rxxp4ce2">
             <statement>
-                <p>
+                <p xml:id="auto_l6kv0jtq">
                     Draw vector <m>\textbf{AB}</m> from point <m>A(0,0)</m> to point <m>B(2,2)</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_mgfhkz4o">
             <statement>
-                <p>
+                <p xml:id="auto_rki9wowy">
                     Draw vector <m>\textbf{BC}</m> from point <m>B(2,2)</m> to point <m>C(5,2)</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_1aeit6j5">
             <statement>
-                <p>
+                <p xml:id="auto_izcjhfbp">
                     Count the number of units moved horizontally (along the <m>x</m> axis) from the starting point <m>A</m> to the final point <m>C</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_5l5wl5f2">
             <statement>
-                <p>
+                <p xml:id="auto_eoshleke">
                     Similarly, count the number of units moved vertically (along the <m>y</m> axis) from point <m>A</m> to point <m>C</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_jhu40w58">
             <statement>
-                <p>
+                <p xml:id="auto_jaf1tc11">
                     Write the resultant displacement in coordinate form <m>\begin{pmatrix} x \\ y \end{pmatrix}</m>, where <m>x</m> represents displacement
                      along the <m>x</m> axis and <m>y</m> represents displacement along the <m>y</m> axis.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_uo6rbl37">
             <statement>
-                <p>
+                <p xml:id="auto_d5ar7wcu">
                     Discuss and share your findings with the rest of the class.
                 </p>
             </statement>
         </task>
     </activity>
-    <!-- <p>
+    <!-- <p xml:id="auto_1z48bnm1">
         Consider a displacement between point <m>\mathbf{P}</m> and point <m>\mathbf{N}</m>
         followed a displacement from <m>\mathbf{N}</m> to <m>\mathbf{Q}</m>. 
         The resulting displacement <m>\mathbf{PQ}</m> is written as <m>\mathbf{PQ} = \mathbf{PN} + \mathbf{NQ} </m>
     </p> -->
-    <p>
+    <p xml:id="auto_h5pofdae">
         <m>\textbf{Key Takeaway}</m>
     </p>
-    <p>
+    <p xml:id="auto_4okbdf7n">
         Consider a displacement from point <m>P</m> to point <m>Q</m>, followed by another displacement 
         from point <m>Q</m> to point <m>N</m>. The total resultant displacement from <m>P</m> to <m>N</m> is 
         obtained by adding the two vectors sequentially.
     </p>
-    <p>
+    <p xml:id="auto_ex4vyj09">
         This can be expressed as:
     </p>
-    <p>
+    <p xml:id="auto_7w27x9ug">
         <md>
             <mrow> \mathbf{PN} \amp = \mathbf{PQ} + \mathbf{QN} </mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_sn8mfeur">
         where:
-        <ol>
-            <li>
-                <p>
+        <ol xml:id="auto_tma7a0g7">
+            <li xml:id="auto_by13wots">
+                <p xml:id="auto_x6fr9iob">
                     <m>\mathbf{PQ} = \mathbf{r}</m> represents the first displacement.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_dvffddj9">
+                <p xml:id="auto_4kytycdv">
                     <m>\mathbf{QN} = \mathbf{s}</m> represents the second displacement.
                 </p>
             </li>
         </ol>
     </p>
-    <p>
+    <p xml:id="auto_un3p54ms">
         Therefore, <m> \mathbf{PN} = \mathbf{r} + \mathbf{s}</m>
     </p>
     <figure xml:id="adding-vectors-120">
@@ -126,7 +126,7 @@
             </latex-image>
         </image>
     </figure>
-    <p>
+    <p xml:id="auto_me2fq3wh">
         We can also re-arrange the two vectors and add 
         them together as shown in <xref ref="adding-vectors-1200"/> below.
     </p>
@@ -167,9 +167,9 @@
             </latex-image>
         </image>
     </figure>
-    <example>
+    <example xml:id="auto_9xbd4q7u">
         <statement>
-            <p>
+            <p xml:id="auto_5ydyw4gc">
                 In <xref ref="example-vector-addition"/> below, find vector <m>\mathbf{AD}</m> in terms of <m>\mathbf{a}</m> and <m>\mathbf{b}</m>.
             </p>
             <figure xml:id="example-vector-addition">
@@ -207,21 +207,21 @@
             </figure>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_o2bptiuq">
                 <md>
                     <mrow> \overrightarrow{AD}  \amp = \overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CD}</mrow>
                     <mrow> \amp = \mathbf{a} + \mathbf{b} + \mathbf{c}</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_cci9at12">
                 Thus, <m>\overrightarrow{AD} = \mathbf{a} + \mathbf{b} + \mathbf{c} </m>
             </p>
         </solution>
     </example>
     <exercises xml:id="exercises-addition-of-vectors">
-        <exercise>
+        <exercise xml:id="auto_nktritqj">
             <statement>
-                <p>
+                <p xml:id="auto_180j3rqm">
                     <m>PQNM</m> is a square with vectors
                     <m>\mathbf{PQ}</m> and <m>\mathbf{PM}</m> given 
                     as <m>\mathbf{a} \text{ and } \mathbf{b}</m> respectively,
@@ -273,9 +273,9 @@
                 </figure>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_mwtlc6vb">
             <statement>
-                <p>
+                <p xml:id="auto_5anwnkmu">
                     Use <xref ref="exercise-addition-of-vectors-1-1"/> to answer the questions below:
                 </p>
                 <figure xml:id="exercise-addition-of-vectors-1-1">
@@ -307,39 +307,39 @@
                         </latex-image>
                     </image>
                 </figure>
-                <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_xlupjgzc">
+                    <ol xml:id="auto_2desrjh6" marker="(a)">
+                        <li xml:id="auto_wd146sa6">
+                            <p xml:id="auto_mowccq3a">
                                 List pairs of equal vectors.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_uz1t8mfk">
+                            <p xml:id="auto_cnuoj1cs">
                                 Name pairs of vectors with equal magnitude but opposite directions.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_sx3z1hel">
+                            <p xml:id="auto_1mlptatk">
                                 illustrate the sums of the following vectors graphically:
-                                <ol marker="(i)" cols="2">
-                                    <li>
-                                        <p>
+                                <ol xml:id="auto_4vrx69mt" marker="(i)" cols="2">
+                                    <li xml:id="auto_o0i1ekap">
+                                        <p xml:id="auto_d8z4gsdi">
                                             <m>\mathbf{e} + \mathbf{d}</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_gmkary3h">
+                                        <p xml:id="auto_yiui1qig">
                                             <m>\mathbf{f} + \mathbf{g}</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_294gw7n9">
+                                        <p xml:id="auto_m1t84vvi">
                                             <m>\mathbf{b} + \mathbf{d}</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_zabijgm7">
+                                        <p xml:id="auto_llp1fck8">
                                             <m>\mathbf{g} + \mathbf{h}</m>
                                         </p>
                                     </li>
@@ -350,9 +350,9 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_nxq4ok30">
             <statement>
-                <p>
+                <p xml:id="auto_b9syq8a9">
                     Given the vectors <m>\mathbf{a} = \binom{2}{3}</m> and <m>\mathbf{b} = \binom{4}{-1}</m>, 
                     find <m>\mathbf{a} + \mathbf{b}</m> and illustrate the solution graphically.
                 </p>

@@ -1,52 +1,52 @@
 <subsection xml:id="subsec-velocity-and-acceleration">
     <title>Velocity and Acceleration in Different Situations</title>
-    <activity>
-        <p>
+    <activity xml:id="auto_qqs2w0wy">
+        <p xml:id="auto_zcqaanaf">
             <m>{\color{black} \textbf{Work in groups}}</m>
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_rc7fyp6w">
+            <ol xml:id="auto_4m86qxdu">
+                <li xml:id="auto_3ii5lphs">
+                    <p xml:id="auto_yoskt5vt">
                          Define
-                         <ol marker="a).">
-                            <li>
-                                <p>
+                         <ol xml:id="auto_1oqy7t5c" marker="a).">
+                            <li xml:id="auto_q5pwd42d">
+                                <p xml:id="auto_yiant6dl">
                                     Velocity
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_ie8mazsb">
+                                <p xml:id="auto_at0qjshq">
                                     Velocity
                                 </p>
                             </li>
                          </ol>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_1s0t5mfd">
+                    <p xml:id="auto_9umqok3z">
                         A car travels <m>200</m> meters in <m>10</m> seconds. What is its average velocity?
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_5k2oay2g">
+                    <p xml:id="auto_arg3zbmd">
                         A car accelerates from <m>\textbf{75 km/h}</m> to <m>\textbf{90 km/h}</m> in <m>\textbf{10 seconds}</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_ww2sjd49">
                         Find it's acceleration
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_z2ij66ch">
+                    <p xml:id="auto_zun21u4x">
                         A vehicle moving at <m>\text{25 m/s}</m> applies brakes and comes to a stop in <m>\text{5 seconds}</m>.
-                        <ol marker="a).">
-                            <li>
-                                <p>
+                        <ol xml:id="auto_joe7n7ek" marker="a).">
+                            <li xml:id="auto_iail01ch">
+                                <p xml:id="auto_2ymtvk48">
                                     What is the acceleration of the vehicle?
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_2e2z0np9">
+                                <p xml:id="auto_skhgwodq">
                                     Is the acceleration positive or negative? Why?
                                 </p>
                             </li>
@@ -57,244 +57,244 @@
         </p>
         
     </activity>
-    <p>
+    <p xml:id="auto_3xgmd7km">
         <m>{\color{black} \textbf{Key Takeaway}}</m>
     </p>
-    <p>
+    <p xml:id="auto_sqk7nm7v">
         <m>\text{Velocity}</m> is Speed in a specified direction or the rate of change of displacement with time.
     </p>
-    <p>
+    <p xml:id="auto_217lf8za">
         Symbol of velocity is given as <m>\textbf{v}</m> while speed is given as <m>\textbf{s}</m>
     </p>
-    <p>
+    <p xml:id="auto_wpkp3srd">
         <m> v = \frac{\textbf{d}}{\textbf{t}} </m>
     </p>
-    <p>
+    <p xml:id="auto_7fc6nek9">
         where <m>\textbf{d}</m> represents the distance and <m>\textbf{t}</m> represents time
     </p>
-    <p>
+    <p xml:id="auto_9i0mg2vd">
         For motion with <m>\textbf{constant velocity}</m>, the equation is 
     </p>
-    <p>
+    <p xml:id="auto_26tbycqx">
         <md>
             <mrow> \textbf{s = vt} </mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_x9i3j2n7">
         where <m>\textbf{v}</m> is velocity , <m>\textbf{t}</m> is time and <m>\textbf{s}</m> is displacement
     </p>
-    <p>
+    <p xml:id="auto_h4jgtguc">
         <m>\text{Acceleration}</m> - The rate of change of velocity with time. SI unit is <m>m/s²</m>
     </p>
-    <p>
+    <p xml:id="auto_hqg983az">
         Acceleration is given by
     </p>
-    <p>
+    <p xml:id="auto_7fpdzpwb">
         <md>
             <mrow>\textbf{Acceleration} \, = \frac{\textbf{Change in velocity}}{\textbf{Time Taken}} </mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_n1cnpbgf">
         <md>
             <mrow> a = \frac{\Delta v}{\Delta t} </mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_2ekz8q6t">
         
     </p>
-    <p>
+    <p xml:id="auto_k5o5ulhz">
         Negative acceleration is called <m>\text{ ( deceleration or retardation)}</m>
     </p>
-    <p>
+    <p xml:id="auto_g875keib">
         For motion with <m>\textbf{constant acceleration}</m>, the three equations of motion are:
     </p>
-    <p>
-        <ol marker="i).">
-            <li>
-                <p>
+    <p xml:id="auto_u0j749k7">
+        <ol xml:id="auto_pmacfimn" marker="i).">
+            <li xml:id="auto_uj1bis2y">
+                <p xml:id="auto_ydn0c5k2">
                     <m>\text{final velocity}</m> = Initial velocity + (acceleration <m> \times </m> time)
                 </p>
-                <p>
+                <p xml:id="auto_vm04hxi7">
                     <m> \text{v = u + at} </m>
                 </p>
-                <p> where;
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_rc6f2yie"> where;
+                    <ul xml:id="auto_knvfa7cr">
+                        <li xml:id="auto_x1ovxd55">
+                            <p xml:id="auto_opjybsq6">
                                 <m>\textbf{v}</m> is Final velocity
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_9gs33hao">
+                            <p xml:id="auto_tzyod7pf">
                                 <m>\textbf{u}</m> is initial velocity
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_tr6yqk82">
+                            <p xml:id="auto_sb16o7qz">
                                 <m>\textbf{a}</m> is acceleration
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_6rzsb7p5">
+                            <p xml:id="auto_pafeuk8w">
                                 <m>\textbf{t}</m> is time
                             </p>
                         </li>
                     </ul>
                 </p>
             </li> 
-            <li>    
-                <p>
+            <li xml:id="auto_qytf7jxl">    
+                <p xml:id="auto_kg0y7zza">
                     <m>\text{Displacement}</m> = <m>(\text{initial velocity} \times \text{time}) + (\frac{1}{2} \times \text{acceleration} \times \text{time}^2) </m>
                 </p>
-                <p>
+                <p xml:id="auto_3p95zxoi">
                     <m> s = ut + \frac{1}{2} at^2 </m>
                 </p>
             </li>
-            <li>    
+            <li xml:id="auto_ehdkpwx9">    
                 
-                <p>
+                <p xml:id="auto_swwps9gw">
                     <m>\text{Final velocity}^2</m> = <m>\text{Initial velocity}^2</m> + (2 <m>\times</m> acceleration <m>\times</m> displacement)
                 </p>
-                <p>
+                <p xml:id="auto_ajnor2v3">
                     <m>\textbf{v}^2 = \textbf{u}^2 + \, (2 \times \textbf{acceleration}) \times \textbf{s}^2</m>
                 </p>
             </li>
         </ol>
     </p>
-     <example>
+     <example xml:id="auto_3og2978t">
         <statement>
-            <p>
+            <p xml:id="auto_oq55kzdd">
                 A car starts from rest and accelerates at 2 m/s² for 5 seconds. Find its final velocity.
             </p>
         </statement>    
         <solution>
-            <p>
+            <p xml:id="auto_i9b9uugt">
                 <m> v = u + at  </m>
             </p>  
-            <p>
+            <p xml:id="auto_ozslsvdc">
                 <m>= 0 + (2 \times 5) = 10 \textbf{ m/s}</m>
             </p> 
-            <p>
+            <p xml:id="auto_2iowagy4">
                 The final velocity is <m>10 \textbf{ m/s}</m>
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_d0r4ha2y">
         <statement>
-            <p>
+            <p xml:id="auto_qx4z3c30">
                 A rocket accelerates from rest to <m>\textbf{250 m/s in 10 seconds}</m>. Calculate the rocket's acceleration.
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_a5mfvr9f">
                 Initial velocity  <m>\textbf{(u) = 0 m/s}</m>
             </p>
-            <p>
+            <p xml:id="auto_xl74o2bo">
                 Final velocity  <m>\textbf{(v) = 250 m/s}</m>
             </p>
-            <p>
+            <p xml:id="auto_bmecwaiv">
                 Time (t) = <m>\textbf{10 seconds}</m>
             </p>
-            <p>
+            <p xml:id="auto_nttg36tf">
                 Acceleration (a) = (v - u) / t
                 <md>
                     <mrow> \frac{\textbf{(v - u)}}{\textbf{t}} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_qmbury05">
                 <md>
                     <mrow> a = \frac{\textbf{(250 m/s - 0 m/s)}}{\textbf{10 seconds}} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_2a9stxtr">
                 <md>
                     <mrow> a = \frac{\textbf{(250 m/s)}}{\textbf{10 seconds}}</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_g6m5nsv6">
                 <md>
                     <mrow>\textbf{ a = 25 m/s²}</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_8hvlam62">
                 The rocket's acceleration is <m>\textbf{25 m/s²}</m>
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_jm21jpu2">
         <statement>
-            <p>
+            <p xml:id="auto_mir5226z">
                 An object decelerates from 20 m/s to 5 m/s in 3 seconds. What is its acceleration?
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_rdja2cyv">
                 Initial velocity  <m>\textbf{(u) = 20 m/s}</m>
             </p>
-            <p>
+            <p xml:id="auto_07kpvqrc">
                 Final velocity  <m>\textbf{(v) = 5 m/s}</m>
             </p>
-            <p>
+            <p xml:id="auto_e1xmprp4">
                 Time (t) = <m>\textbf{3 seconds}</m>
             </p>
-            <p>
+            <p xml:id="auto_oze5w3yj">
                 Acceleration (a) = (v - u) / t
                 <md>
                     <mrow> \frac{\textbf{(v - u)}}{t} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_8kqxpsh2">
                 <md>
                     <mrow> a = \frac{\textbf{(5 m/s - 20 m/s)}}{\textbf{3 seconds}} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_ivu4j849">
                 <md>
                     <mrow> a = \frac{\textbf{(-15 m/s)}}{\textbf{3 seconds}}</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_hi1knn3e">
                 <md>
                     <mrow>\textbf{ a = -5 m/s²}</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_i2y7sswv">
                 The object's acceleration is  <m>\textbf{ -5 m/s²}</m>. The negative sign indicates deceleration (slowing down).
             </p>
         </solution>
     </example>
     <exercises xml:id="exercises-linear-motion-velocity-and-acceleartion">
-        <exercise>
+        <exercise xml:id="auto_c5afmoxi">
             <statement>
-                <p>
+                <p xml:id="auto_psmh48fn">
                     A car's velocity changes from <m>\textbf{10 m/s to 30 m/s}</m> in <m>4</m> seconds. Find its acceleration.
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_ss7vsbkm">
             <statement>
-                <p>
+                <p xml:id="auto_v1m9tm1y">
                     A car moves with <m>\textbf{8 m/s² }</m> acceleration for <m>5</m> seconds, reaching <m>\textbf{40 m/s}</m>. Find its initial velocity.
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_ayh5i1sj">
             <statement>
-                <p>
+                <p xml:id="auto_f0k57377">
                     A train moving at <m>\textbf{ 40 km/h }</m> decelerates at <m>\textbf{0.5 m/s² }</m>.  Find the time taken to stop
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_jm5ymb3z">
             <statement>
-                <p>
+                <p xml:id="auto_kzy6h2wo">
                     A cyclist's speed increases from <m>\textbf{ 5 m/s to 17 m/s }</m>  over a period of <m>\textbf{ 6 seconds }</m> . What is the cyclist's average acceleration?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_smvept74">
             <statement>
-                <p>
+                <p xml:id="auto_7ea2h7u9">
                     A runner's velocity changes from  <m>\textbf{ 3 m/s to 7 m/s }</m>. What is the runner's average velocity?
                 </p>
             </statement>

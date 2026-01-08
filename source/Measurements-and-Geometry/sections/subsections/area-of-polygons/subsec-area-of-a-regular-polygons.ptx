@@ -1,32 +1,32 @@
 <subsection xml:id="subsec-area-of-regular-polygons">
     <title>Area of Regular Polygons</title>
-     <introduction>
-     <activity>
+     <introduction xml:id="auto_6avj05oi">
+     <activity xml:id="auto_fwp8xgn9">
         <statement>
-            <p>
+            <p xml:id="auto_ru7bxkph">
                 <m>\textbf{Materials Needed:}</m>
             </p>
-            <p>
+            <p xml:id="auto_yccboowk">
                                     i.Compass,
                 </p>
-                            <p>
+                            <p xml:id="auto_yab8omet">
                     ii. Ruler
                 </p>
-                            <p>
+                            <p xml:id="auto_0b5v5azs">
                     ii. Protractor
                 </p>
-                            <p>
+                            <p xml:id="auto_0wb4it0k">
                     iv. Calculator
                 </p>
-                            <p>
+                            <p xml:id="auto_wdirjb8u">
                     v. Pencil and paper
                 </p>
-                            <p>
+                            <p xml:id="auto_xai34rdd">
                     vi. Colored pencils (optional)
 
-                             <ul>
-                                <li>
-                                    <p>
+                             <ul xml:id="auto_hg8u4nqm">
+                                <li xml:id="auto_4xrm777r">
+                                    <p xml:id="auto_dum0g4sm">
                                         Draw a line from the center O perpendicular to a side (e.g., side BC). This line is the apothem (denoted a). Label the apothem clearly.
                                     </p>
                                 </li>
@@ -35,15 +35,15 @@
 
         </statement>
      </activity>
-      <p>
+      <p xml:id="auto_jpfehazo">
             <m>\textbf{Key Takeaway</m>
         </p>
-     <p>
+     <p xml:id="auto_sfaka7d9">
         ♦ The <m>\textbf{area}</m> of a <m>\textbf{regular polygon}</m> can be found using this formula, where <m>\textbf{P}</m>
         is the <m>\textbf{perimeter}</m> and <m>\textbf{a}</m>
         is the apothem
      </p>
-      <p>
+      <p xml:id="auto_s8nkpzhb">
         The <m>\textbf{apothem}</m> is the distance from the center of a regular polygon to <m>\, \textbf{a} </m>side. Where <m> \textbf{a}</m> is the half <m>\frac{1}{2} \text{side.}</m>
      </p>
      <image width="50%">
@@ -76,7 +76,7 @@
      </latex-image>
      </image>
     
-     <p>
+     <p xml:id="auto_0j2zxgci">
         You want to find the area of the triangle. You can see it has an apothem of
         <m>\sqrt{3}</m> meters and a side length of 10 meters.
 
@@ -113,12 +113,12 @@
             \end{tikzpicture}
         </latex-image>
      </image>
-        <p>
+        <p xml:id="auto_vat2lwfw">
             If you also find the perimeter, P
 ,
         then you can use the formula A= <m> \frac{1}{2} \textbf{P}a</m> to find the area.
         </p>
-        <p>
+        <p xml:id="auto_nd4b7w5k">
             <me>
                 \textbf{P} = \text{length of each side } \times a \text{, where } a = h
             </me>
@@ -131,18 +131,18 @@
             </me>
             Now, use the formula for the area of a regular polygon is :
         </p>
-        <p>
+        <p xml:id="auto_g3rig0rz">
             <md>
                 <mrow> A = \amp \frac{1}{2} \times 30 \times \sqrt{3} </mrow>
                 <mrow> = \amp 125.98 \, \text{m}^2 </mrow>
             </md>
         </p>
-        <example>
+        <example xml:id="auto_xrpku783">
             <statement>
-                <p>
+                <p xml:id="auto_o334npcx">
                     A regular hexagon with center h is shown below
                 </p>
-                <p>
+                <p xml:id="auto_3vma49q7">
                  Similarly you can use <m>A = \frac{1}{2} \times n \times S \times a</m>
                 </p>   
                
@@ -179,9 +179,9 @@
      </image>
             </statement>
             <solution>
-                     <p>Find the perimeter P, Then use the formula A= <m> \frac{1}{2} \textbf{P}a</m> to find the area.
+                     <p xml:id="auto_b2pmm1sz">Find the perimeter P, Then use the formula A= <m> \frac{1}{2} \textbf{P}a</m> to find the area.
         </p>
-        <p>
+        <p xml:id="auto_yynid042">
             <me>
                 \textbf{P} = \text{length of each side } \times a
             </me>
@@ -194,17 +194,17 @@
             </me>
             Now, use the formula for the area of a regular polygon is :
         </p>
-        <p>
+        <p xml:id="auto_e1b00hkt">
             <md>
                 <mrow> A = \amp \frac{1}{2} \times 120 \times 14 \, \text{cm} </mrow>
                 <mrow> = \amp 840 \text{cm}^2 </mrow>
             </md>
         </p>
-         <p>
+         <p xml:id="auto_hinl7n6u">
                     Where <m>n = \text{number of sides,} S = \text{length of each side and } a = \frac{S}{2}  </m>
                     
                 </p>
-                <p>
+                <p xml:id="auto_up0d2fsp">
                     <md>
                         <mrow>A = \amp  \frac{1}{2} n \times S \times a</mrow>
                         <mrow> = \amp  \frac{1}{2} \times 6 \times 20 \, \text{cm} \times 14 \, \text{cm}</mrow>
@@ -218,67 +218,67 @@
 
 <subsubsection xml:id="subsec-area-of-an-Heptagon">
     <title>Area of Heptagon</title>
-    <p>
+    <p xml:id="auto_f3dqqkx9">
          A heptagon is a seven-sided polygon. It has seven edges and seven vertices.
     </p>
-    <activity>
+    <activity xml:id="auto_1z6h8gr5">
         <statement>
-            <p>
+            <p xml:id="auto_cx93woxu">
               <m>\textbf{Objective:}</m>
             </p>
-            <p>
+            <p xml:id="auto_pc0qljgw">
                 learners are expected to know how to construct a regular heptagon (7-sided polygon) using a compass, ruler, and protractor.
             </p>
-            <p>
+            <p xml:id="auto_emwk697f">
               Materials Needed:  
             </p>
-            <p>
-                <ol>
-                    <li>
-                        <p>
+            <p xml:id="auto_ojk3p00q">
+                <ol xml:id="auto_9iaw9gto">
+                    <li xml:id="auto_7tla8dj5">
+                        <p xml:id="auto_8v9jzba8">
                            Materials Needed: </p>
-                         <p> ♦ Compass</p>
-                             <p> ♦  Ruler</p>
-                            <p> ♦  Protractor</p>
-                            <p>♦  Pencil</p>
+                         <p xml:id="auto_xs6yailg"> ♦ Compass</p>
+                             <p xml:id="auto_1t949iwf"> ♦  Ruler</p>
+                            <p xml:id="auto_49f9t1ut"> ♦  Protractor</p>
+                            <p xml:id="auto_uj84h8si">♦  Pencil</p>
                                    
                                     
                                     
-                                    <p>♦  Eraser</p>  
-                             <p>♦  Graph paper (optional)</p>
+                                    <p xml:id="auto_bmd2784n">♦  Eraser</p>  
+                             <p xml:id="auto_wpnc6qlm">♦  Graph paper (optional)</p>
                        
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ipsuxra7">
+                        <p xml:id="auto_2oil5xsh">
                             Step:1 Draw a Circle.
-                            <ul>
-                                <li>
-                                    <p>                
+                            <ul xml:id="auto_5m2bkilj">
+                                <li xml:id="auto_9v5usyht">
+                                    <p xml:id="auto_k567kzo9">                
                                       Place the compass pointer on the paper and draw a circle of any radius. 
                                     
                                         
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_ilq66b1u">
+                                    <p xml:id="auto_hznmxz6z">
                                        Mark the center (O) of the circle. 
                                     </p>
                                 </li>
                             </ul>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_o1c95da3">
+                        <p xml:id="auto_q92p4uu3">
                             Step 2: Draw a Horizontal Diameter
-                        <ul>
-                                <li>
-                                    <p>
+                        <ul xml:id="auto_8os9swmo">
+                                <li xml:id="auto_bo03i7aq">
+                                    <p xml:id="auto_bedb7ueh">
                                         Use the ruler to draw a straight line measuring 10cm through the center (O), creating a diameter (A
                                         0 to P1).
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_ywgsjx8y">
+                                    <p xml:id="auto_626r1cvo">
                                         Label the first point P1 on the circumference.
                                     </p>
                                 </li>
@@ -286,34 +286,34 @@
                         </p>
                     </li>
                     
-                    <li>
-                        <p>
+                    <li xml:id="auto_3kllylay">
+                        <p xml:id="auto_ixp72vh4">
                             Step 3: Divide the Circle into Seven Equal Parts
-                            <ul>
-                                <li>
-                                    <p>
+                            <ul xml:id="auto_l531doo2">
+                                <li xml:id="auto_udxzztps">
+                                    <p xml:id="auto_cki2irc7">
                                         Use a protractor to measure angles of 360° ÷ 7 = 51.43° from point P1.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_lsthuxqu">
+                                    <p xml:id="auto_irqngnas">
                                         Mark each 51.43° interval around the circle to get seven points.
                                     </p>
                                 </li>
                             </ul>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_juzweg6h">
+                        <p xml:id="auto_e9mzfr8m">
                             Step 4: Connect the Points as shown below.
-                             <ul>
-                                <li>
-                                    <p>
+                             <ul xml:id="auto_teaqept4">
+                                <li xml:id="auto_shtjea7z">
+                                    <p xml:id="auto_aur2vttu">
                                         Use the ruler to draw straight lines connecting the seven points in sequence.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_gqednrvc">
+                                    <p xml:id="auto_siw4kki0">
                                         The heptagon is now complete! 
                                     </p>
                                 </li>
@@ -340,46 +340,46 @@
                 \end{tikzpicture}
             </latex-image>
             </image>
-                        <p>
+                        <p xml:id="auto_i5wnrm2r">
                            <m> \textbf{Extended Activity.}</m>
                        </p>                        
-                        <p>
+                        <p xml:id="auto_eteg9zrc">
                             🔹 Try drawing a heptagon using only a compass (without a protractor)
                         </p>
                     
-                        <p>
+                        <p xml:id="auto_i0ithwb8">
                             🔹 Shade the inside of the heptagon with different colors to make a pattern.
                         </p>
-                        <p>
+                        <p xml:id="auto_w6uo9alr">
                             🔹 Find the sum of the interior angles of the heptagon. (<m>Hint: (n-2) \times 180^\circ</m>)
                         </p>
-            <p>
+            <p xml:id="auto_tn5bwtz4">
                 <m>\textbf{Discussion Questions}</m>
             </p>
-            <p>
+            <p xml:id="auto_f92rt6wd">
                  1. What is the sum of all interior angles of a heptagon? 
             </p>
-            <p>
+            <p xml:id="auto_afzee2u5">
                  2. How do we calculate the measure of one interior angle of a regular heptagon? 
             </p>
-            <p>
+            <p xml:id="auto_dd1z1ima">
                  3. Can you find a heptagon in real life (architecture, logos, etc.)?
             </p>
         </statement>
     </activity>
-     <p>
+     <p xml:id="auto_rkl0llob">
             <m>\textbf{Key Takeaway</m>
         </p>
-    <p>
+    <p xml:id="auto_9knle5if">
         <m>\textbf{Properties of a Regular Heptagon.}</m>.
     </p>
-    <p>
+    <p xml:id="auto_lc9meta3">
        ♦ Sum of interior angles = <m> (n-2) \times 180^\circ</m>. Where n is the number of sides.
     </p>
-    <p>
+    <p xml:id="auto_u4l3hcif">
        ♦ Example for a Heptagon (7-sided polygon).
     </p>
-    <p>
+    <p xml:id="auto_lkj5rnrx">
         <me>
           (n-2) \times 180^\circ  
         </me>
@@ -387,13 +387,13 @@
             (7-2) \times 180^\circ = 900^\circ
         </me>      
     </p>
-    <p>
+    <p xml:id="auto_ff77fizw">
        ♦ Sum of exterior angles of any <m>\textbf{polygon(regular or irregular)}</m> is always equl to <m>360^\circ</m> for both regular and irregular polygons.
     </p>
-    <p>
+    <p xml:id="auto_k6egxcp7">
         ♦ Each Interior and Exterior Angle (Regular Polygon Only)
     </p>
-    <p>
+    <p xml:id="auto_2ijwgu6g">
         <me>
         \textbf{Each Interior Angle (for a regular polygon):}    
         </me>
@@ -407,10 +407,10 @@
             Exterior Angle = \frac{360^ \circ}{n}
         </me>
     </p>
-    <p>
+    <p xml:id="auto_zxc1oi81">
        ♦  Example for a Regular Heptagon:
     </p>
-    <p>
+    <p xml:id="auto_mxv0th04">
         <me>
             \textbf{Each Interior Angle} = \frac{900}{7}
         </me>
@@ -418,27 +418,27 @@
             = 128.57^ \circ
         </me>
     </p>
-    <p>
+    <p xml:id="auto_zk68oiqv">
         <me>
             \textbf{Each Exterior Angle} = \frac{360}{7}
         </me>
         <me>
             =51.43^ \circ
         </me>
-    </p><p>
+    </p><p xml:id="auto_sy1g1cix">
         <m>\textbf{Study Questions}</m>
     </p>
-    <p>
+    <p xml:id="auto_piac90g9">
         1. What is the sum of all interior angles of a heptagon ?    </p>
-    <p>
+    <p xml:id="auto_61ss8a15">
         2. How do we calculate the measure of one interior angle of a regular heptagon ?    </p>
-    <p>
+    <p xml:id="auto_w5odmu6w">
        3. Can you find heptagons in real life? 
     </p>
-      <example>
+      <example xml:id="auto_gkv8wsu3">
         <statement>
             <sidebyside>
-             <p>
+             <p xml:id="auto_x5d2lfzx">
                 A regular heptagon  measures 10 cm as indicated in the figure below, find its area given the sum of it's interior angles is<m>\, 900^\circ?</m>
             </p>
              <image>
@@ -466,11 +466,11 @@
            
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_gnwyeud9">
                 There are 7 triangles since a heptagon has 7 sides.
                 Area of Triangle <m>P_0OP_1 = \frac{1}{2} ab \, \text{sin }  \, 51.43^\circ </m> 
             </p>
-            <p>
+            <p xml:id="auto_wtg0dwgj">
                 <md>
                     <mrow>  \triangle P_0OP_1 = \amp \frac{1}{2}\times 10\times 10\, \text{ sin} \,51.43^\circ </mrow>
                     <mrow> = \amp \frac{1}{2}\times 100\, \text{cm}^2 \times \text{ sin } \, 51,43^\circ</mrow>
@@ -479,7 +479,7 @@
                     
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_dfp3hy4m">
                 Therefore the total area 
                 <md>
                     <mrow> = \amp 7 \times 39.0923 \, \text{cm}^2 </mrow>
@@ -493,70 +493,70 @@
 </subsubsection>
       <subsubsection xml:id="subsec-area-of-an-octagon">
     <title>Area of a an Octagon</title>
-    <p> A regular octagon is an(8-sided) polygon with eight vertices (corners) and ten edges (sides).
+    <p xml:id="auto_xybpun5r"> A regular octagon is an(8-sided) polygon with eight vertices (corners) and ten edges (sides).
     </p>
-    <activity>
+    <activity xml:id="auto_mq0dg1t9">
         <statement>
-            <p>
+            <p xml:id="auto_5gdxp0a2">
                 <m>\textbf{Materials Needed:}</m>
             </p>
-            <p>
+            <p xml:id="auto_9e0dv03c">
                  ♦  Compass,                Ruler, 
                  Protractor
                </p>
-               <p>
+               <p xml:id="auto_vcz9znfi">
                  ♦ Pencil, 
                  Eraser, 
                  Graph paper (optional)
             </p>
-            <p>
+            <p xml:id="auto_wa62vfdt">
              <m>\textbf{ Drawing a Regular Octagon (8-sided Polygon)}</m>   
             </p>
-            <p>
+            <p xml:id="auto_em5b1ecd">
                 1. Draw a Circle:
             </p>
-            <p>
+            <p xml:id="auto_7x6iqykz">
                 🔹Use a compass to draw a circle of your deired radius.
             </p>
-            <p>
+            <p xml:id="auto_9owqi4qf">
                 🔹Mark the center (O).
             </p>
-            <p>
+            <p xml:id="auto_jtjnsz1z">
                 2. Draw the First Diameter:
             </p>
-            <p>
+            <p xml:id="auto_xjdswxsm">
                 🔹Use a ruler to draw a horizontal diameter (P0 to 95) passing through the center.
             </p>
-            <p>
+            <p xml:id="auto_uwd2wcqw">
                3. Divide the Circle into 8 Equal Parts. 
             </p>
-            <p>
+            <p xml:id="auto_7lec9diq">
                 🔹Use a protractor to measure angles of 360° ÷ 8 = 45° from point P0.
             </p>
-            <p>
+            <p xml:id="auto_yoyr9e30">
                 🔹Mark each 45° interval on the circle to get 8 points.
             </p>
-            <p>
+            <p xml:id="auto_g9ma7gvw">
                 4. Connect the Points: 
             </p>
-            <p>
+            <p xml:id="auto_9r6t6asx">
                 🔹Use a ruler to connect the eight points in order to form the octagon.
             </p>
         </statement>
     </activity>
-            <p>
+            <p xml:id="auto_n9calnpb">
                 <m>\textbf{Discussion Questions}</m>
             </p>
-            <p>
+            <p xml:id="auto_fsous1p6">
                 <m>\textbf{Study Questions}</m>
             </p>
-        <p>
+        <p xml:id="auto_59yw42gu">
             
         1. What is the sum of all interior angles of an octagon ?    </p>
-    <p>
+    <p xml:id="auto_x99h02ue">
         2, How do we calculate the measure of one interior angle of a regular octagon?
     </p>
-    <p>
+    <p xml:id="auto_4d92ajr5">
        3, Have you ever seen octagon-shaped objects in real life?
     </p>
   
@@ -577,10 +577,10 @@
         \end{tikzpicture}
     </latex-image>
     </image>
-        <example>
+        <example xml:id="auto_enwk0b5k">
         <statement>
             <sidebyside>
-             <p>
+             <p xml:id="auto_f8t7pv67">
                 A regular octagon  with O as its centre.
                If OA is 8 cm, find its area.
             </p>
@@ -627,11 +627,11 @@
            
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_g5e3ye58">
                 There are 8 triangles since an octagon has 8 sides.
                 Area of Triangle <m>AOB = \frac{1}{2} ab \text{sin} 45^\circ </m> 
             </p>
-            <p>
+            <p xml:id="auto_skp7ok0w">
                 <md>
                     <mrow>  \triangle AOB = \amp \frac{1}{2}\times 8\times 8\, \text{sin} \, 45^\circ </mrow>
                     <mrow> = \amp \frac{1}{2}\times 64\, \text{cm}^2 \times \text{sin} \,  45^\circ</mrow>
@@ -640,7 +640,7 @@
                     
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_hwhneu1w">
                 Therefore the total area 
                 <md>
                     <mrow> = \amp 8 \times 22.6274 \, \text{cm}^2 </mrow>
@@ -651,9 +651,9 @@
      
     </example>
     
-    <example>
+    <example xml:id="auto_iwxlak93">
         <statement>
-            <p>
+            <p xml:id="auto_ui7wk97q">
                 The figure below represents a regular octagon with O as its centre.
                 If OA is 7cm, find its area
             </p>
@@ -698,11 +698,11 @@
         </image>
         </statement>
                 <solution>
-            <p>
+            <p xml:id="auto_hh8jcv72">
                 There are 8 triangles since an octagon has 8 sides and the sum of interior angles of one triangle is <m>360 ^\circ</m>.
                 Area of Triangle <m>AOB = \frac{1}{2} ab \, \text{sin} \, 45^\circ </m> . 
             </p>
-            <p>
+            <p xml:id="auto_c1qkroll">
                 The angle of <m>\triangle AOB = \frac{360}{8} = 45^\circ </m>
                 <md>
                     <mrow>  \triangle AOB = \amp \frac{1}{2}\times 7\times 7 \, \, \text{ sin} \, 45^\circ </mrow>
@@ -712,7 +712,7 @@
                     
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_mmqlljp8">
                 Therefore the total area 
                 <md>
                     <mrow> = \amp 8 \times 17.3241 \, \text{cm}^2 </mrow>
@@ -724,128 +724,128 @@
 </subsubsection>
 <subsubsection xml:id="subsubsec-area-of-a-nenagon">
     <title>Area of a Nonagon</title>
-    <p>
+    <p xml:id="auto_sazgr7r6">
          A nonagon is a nine-sided polygon with nine vertices (corners) and nine edges (sides).
     </p>
-    <activity>
+    <activity xml:id="auto_smuibvan">
         <statement>
-            <p>
+            <p xml:id="auto_gsjlu37c">
                  <m>\textbf{Materials Needed:}</m>
             </p>
-            <p>
+            <p xml:id="auto_u0y202xy">
                  ♦ Compass, 
                 Ruler, 
                  Protractor  
             </p>
-            <p>
+            <p xml:id="auto_11oz59zb">
                ♦  Pencil, 
                  Eraser,  
                  Graph paper (optional) 
             </p>
-            <p>
+            <p xml:id="auto_kh9m4x0f">
              <m>\textbf{ Drawing a Regular nonagon (9-sided Polygon)}</m>   
             </p>
-             <p>
+             <p xml:id="auto_57ey9jiq">
                 1. Draw a Circle:
             </p>
-            <p>
+            <p xml:id="auto_4ip098pk">
                 🔹Use a compass to draw a circle of your desired radius.
             </p>    
-            <p>
+            <p xml:id="auto_ugkqhyxw">
                 🔹Mark the center (O).
             </p>
-            <p>
+            <p xml:id="auto_b0vli72t">
                 2.  Draw the First Diameter:
             </p>
-            <p>
+            <p xml:id="auto_7v9vb6er">
                 🔹Use a ruler to draw a horizontal diameter (P0 to P6) passing through the center.
             </p>
-            <p>
+            <p xml:id="auto_a21935cx">
                3. Divide the Circle into 9 Equal Parts. 
             </p>
-            <p>
+            <p xml:id="auto_w4ozlkxx">
                 🔹Use a protractor to measure angles of 360° ÷ 9 = 40° from point P0.
             </p>
-            <p>
+            <p xml:id="auto_lz4dc72y">
                 🔹Mark each 40° interval on the circle to get 9 points.
             </p>
-            <p>
+            <p xml:id="auto_qwsgcim2">
                 4. Connect the Points: 
             </p>
         </statement>
     </activity>
-    <p>
+    <p xml:id="auto_9ui5xmyv">
         <m>\textbf{Study Questions}</m>
     </p>
    
    
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_58v457hd">
+        <ul xml:id="auto_72ns5erh">
+            <li xml:id="auto_ct6trc4n">
+                <p xml:id="auto_2yayh6s2">
                     What is the sum of all interior angles of an nonagon ?  
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_3xjom6z7">
+                <p xml:id="auto_1jxr3bbn">
                     How do we calculate the measure of one interior angle of a regular nonagon?
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_1u7vu87t">
+                <p xml:id="auto_gk6e7m6a">
                    Have you ever seen nonagon-shaped objects in real life? 
                 </p>
             </li>
             
         </ul>
             </p>
-    <example>
+    <example xml:id="auto_mlfv2gwd">
         <statement>
-            <p>
+            <p xml:id="auto_nbllmvza">
                 Nonagon example.
             </p>
-            <p>
+            <p xml:id="auto_mzm3wz26">
                 One of the angles of a regular polygon is <m>40^\circ</m> and its sides are <m>15 \text{cm}</m> long. Sketch the polygon and
                 then find the area of the polygon.
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_lnarau2c">
                 
             </p>
-            <p>
+            <p xml:id="auto_bz1got6b">
                 🔹 From the definition of a polygon all interior angle add up to <m>360^ \circ</m>.
             </p>
-            <p>
+            <p xml:id="auto_cefjk1f9">
                🔹 To find the number of sides of a triangle we use the formula <m>\frac{360}{\text{Interior angle}} = \text{Number of sides}</m>. </p> 
-               <p>
+               <p xml:id="auto_1w2jew3r">
                 
                Where <m>n</m> is the number of sides.
             </p>
-            <p> <md>
+            <p xml:id="auto_ngpus4p7"> <md>
                     <mrow> \frac{360^ \circ}{\text{interior angle}} = \amp \text{ Number of sides} </mrow>
                     <mrow> \frac{360^\circ}{40} = \amp 9 \text{ sides }</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_giot39eb">
                 🔹Finding the area of the nonagon we use the formula:
             </p>
-            <p>
+            <p xml:id="auto_zuxosydk">
                 Area of a tringle using sine rule <m>\times \text{the number of sides} </m> Where our <m>ab </m> is the radii.
             </p>
-            <p>
+            <p xml:id="auto_qoghh7xw">
                 <md>
                     <mrow> \frac{1}{2}ab \, \text{sin} 40^\circ  = \amp \frac {1}{2} \times 15\text{cm} \times 15\text{cm} \times  \text{sin} \, 40^\circ  </mrow>
                     <mrow> = \amp \frac{1}{2} \times 225 \times 0.6428 \text{ cm}^2 </mrow>
                 </md> 
             </p>
-            <p>
+            <p xml:id="auto_iwr70fjj">
                🔹 There are 9 triangles since a nonagon has 9 sides.
             </p>
-            <p>
+            <p xml:id="auto_80xc44vx">
                 🔹Therefore, total area is:
             </p>
-            <p>
+            <p xml:id="auto_uyo91mvl">
                 <md>
                     <mrow>  = \amp 9 \times  (\frac{1}{2} \times 225 \times 0.6428 ) </mrow>
                     <mrow> = \amp 9 \times 225 \times 0.3214 </mrow>
@@ -858,80 +858,80 @@
 </subsubsection>
 <subsubsection xml:id="subsec-area-of-a-decagon">
     <title>Area of a Decagon</title>
-    <p> A decagon is a ten-sided polygon with ten vertices (corners) and ten edges (sides).
+    <p xml:id="auto_76b8kv32"> A decagon is a ten-sided polygon with ten vertices (corners) and ten edges (sides).
     </p>
-    <activity>
+    <activity xml:id="auto_sdzs8zov">
         <statement>
-            <p>
+            <p xml:id="auto_hxq6uw78">
                 <m>\textbf{Materials neede:}</m>
             </p>
-            <p>
+            <p xml:id="auto_imm9gq0x">
                ♦ Compass, 
                  Ruler, 
                  Protractor, 
                </p>
-               <p>
+               <p xml:id="auto_rd5gzir8">
                 ♦ Pencil, 
                  Eraser, 
                 Graph paper (optional)  
             </p>
-             <p>
+             <p xml:id="auto_6qyks1mc">
              <m>\textbf{ Drawing a Regular Decagon (10-sided Polygon)}</m>   
             </p>
-            <p>
+            <p xml:id="auto_988hw2yb">
                 1.  Draw a Circle:
             </p>
-            <p>
+            <p xml:id="auto_hfqtcmfv">
                 🔹Use a compass to draw a circle of your desired radius.
             </p>
-            <p>
+            <p xml:id="auto_nmgw9tly">
                 🔹Mark the center (O).
             </p>
-            <p>
+            <p xml:id="auto_tagmudmg">
                 2. Draw the First Diameter:
             </p>
-            <p>
+            <p xml:id="auto_sit7r714">
                 🔹Use a ruler to draw a horizontal diameter (P0 to P6) passing through the center.
             </p>
-            <p>
+            <p xml:id="auto_dsnvjxiz">
                3.  Divide the Circle into 10 Equal Parts. 
             </p>
-            <p>
+            <p xml:id="auto_okusryt2">
                 🔹Use a protractor to measure angles of 360° ÷ 10 = 36° from point A.
             </p>
-            <p>
+            <p xml:id="auto_g319prhl">
                 🔹Mark each 36° interval on the circle to get 10 points.
             </p>
-            <p>
+            <p xml:id="auto_gm3j57vk">
                 4. Connect the Points: 
             </p>
-            <p>
+            <p xml:id="auto_6gohbn9b">
                 🔹Use a ruler to connect the ten points in order to form the decagon.
             </p>
         </statement>
     </activity>
-    <p>
+    <p xml:id="auto_wo0uy0nd">
         <m>\textbf{Study Questions}</m>
     </p>
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_x59wpco0">
+        <ul xml:id="auto_ahb7yxto">
+            <li xml:id="auto_1kchijq9">
+                <p xml:id="auto_rbdqajve">
                     What is the sum of all interior angles of an decagon ?
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_p2xqolbt">
+                <p xml:id="auto_5rdexd1r">
                     How do we calculate the measure of one interior angle of a regular decagon?
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_1uhibwcg">
+                <p xml:id="auto_g75ektxq">
                     Can you find decagons in real life? 
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_v2lio5n7">
+                <p xml:id="auto_0a484edi">
                     What is the sum of all interior angles of a decagon? 
                 </p>
             </li>
@@ -956,11 +956,11 @@
         \end{tikzpicture}
     </latex-image>
     </image>
-        <example>
+        <example xml:id="auto_4zzglypm">
            
             <statement>
                  <sidebyside>
-            <p>
+            <p xml:id="auto_1fl0rzim">
                 A regular decagon has an apothem <m>a</m> of <m>7.5  \text{cm}</m> and a side length <m>S</m> of<m> 5  \text{cm}</m>. Find its area.
             </p>
             <image>
@@ -1000,9 +1000,9 @@
          </sidebyside>
         </statement>
         <solution>
-                     <p>Find the perimeter P, Then use the formula A= <m> \frac{1}{2} \textbf{P}a</m> to find the area.
+                     <p xml:id="auto_wf659w8i">Find the perimeter P, Then use the formula A= <m> \frac{1}{2} \textbf{P}a</m> to find the area.
         </p>
-        <p>
+        <p xml:id="auto_j5jxi1nk">
             <me>
                 \textbf{P} = \text{length of each side } \times a
             </me>
@@ -1015,18 +1015,18 @@
             </me>
             Now, use the formula for the area of a regular polygon is :
         </p>
-        <p>
+        <p xml:id="auto_f6ew86nm">
             <md>
                 <mrow> A = \amp \frac{1}{2} \times 50 \times 7.5 \,  \text{cm}</mrow>
                  <mrow> = \amp \frac{375}{2} \,  \text{cm}^2</mrow>
                 <mrow> = \amp 187.5 \,  \text{cm}^2 </mrow>
             </md>
         </p>
-         <p>
+         <p xml:id="auto_ey5uvwc0">
                     Where <m>n = \text{number of sides,} S = \text{length of each side and } a = \frac{S}{2}  </m>
                     
                 </p>
-                <p>
+                <p xml:id="auto_9rv31hw0">
                     <md>
                         <mrow>A = \amp  \frac{1}{2} n \times S \times a</mrow>
                         <mrow> = \amp  \frac{1}{2} \times 10 \times 5 \, cm \times 7.5 \,  \text{cm}</mrow>
@@ -1037,11 +1037,11 @@
             </solution>
        
         </example>
-        <p>
+        <p xml:id="auto_zep9hakx">
             <m>\textbf{ Exercise}</m>
         </p>
         <sidebyside>
-        <p>
+        <p xml:id="auto_sa59kzwx">
             1.  A regular octagon has a side length of <m>10 \text{cm}</m>. Calculate its area using the formula for the area of a regular polygon. 
 
         </p>
@@ -1081,17 +1081,17 @@
         </sidebyside>
         
        
-        <p>
+        <p xml:id="auto_ripy8rv3">
             2.  A regular nonagon is inscribed in a circle of radius<m> 5 \text{cm}</m>. Find its area and perimeter, considering that all sides are equal and the internal angles can be derived using geometric properties.
         </p>
-        <p>
+        <p xml:id="auto_vkspo0sq">
             3. The perimeter of a regular decagon is <m>50 \text{cm}</m>. Determine the length of each side and use it to calculate the area of the decagon.
 
         </p>
         
         
         <sidebyside>
-        <p>
+        <p xml:id="auto_p83v0qpl">
             4. A stop sign is shaped like a regular octagon with a side length of <m>30 \text{cm}</m>. If the material costs are based on area, determine the total surface area needed for manufacturing <m>100</m> signs.
 
         </p>
@@ -1129,7 +1129,7 @@
         </latex-image>
         </image>
         </sidebyside>
-        <p>
+        <p xml:id="auto_eny8mc9i">
             5. A company designs floor tiles shaped like regular decagons with a side length of <m>12 \text{cm}</m>. If a room requires <m>50</m> tiles, calculate the total area covered by the tiles.
     
         </p>

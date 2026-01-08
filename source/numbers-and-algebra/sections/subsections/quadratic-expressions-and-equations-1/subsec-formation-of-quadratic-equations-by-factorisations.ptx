@@ -1,48 +1,48 @@
 <subsection xml:id="subsec-formation-of-quadratic-equations-by-factorisations">
     <title>Formation of Quadratic Equations by Factorisations.</title>
 
-    <activity>
-        <p>
+    <activity xml:id="auto_r303fokh">
+        <p xml:id="auto_6dlj6cg1">
             <em><term>Work in Groups.</term></em>
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>Start by forming a quadratic equation using given roots.</p>
+        <p xml:id="auto_og38yaql">
+            <ol xml:id="auto_t4kfrt22">
+                <li xml:id="auto_3vsvdnf4">
+                    <p xml:id="auto_ziqqngsj">Start by forming a quadratic equation using given roots.</p>
                 </li>
-                <li>
-                    <p>Write your equation in factorized form.</p>
+                <li xml:id="auto_gxtpjiwx">
+                    <p xml:id="auto_nzhnpe7c">Write your equation in factorized form.</p>
                 </li>
-                <li>
-                    <p>Swap your equation with another group, solve it and find the roots.</p>
+                <li xml:id="auto_p372oa7p">
+                    <p xml:id="auto_kfqw1ol5">Swap your equation with another group, solve it and find the roots.</p>
                 </li>
             </ol>
         </p>
-        <p>
+        <p xml:id="auto_w0xiqbs6">
             After completing the task, discuss these questions with the class:
-            <ul>
-                <li>
-                    <p>How did you find the quadratic equation from the roots?</p>
+            <ul xml:id="auto_31shyn1p">
+                <li xml:id="auto_c7oiihbc">
+                    <p xml:id="auto_6zqupsh4">How did you find the quadratic equation from the roots?</p>
                 </li>
-                <li>
-                    <p>What did you learn about factorization from this exercise?</p>
+                <li xml:id="auto_silmsv22">
+                    <p xml:id="auto_fl31p4z6">What did you learn about factorization from this exercise?</p>
                 </li>
-                <li>
-                    <p>Did you notice any patterns when forming quadratic equations?</p>
+                <li xml:id="auto_d8pfwwub">
+                    <p xml:id="auto_evo8pzc0">Did you notice any patterns when forming quadratic equations?</p>
                 </li>
             </ul>
         </p>
-        <p>
+        <p xml:id="auto_48xs8iot">
             Finally, each group will share their quadratic equation and the method used with the class.
         </p>
     </activity>
 
-    <p>
+    <p xml:id="auto_doh2wzy9">
         Any equation of the form <m>ax^2 + bx + c = 0</m> where <m>a, b \, \text{and} \, c</m> are constants and <m>a \neq 0</m> is known as a quadratic equation. 
         In this section, solutions of quadratic equations using the factor method is discussed.
     </p>
 
-    <p>
+    <p xml:id="auto_i6viqlnz">
         To solve a quadratic equation by factorisation, we aim to rewrite the quadratic equation in the form of:
         <md>
             <mrow>(x+p)(x+q) \amp = 0 </mrow>
@@ -50,33 +50,33 @@
         where <m>p</m> and <m>q</m> are numbers that, when multiplied, give the product <m>c</m> (the constant term), 
         and when added, give the sum <m>b</m> (the coefficient of the middle term).
     </p>
-    <p>
+    <p xml:id="auto_wj13ey7s">
         To solve a quadratic eaquation, first ensure the equations is in the form;
         <me>
             ax^2 + bx + c = 0.
         </me>
         if not in the form rearrange, so that all terms are on one side of the equation and the equation equals zero.
     </p>
-    <p>
+    <p xml:id="auto_zk1w5x13">
         Factor the quadratic expression:
-        <ul>
-            <li>
-                <p>
+        <ul xml:id="auto_kocnls23">
+            <li xml:id="auto_ppm9nnxv">
+                <p xml:id="auto_z18xz4j2">
                     Look for two numbers that when multiplied give <m>a \times c</m> (the coefficient of <m>x^2</m>)
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_gdrwp2zp">
+                <p xml:id="auto_92souyej">
                     And, when added give <m>b</m> (the coefficient of the middle term).
-                    <ul>
-                        <li>
-                            <p>
+                    <ul xml:id="auto_cwbq2id0">
+                        <li xml:id="auto_00c04vi0">
+                            <p xml:id="auto_8a9py7aq">
                                 If the quadratic has a leading coefficient <m>a = 1</m>, 
                                 you only need to find two numbers that multiply to <m>c</m> and add to <m>b</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ym156soo">
+                            <p xml:id="auto_piy3rkoc">
                                 If <m>a \neq 1</m>, find two numbers that multiply to <m>a \times c</m> and add to <m>b</m>.
                             </p>
                         </li>
@@ -85,7 +85,7 @@
             </li>
         </ul>
     </p>
-    <p>
+    <p xml:id="auto_2dgulwm2">
         Rewrite the middle term using these two numbers and factor by grouping, which you will have a quadratic of the form:
         <me>
             (x+p)(x+q) = 0
@@ -93,12 +93,12 @@
     </p>
 
     <!--Examples-->
-    <example>
+    <example xml:id="auto_0fuxuqkt">
         <statement>
-            <p>
+            <p xml:id="auto_ij4bzpsz">
                 
             </p>
-            <p>
+            <p xml:id="auto_m53hiay9">
                 Solve
                 <me>
                     x^2 + 6x + 8 = 0
@@ -106,14 +106,14 @@
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_1cw7a54b">
                 Factoring the left hand side (L.H.S) of the equation.
                 <me>
                     x^2 + 6x + 8 = 0
                 </me>
                 The factors are <m>2 \, \text {and} 4</m>.
             </p>
-            <p>
+            <p xml:id="auto_byygeg84">
                 <md>
                     <mrow> \amp x^2 + 2x + 4x + 8 = 0 </mrow>
                 </md>
@@ -129,12 +129,12 @@
         </solution>
     </example>
 
-     <example>
+     <example xml:id="auto_f51l9fo3">
         <statement>
-            <p>
+            <p xml:id="auto_mcpw6xdl">
                 
             </p>
-            <p>
+            <p xml:id="auto_h256q74o">
                 Form a quadratic expression using the factoring method.
                 <me>
                     6x^2 + 12x
@@ -142,22 +142,22 @@
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_cjpsrcl2">
                 To form a quadratic expression using the factoring method, first set the expression equal to <m>0</m> to form a quadratic equation:
                 <md>
                     <mrow> 6x^2 + 12x \amp = 0 </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_ll3fxl97">
                 Remove the common factor out and form a bracket:
                 <md>
                     <mrow>6x(x + 2) \amp = 0</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_ja8b92ok">
                 Thus, the factored form of expression <m>6x^2 + 12x</m> is;
             </p>
-            <p>
+            <p xml:id="auto_82rmn9l7">
                <md>
                 <mrow>6x(x + 2) \amp = 0 </mrow>
                </md>
@@ -167,72 +167,72 @@
 
     <exercises xml:id="exercises-formations-of-quadratic-equatiors-by-factors">
         <!--Exercises-->
-        <exercise>
+        <exercise xml:id="auto_u14ejez8">
             <statement>
-                <p>
+                <p xml:id="auto_0qfh2ah4">
                     Form a quadratic expression using the following expressions.
-                    <ol>
-                        <li>
-                            <p>
-                            <ol marker="i">
-                                <li>
-                                    <p>                                    
+                    <ol xml:id="auto_nnwb7y9b">
+                        <li xml:id="auto_heeqxopo">
+                            <p xml:id="auto_qn0wtbkl">
+                            <ol xml:id="auto_fhoyk9hx" marker="i">
+                                <li xml:id="auto_dtbffgzq">
+                                    <p xml:id="auto_owzutiub">                                    
                                         <m>(x + 4)(x + 5)</m>
                                     </p>
                                 </li>
-                                <li>
-                                    <p><m>(x + 3)^2</m>
+                                <li xml:id="auto_ppcdfrby">
+                                    <p xml:id="auto_67w5rwlc"><m>(x + 3)^2</m>
                                         
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_klru947b">
+                                    <p xml:id="auto_knrfmakz">
                                         <m>4x^2 + 8x</m>
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_kdsy20td">
+                                    <p xml:id="auto_z3owegog">
                                         <m>3x^2 + 6x</m>
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_ggsa71md">
+                                    <p xml:id="auto_0s1s5sed">
                                         <m>(p - q)(p - q)</m>                                    
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_fwrqadg5">
+                                    <p xml:id="auto_uh3q57nn">
                                         <m>(ax + b)(2ax - 3b)</m>                                    
                                     </p>
                                 </li>
                             </ol>
                             </p>
                         </li>
-                        <li>
-                            <p>
-                                <ol>
-                                    <li>
-                                        <p>
+                        <li xml:id="auto_mlxc17ju">
+                            <p xml:id="auto_oeoc8wkj">
+                                <ol xml:id="auto_3rbskpvp">
+                                    <li xml:id="auto_ben238na">
+                                        <p xml:id="auto_vjy19llt">
                                             <m>(x - 8)(x + 8)</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_6mhinqfg">
+                                        <p xml:id="auto_k41ek2ig">
                                             <m>(4 - 2x)(\frac{1}{2}x + 3)</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_pabw12sq">
+                                        <p xml:id="auto_j46khxuh">
                                             <m>(5dx + 3d)(2dx - 4d)</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_zpxrxz7j">
+                                        <p xml:id="auto_ev8r3cpi">
                                             <m>(\frac{1}{2} + x)^2</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_0bv7jw1r">
+                                        <p xml:id="auto_apupug4x">
                                             <m>(\frac{1}{8} + \frac{1}{x})^2</m>
                                         </p>
                                     </li>

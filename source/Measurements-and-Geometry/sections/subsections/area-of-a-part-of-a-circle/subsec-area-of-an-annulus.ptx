@@ -2,113 +2,113 @@
     <title>Area of an Annulus</title>
 
    
-    <activity>
-        <p>
+    <activity xml:id="auto_sfs46xlw">
+        <p xml:id="auto_n36qqkzb">
             <m>\textbf{Work in groups  }</m>
         </p>
-        <p>
+        <p xml:id="auto_pmxrc4cg">
             <term>What you require:</term> Circular objects (e.g., two different-sized cups, lids, or rings), ruler or measuring tape and 
             pen and paper (or a calculator).
 
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_tg1nbcqv">
+            <ol xml:id="auto_ct05hnw9">
+                <li xml:id="auto_ma1lvzcd">
+                    <p xml:id="auto_3h7ty1eg">
                         Look around your surroundings and find two circular objects that can fit inside each other 
                         (e.g., two different-sized bowls, two bottle caps, or two CDs).
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_r8kavv3i">
+                    <p xml:id="auto_yo7yper7">
                         Place the smaller object inside 
                         the larger one to visualize the annulus (ring shape).
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_c0hirg2r">
+                    <p xml:id="auto_bfkpnaxl">
                         Record the values.
                     </p>
-                    <p>
-                        <ul>
-                            <li>
-                                <p>
+                    <p xml:id="auto_ela90nzy">
+                        <ul xml:id="auto_31z2e192">
+                            <li xml:id="auto_44w5lepo">
+                                <p xml:id="auto_pcu6afpw">
                                     Measure the radius of the larger circle (<m>R</m>) from its center to the edge.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_65m8ppxc">
+                                <p xml:id="auto_i49pxz8p">
                                     Measure the radius of the smaller circle (<m>r</m>) in the same way.
                                 </p>
                             </li>
                         </ul>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_brt1u66j">
+                    <p xml:id="auto_t4ojupxn">
                         Square both radii. and record your result.
                     </p>
-                    <p>
+                    <p xml:id="auto_4glxmenc">
                         Subtract the squared radius of the smaller circle from the squared radius of the larger circle.
                     </p>
-                    <p>
+                    <p xml:id="auto_qhxuplr1">
                         Multiply the result by <m>\frac{22}{7}</m> or <m>3.142</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_8jeq9s8q">
+                    <p xml:id="auto_tjysx3vt">
                         Discuss with your group how to calculate the area of an annulus.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_ewqraa31">
+                    <p xml:id="auto_kv5ce920">
                         Try this activity with different circular objects and compare your results.
                     </p>
                 </li>
             </ol>
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_mok4c0by">
         <m>\textbf{Extended Activity}</m>
     </p>
-    <activity>
-        <p>
+    <activity xml:id="auto_9ru7gfe3">
+        <p xml:id="auto_qskrtyin">
             <m>\textbf{Individual work}</m>
         </p>
-        <p>
+        <p xml:id="auto_326gtzmq">
             <term>Situation:</term>  Imagine a running track built around a circular field. The track has an inner boundary (smaller circle) and an outer 
             boundary (larger circle). The track itself forms an annulus.
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_s5kp9y2c">
+            <ul xml:id="auto_x6pacqql">
+                <li xml:id="auto_ov1nnu74">
+                    <p xml:id="auto_5tsbbqyq">
                         A school is planning to paint the running track.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_19r1fjwk">
+                    <p xml:id="auto_ukhsyjcc">
                         The inner radius of the track is <m>30</m> meters, and the outer radius is <m>35</m> meters.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_p7r0sk7r">
+                    <p xml:id="auto_uhoxmvle">
                         The cost of painting is Ksh <m>5</m> per square meter
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_abdshk49">
+                    <p xml:id="auto_c39tgsu7">
                         Calculate:
                     </p>
-                    <p>
-                        <ol>
-                            <li>
-                                <p>
+                    <p xml:id="auto_mfxyooph">
+                        <ol xml:id="auto_q2yken7b">
+                            <li xml:id="auto_mpbnke3y">
+                                <p xml:id="auto_0w6gcum2">
                                     The area of the track
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_49na04bo">
+                                <p xml:id="auto_2q11239n">
                                     The total cost of painting the track.
                                 </p>
                             </li>
@@ -120,10 +120,10 @@
     </activity>
 
 
-    <p>
+    <p xml:id="auto_pswaxnsv">
         <m>\textbf{Key Takeaway}</m>
     </p>
-    <p>
+    <p xml:id="auto_iqp3oy0i">
         An <m>\textbf{annulus}</m> is the region between two concentric circles that share the same center but have different
         radii as shown below. 
     </p>
@@ -152,22 +152,22 @@
         
     </image>
 
-    <p> The area of an annulus (a ring-shaped object) is found by subtracting the area of the smaller, inner circle from the area of the larger, outer circle. </p>
-    <p> The formula is: </p>
-    <p> <md>
+    <p xml:id="auto_wfcj8uc7"> The area of an annulus (a ring-shaped object) is found by subtracting the area of the smaller, inner circle from the area of the larger, outer circle. </p>
+    <p xml:id="auto_9hrosgex"> The formula is: </p>
+    <p xml:id="auto_gzse18dv"> <md>
             <mrow> A_\text{annulus} = \amp A_\text{outer circle} - A_\text{inner circle} </mrow>
             <mrow> = \amp \pi R^2 - \pi r^2 </mrow>
             <mrow> = \amp \pi (R^2 - r^2) </mrow> 
         </md> 
     </p> 
-    <p> Where: <ul> 
-    <li><m>R</m> is the radius of the outer circle</li> 
-    <li><m>r</m> is the radius of the inner circle</li> </ul> </p>
+    <p xml:id="auto_yw5zj77k"> Where: <ul xml:id="auto_wthdvb8k"> 
+    <li xml:id="auto_e23dp1vg"><m>R</m> is the radius of the outer circle</li> 
+    <li xml:id="auto_am2ezzcz"><m>r</m> is the radius of the inner circle</li> </ul> </p>
     
     
-    <example>
+    <example xml:id="auto_9sx1b21c">
         <statement>
-            <p>
+            <p xml:id="auto_p9iwsihq">
                 Find the area of an the annulus drawn below;
             </p>
             <image width="50%">
@@ -193,10 +193,10 @@
         </statement>
         
         <solution>
-            <p>
+            <p xml:id="auto_zxmnq82f">
                 <m>R=10\,cm</m> and <m>r=6\,cm</m>
             </p>
-            <p>
+            <p xml:id="auto_qj04tngr">
                 <md>
                     <mrow>A= \amp \pi(R^2-r^2) </mrow>
                     <mrow> =\amp \pi(10^2-6^2) </mrow>
@@ -209,21 +209,21 @@
         </solution>
     </example>
     
-    <example>
+    <example xml:id="auto_4zyj8mf7">
         <statement>
-            <p>
+            <p xml:id="auto_zo4kqb2l">
                 A wheel has an outer radius of <m>40 \,cm</m>, and its inner hub  has a 
                 radius of <m>10 \,cm</m>. Find the area of the wheel's annular region.
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_6ika7k13">
                 The outer radius of the wheel <m>= 40\,cm</m>.
             </p>
-            <p>
+            <p xml:id="auto_dpszqq7a">
                 Inner hub radius <m>=10\,cm</m>
             </p>
-            <p>
+            <p xml:id="auto_sb80l2jx">
                 <md>
                     <mrow>A= \amp  \pi(R^2-r^2)</mrow>
                     <mrow> =\amp \frac{22}{7}(40^2-10^2) </mrow>
@@ -234,19 +234,19 @@
             </p>
         </solution>
     </example>
-    <p>
+    <p xml:id="auto_p0w6i6gs">
         <m>\textbf{Exercises}</m>
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_jsbnrske">
+        <ol xml:id="auto_rl91w1xd">
+            <li xml:id="auto_yhojkq9v">
+                <p xml:id="auto_2s7xhmu2">
                     A ring-shaped garden has an outer radius of <m>12</m> meters and an inner 
                     radius of <m>7</m> meters. Find the area of the garden.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_bt67oup6">
+                <p xml:id="auto_mncez0pm">
                     A circular tabletop has a hole in the middle for an umbrella.
                     The outer radius of the table is <m>1.5 \,m</m>, and the hole has 
                     a radius of <m>0.5 m</m> as shown below.
@@ -272,25 +272,25 @@
                     
                 </image>
 
-                <p>
+                <p xml:id="auto_g535ncts">
                     Find the area of the tabletop.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_5ji6pk0a">
+                <p xml:id="auto_wu43jgcz">
                     A circular swimming pool has an outer radius of <m>8</m> meters, 
                     and a smaller circular island is in the center with 
                     a radius of <m>2</m> meters. Find the area of the water surface.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_e4ki71tw">
+                <p xml:id="auto_v44d9vbn">
                     A steel pipe has an outer diameter of <m>80</m> units and an inner diameter of
                     <m>60</m> units, what is the area of the cross-section?
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_28t9e7u3">
+                <p xml:id="auto_c4d8luhx">
                     Find the area of the figure below; use <m>\pi=3.142</m>
                 </p>
                 <image width="50%">
@@ -313,8 +313,8 @@
                     
                 </image>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_uyoxtbwl">
+                <p xml:id="auto_zy53jmbm">
                     What is the area of the annulus shown; (Leave your answer to <m>3</m> 
                     significant figures).
                 </p>

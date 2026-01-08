@@ -1,22 +1,22 @@
 <subsection xml:id="subsec-scale-factor" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Scale Factors</title>
-   <introduction>
-    <p>
-        <ul>
-            <li>
-                <p>
+   <introduction xml:id="auto_dkci2a2o">
+    <p xml:id="auto_hstoorrl">
+        <ul xml:id="auto_lcb7nf0o">
+            <li xml:id="auto_uoy789oi">
+                <p xml:id="auto_el0ixrzc">
                     Scale factor is a fundamental concept in mathematics, especially in geometry, where it is used to describe the proportional relationship between similar figures.
                 </p>
             </li>
 
-            <li>
-                <p>
+            <li xml:id="auto_c3aulf5y">
+                <p xml:id="auto_e8tbaeck">
                     It is defined as the ratio of corresponding side lengths in two similar shapes.
                 </p>
             </li>
 
-            <li>
-                <p>
+            <li xml:id="auto_pxnyhvhg">
+                <p xml:id="auto_5w49gopr">
                     Understanding scale factor helps students grasp how objects are enlarged or reduced while maintaining their shape and proportions.
                 </p>
             </li>
@@ -26,15 +26,15 @@
 
     <subsubsection xml:id="subsubsec-area-scale-factor">
         <title>Area Scale Factor</title>
-        <activity>
-            <introduction>
-                <p>
+        <activity xml:id="auto_nxekkx3w">
+            <introduction xml:id="auto_rjo8agr2">
+                <p xml:id="auto_usipumci">
                     <alert>Work in pairs</alert>
                 </p>
             </introduction>
-            <task>
+            <task xml:id="auto_810teoe1">
                 <statement>
-                    <p>
+                    <p xml:id="auto_owr352d4">
                         Draw a square with a side length of <m>4</m> cm and label it as Square <m>A</m> as shown below.
                     </p>
                     <image width="50%">
@@ -57,9 +57,9 @@
                     </image>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_5l4f4p9r">
                 <statement>
-                    <p>
+                    <p xml:id="auto_d1kxd14j">
                         Draw another square with a side length of <m>8</m> cm and label it as Square <m>B</m> as shown below.
                     </p>
                     <image width="50%">
@@ -82,55 +82,55 @@
                     </image>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_b200877t">
                 <statement>
-                    <p>
+                    <p xml:id="auto_qnondbsf">
                         Calculate the area of Square <m>A</m> and Square <m>B</m>.
                     </p>
                 </statement>
             </task>
             <task xml:id="task-asf-1">
                 <statement>
-                    <p>
+                    <p xml:id="auto_tmprg2zj">
                         Find the ratio of the areas by dividing the area of Square <m>B</m> by the area of Square <m>A</m>.
                     </p>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_yzsysv8r">
                 <statement>
-                    <p>
+                    <p xml:id="auto_fi9yiosj">
                         Take one side length of Square <m>B</m>, divide it by one side length of Square <m>A</m>, and then square the result.
                     </p>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_1mwopygv">
                 <statement>
-                    <p>
+                    <p xml:id="auto_c67zyjpj">
                         Compare your answers from steps <m>(\mathbf{d})</m> and <m>(\mathbf{e})</m>. What do you notice?
                     </p>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_7sgl2wtt">
                 <statement>
-                    <p>
+                    <p xml:id="auto_i1kk4c4g">
                         Discuss and share your findings with the rest of the class.
                     </p>
                 </statement>
             </task>
         </activity>
 
-        <p>
+        <p xml:id="auto_hlgftk5n">
              <m>\textbf{Key Takeaway}</m>
         </p>
 
-        <p>
+        <p xml:id="auto_hgok0xn4">
             Area scale factor is the ratio of the area of the image to area of the object.
         </p>
 
-        <p> 
+        <p xml:id="auto_gyvibypf"> 
             Area scale factor is the square of linear scale factor.
         </p>
-        <p>
+        <p xml:id="auto_iyk8uhff">
             In the Figures below, the parallelogram <m>P'Q'R'S'</m> represents the enlarged image of paralellogram <m>PQRS</m>, transformed by a scale factor of <m>2</m>.
         </p>
         <sidebyside>
@@ -215,7 +215,7 @@
 
         </sidebyside>
 
-        <p>
+        <p xml:id="auto_foplhrac">
             <md>
                 <mrow>\text{Area of a parallelogram}= \amp base \times height </mrow>
                 <mrow>\text{Area of PQRS} =\amp 5\, cm \times 7\, cm </mrow>
@@ -228,19 +228,19 @@
             </md>
         </p>
 
-        <example>
+        <example xml:id="auto_phe7rvlp">
             <statement>
-                <p>
+                <p xml:id="auto_23ag0ync">
                     
                 </p>
-                <p>
+                <p xml:id="auto_8wfh3kmb">
                     A square whose area is <m>28</m> <m>cm^2</m> is given
                     an enlargement with a linear scale factor of <m>4</m>. Find the area of the image.
                 </p>
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_laitlpmd">
                     <md>
                     <mrow>\text{Area scale factor}= \amp \frac{\text{Area of image}}{\text{area of object}}</mrow>
                         <mrow>\text{Linear scale factor (L.S.F)}= \amp 4</mrow>
@@ -254,26 +254,26 @@
             </solution>
         </example>
 
-        <example>
+        <example xml:id="auto_89ilnvih">
             <statement>
-                <p>
+                <p xml:id="auto_f3pf86c1">
                     
                 </p>
-                <p>
+                <p xml:id="auto_ifsm6tsq">
                     Given that the ratio of the area of two circles is <m>\frac{25}{64}</m>.
                 </p>
 
-                <p>
+                <p xml:id="auto_kp8oyrt0">
                     (a). Find the ratio of their radii
                 </p>
 
-                <p>
+                <p xml:id="auto_mn5uvvgy">
                     (b). If the smaller one has a radius of <m>15</m> <m>\, cm</m>, find the radius of the larger one.
                 </p>
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_ex6d3h9f">
                     <md>
                         <mrow>\text{(a)Area scale factor} =\amp \frac{25}{64}</mrow>
                         <mrow>\text{Linear scale factor}= \amp \sqrt \frac {25}{64}</mrow>
@@ -281,11 +281,11 @@
                         <mrow>\text{Therefore the ratio of two radii}= \amp 5:8</mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_c3sd1nls">
                     (b).If the radius of the smaller circle is <m>15 \, cm</m>, then
                 </p>
 
-                <p>
+                <p xml:id="auto_mzym5ye3">
                     <md>
                         <mrow>\frac{\text{Radius of smaller circle}}{\text{Radius of larger circle}}= \amp \frac{5}{8}</mrow>
                         <mrow> \frac{15}{\text{radius of larger circle}} =\amp \frac{5}{8} </mrow>
@@ -296,12 +296,12 @@
             </solution>
         </example>
 
-        <example>
+        <example xml:id="auto_ti7wehju">
             <statement>
-                <p>
+                <p xml:id="auto_b2asa5ub">
                     
                 </p>
-                <p>
+                <p xml:id="auto_zvwxo25b">
                     Given that the following two hexagons below are similar, and the area of the first hexagon <m>A</m> is <m>450\, cm^2</m>, calculate the area of the second hexagon <m>B</m>.
                 </p>
 
@@ -311,7 +311,7 @@
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_j4j796v1">
                     <md>
                         <mrow>\text{Linear scale factor}= \amp \frac{9}{6}</mrow>
                         <mrow>\text{Area scale factor}= \amp (\frac{9}{6})^2=\frac{81}{36}</mrow>
@@ -325,31 +325,31 @@
         </example>
 
         <!-- STACK Questions -->
-        <exercise>
+        <exercise xml:id="auto_psdcfjnm">
             <title>Finding the Area of a Similar Polygon</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_i2tf8p6e">
+                <p xml:id="auto_oizchnzu">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="area-similar-polygon" source="stack/2-0-Measurement-Geometry/2-1-Similarity-and-Enlargement/2-1-3-Scale-Factors/2-1-3-1-Area-scale-factor/Finding-the-Area-of-a-Similar-Polygon.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_skzxr08s">
             <title>Finding the Area of a Smaller Cone</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_3n67xxfa">
+                <p xml:id="auto_9ivsftzi">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="area-smaller-cone" source="stack/2-0-Measurement-Geometry/2-1-Similarity-and-Enlargement/2-1-3-Scale-Factors/2-1-3-1-Area-scale-factor/Finding-the-Area-of-a-Smaller-Cone-and-the-Slant-Height-of-a-Lar.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_rdolepqz">
             <title>Relationship Between Side Lengths and Areas</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_ofa54xax">
+                <p xml:id="auto_ol6snc5w">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="area-side-relationship" source="stack/2-0-Measurement-Geometry/2-1-Similarity-and-Enlargement/2-1-3-Scale-Factors/2-1-3-1-Area-scale-factor/Relationship-between-the-side-lengths-and-areas-of-similar-regul.xml"/>
@@ -357,55 +357,55 @@
 
         <exercises xml:id="exercises-area-scale-factor">
 
-        <exercise>
+        <exercise xml:id="auto_cgnbsxeu">
             <statement>
-                <p>
+                <p xml:id="auto_sasxoa0v">
                     The corresponding sides of two similar regular hexagons are <m>4\, cm</m> and <m>9\, cm</m> respectively.
                 </p>
 
-                <p>
+                <p xml:id="auto_78tmaw8m">
                     (a).Find the ratio of their areas.
                 </p>
 
-                <p>
+                <p xml:id="auto_6w5f0kng">
                     (b).Calculate the area of the larger hexagon if the area of the smaller hexagon is <m>64\, cm^2</m>.
                 </p>
             </statement>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_58g0qa2t">
             <statement>
-                <p>
+                <p xml:id="auto_0qytlz9s">
                     The ratio of the area of two similar cones is <m>\frac{9}{36}</m>.
                 </p>
 
-                <p>
+                <p xml:id="auto_g9xd1s8p">
                     (a).Find the area of the smaller cone if the area of the bigger cone is <m>320\, m^2</m>
 
                 </p>
 
-                <p>
+                <p xml:id="auto_l9orqqqf">
                    (b). Find the ratio of their base radii.
                 </p>
 
-                <p>
+                <p xml:id="auto_5ka7fqb1">
                    (c). If the slanting height of the smaller cone is <m>7\, m</m>, find the slanting height of the larger cone.
                 </p>
             </statement>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_t7ry341e">
             <statement>
-                <p>
+                <p xml:id="auto_teg4r25d">
                     The length of a parallelogram is <m>15\, cm</m> and its area is <m>240\, cm^2</m>. Calculate the length of a similar parallelogram whose area is <m>375\, cm^2</m>.
                 </p>
             </statement>
             
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_g9vyv29k">
             <statement>
-                <p>
+                <p xml:id="auto_wlmn2n9k">
                     The area of a circle is <m>49\, m^2</m> . A second circle has a radius that is <m>4</m> times the radius of the first circle. What is the area of the second circle?
                 </p>
             </statement>
@@ -417,15 +417,15 @@
 
     <subsubsection xml:id="subsubsec-volume-scale-factor">
         <title>Volume Scale Factor</title>
-        <activity>
-            <introduction>
-                <p>
+        <activity xml:id="auto_1dq778hj">
+            <introduction xml:id="auto_jc9r3man">
+                <p xml:id="auto_6ssq2dsf">
                     <alert>Work in pairs</alert>
                 </p>
             </introduction>
-            <task>
+            <task xml:id="auto_9c4j587i">
                 <statement>
-                    <p>
+                    <p xml:id="auto_pr91lgu5">
                         Draw a cuboid with dimensions <m>8</m> cm (length), <m>5</m> cm (width), and <m>4</m> cm (height), and label it as Cuboid <m>A</m> as shown below.
                     </p>
 
@@ -470,9 +470,9 @@
                     </image>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_ghfbrldd">
                 <statement>
-                    <p>
+                    <p xml:id="auto_0jzsrqak">
                         Draw another cuboid with dimensions <m>24</m> cm (length), <m>15</m> cm (width), and <m>12</m> cm (height), and label it as Cuboid <m>B</m> as shown below.
                     </p>
                     <image width="50%"> 
@@ -517,84 +517,84 @@
                     </image>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_auuhh4hb">
                 <statement>
-                    <p>
+                    <p xml:id="auto_amckqxtd">
                         Calculate the volume of each cuboid by multiplying length <m>\times</m> width <m>\times</m> height.
                     </p>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_l6efaafm">
                 <statement>
-                    <p>
+                    <p xml:id="auto_40ry5lld">
                         Find the volume ratio by dividing the volume of Cuboid <m>B</m> by the volume of Cuboid <m>A</m>.
                     </p>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_rrj22s7j">
                 <statement>
-                    <p>
+                    <p xml:id="auto_xn7u7flt">
                          Find the ratio of the length of Cuboid <m>B</m> to the length of Cuboid <m>A</m>, then raise the result to the power of three
                     </p>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_xh8pbex7">
                 <statement>
-                    <p>
+                    <p xml:id="auto_cq858kxu">
                       Calculate the ratio by dividing the width of Cuboid <m>B</m> by the width of Cuboid <m>A</m>, then cube the resulting value
                     </p>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_873y56as">
                 <statement>
-                    <p>
+                    <p xml:id="auto_vmy1wg54">
                         Determine the ratio by dividing the height of Cuboid <m>B</m> by the height of Cuboid <m>A</m>, then cube the resulting value.
                     </p>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_nbut90u9">
                 <statement>
-                    <p>
+                    <p xml:id="auto_pok9kjzj">
                        Compare the result obtained from step <m>\textbf{d}</m> with the values calculated in steps <m>\textbf{e}</m>, <m>\textbf{f}</m>, and <m>\textbf{g}</m>. Note any patterns or relationships you observe among these results.
                     </p>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_3zvdkm07">
                 <statement>
-                    <p>
+                    <p xml:id="auto_kzhl8ynm">
                         Discuss and share the results with the rest of the learners in the class.
                     </p>
                 </statement>
             </task>
         </activity>
 
-        <p>
+        <p xml:id="auto_te0pnqyo">
              <m>\textbf{Key Takeaway}</m>
         </p>
-        <p>
+        <p xml:id="auto_g2qdtvcd">
             A volume scale factor is the cube of the linear scale factor, representing the ratio by which the volume of a scaled object changes compared to the original object. 
         </p>
 
-        <example>
+        <example xml:id="auto_ns22zeg9">
             <statement>
-                <p>
+                <p xml:id="auto_pzgpr51g">
                     
                 </p>
-                <p>
+                <p xml:id="auto_fqt8oj6g">
                     The corresponding heights of two similar cylinders are <m>4\, m</m> and <m>5\, m</m>.
                 </p>
 
-                <p>
+                <p xml:id="auto_ulm99ss8">
                     (a). Find the ratio of their corresponding volumes.
                 </p>
 
-                <p>
+                <p xml:id="auto_yll8b6fa">
                     (b).If the smaller cylinder has a volume of <m>1536\, m^3</m>, find the volume of the larger cylinder.
                 </p>
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_743mrkzc">
                     <md>
                         <mrow>\text{(a).The ratio of the heights}= \amp \frac{4}{5}</mrow>
                         <mrow>\text{Linear scale factor}= \amp \frac{4}{5}</mrow>
@@ -612,26 +612,26 @@
             </solution>
         </example>
 
-        <example>
+        <example xml:id="auto_m4acvrbp">
             <statement>
-                <p>
+                <p xml:id="auto_j0tspotm">
                     
                 </p>
-                <p>
+                <p xml:id="auto_qel13n1i">
                     The capacity of two similar containers are <m>288\, cm^3</m> and <m>4500\, cm^3</m>.Find the ratio of their:
                 </p>
 
-                <p>
+                <p xml:id="auto_w83aemir">
                     (a). Heights
                 </p>
 
-                <p>
+                <p xml:id="auto_u3av56rk">
                     (b). If the area of the smaller container is <m>140\, cm^2</m>, find the area of the larger container.
                 </p>
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_7tchsjjd">
                     <md>
                         <mrow>\text{Volume scale factor} =\amp \frac{288\, cm^3}{4500\, cm^3}=\frac{8}{125}</mrow>
                         <mrow>\text{Lenear scale factor}= \amp \sqrt[3]{\frac{8}{125}}.</mrow>
@@ -640,7 +640,7 @@
                     </md>
                 </p>
 
-                <p>
+                <p xml:id="auto_46c2m6zz">
                     <md>
                         <mrow>\text{Area scale factor} =\amp \left( \frac{2}{5} \right)^2</mrow>
                         <mrow>= \amp \frac{4}{25}</mrow>
@@ -654,12 +654,12 @@
             </solution>
         </example>
 
-        <example>
+        <example xml:id="auto_o6vgjb0i">
             <statement>
-                <p>
+                <p xml:id="auto_si63oqud">
                     
                 </p>
-                <p>
+                <p xml:id="auto_0c93r2w1">
                     Given that cone <m>A</m> and cone <m>B</m> are similar cones, and the volume of cone <m>A</m> is <m>150 cm^3</m>, calculate the volume of cone <m>B</m>.
                 </p>
 
@@ -715,7 +715,7 @@
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_hu8uih2c">
                     <md>
                         <mrow>\text{Linear scale factor} =\amp \frac{7}{21}=\frac{1}{3}</mrow>
                         <mrow>\text{Volume scale factor}= \amp(\frac{1}{3})^3=\frac{1}{27} </mrow>
@@ -729,51 +729,51 @@
         </example>
 
         <!-- STACK Questions -->
-        <exercise>
+        <exercise xml:id="auto_9urmb0m6">
             <title>Similar Pyramids (28-2)</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_rl28ec28">
+                <p xml:id="auto_g1j8q49f">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="similar-pyramids-28-2" source="stack/2-0-Measurement-Geometry/2-1-Similarity-and-Enlargement/2-1-3-Scale-Factors/2-1-3-2Volume-Scale-Factor/28-2-Similar-Pyramids.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_yonk1it1">
             <title>Finding the Capacity of a Larger Container</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_30hxzovj">
+                <p xml:id="auto_z6i5x3db">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="capacity-larger-container" source="stack/2-0-Measurement-Geometry/2-1-Similarity-and-Enlargement/2-1-3-Scale-Factors/2-1-3-2Volume-Scale-Factor/Finding-the-Capacity-of-a-Larger-Container-Using-Similarity.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_gejii78m">
             <title>Finding the Height of a Larger Can</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_95dagaf8">
+                <p xml:id="auto_7df1hvpk">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="height-larger-can" source="stack/2-0-Measurement-Geometry/2-1-Similarity-and-Enlargement/2-1-3-Scale-Factors/2-1-3-2Volume-Scale-Factor/Finding-the-Height-of-a-Larger-Can-from-Volume-Ratio.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_2b1rxpf1">
             <title>Ratio of Volumes of Similar Solids</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_xaglzetn">
+                <p xml:id="auto_zhhgmxnv">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="volume-ratio-similar-solids" source="stack/2-0-Measurement-Geometry/2-1-Similarity-and-Enlargement/2-1-3-Scale-Factors/2-1-3-2Volume-Scale-Factor/Ratio-of-volumes-of-similar-solids.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_9m408dwe">
             <title>Similarity and Enlargement - Cylinders</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_9ps9aaw8">
+                <p xml:id="auto_kv9l8e4t">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="cylinders-surface-area-length" source="stack/2-0-Measurement-Geometry/2-1-Similarity-and-Enlargement/2-1-3-Scale-Factors/2-1-3-2Volume-Scale-Factor/Similarity-and-Enlargement-Cylinders-_Surface-Area,-Length,-and-.xml"/>
@@ -781,45 +781,45 @@
 
         <exercises xml:id="exercises-volume-scale-factor">
 
-        <exercise>
+        <exercise xml:id="auto_nckwd0yq">
             <statement>
-                <p>
+                <p xml:id="auto_8n6r36nz">
                     Two similar containers have heights of <m>6\, cm</m> and <m>9\,cm</m>, respectively. If the smaller container holds <m>400\, ml</m>, what is the capacity of the larger container?
                 </p>
             </statement>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_ifmwga5j">
             <statement>
-                <p>
+                <p xml:id="auto_w27zp5b9">
                     Two similar cans have volumes of <m>192\, cm^3</m> and <m>648\, cm^3</m> respectively. If the smaller can has a height of <m>14\, cm</m>, what is the height of the larger can?
                 </p>
             </statement>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_9ie05rnk">
             <statement>
-                <p>
+                <p xml:id="auto_2r9uh29n">
                     The ratio of the lengths of the corresponding sides of two similar rectangular  tanks is <m>3:5</m>.The volume of the smaller tank is <m>8\, cm^3</m>.Calculate the volume of the larger tank.
                 </p>
             </statement>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_hafj7lt3">
             <statement>
-                <p>
+                <p xml:id="auto_f04pdtjq">
                     A small cube has a  length of  <m>3\, cm</m>. A larger cube is created by scaling the small cube, such that each side of the larger cube is <m>6</m> times the length of the corresponding side of the small cube.
                 </p>
 
-                <p>
+                <p xml:id="auto_d4snohce">
                     (a).What is the volume of the small cube?
                 </p>
 
-                <p>
+                <p xml:id="auto_ghvoyrv9">
                     (b).What is the volume of the larger cube?
                 </p>
 
-                <p>
+                <p xml:id="auto_f1kxkm4x">
                    (c). By what factor has the volume increased when the small cube is scaled to the larger cube?
                 </p>
             </statement>
@@ -831,57 +831,57 @@
 
         <reading-questions xml:id="rqs-further-exercises">
         <title>Further Exercise</title>
-        <exercise>
+        <exercise xml:id="auto_t259qj4r">
         <statement>
-            <p>
+            <p xml:id="auto_deeh97l6">
                 An architect is creating a scale model of a building. The actual height of the building is <m>120</m> meters, and the height of the model is <m>0.6</m> meters.
             </p>
 
-            <p>
+            <p xml:id="auto_domp9f90">
                 (a)  What is the scale factor of the model?
             </p>
 
-            <p>
+            <p xml:id="auto_11jwnhxu">
                 (b)  If the width of the actual building is <m>50</m> meters, what is the width of the model?
             </p>
         </statement>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_puk2yd64">
         <statement>
-            <p>
+            <p xml:id="auto_rhwn1qmc">
                 A map scale is given as <m>1:25,000</m>, meaning <m>1\, cm</m> on the map represents <m>25,000\, cm</m> in real life.
             </p>
 
-            <p>
+            <p xml:id="auto_8crxj0lb">
                 (a)  A river on the map measures <m>8\, cm</m> in length. What is the actual length of the river in kilometers?
             </p>
 
-            <p>
+            <p xml:id="auto_502dblog">
                 (b)  If a road on the map measures <m>12.5\, cm</m>, how long is the actual road in meters?
             </p>
         </statement>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_hla2tyd5">
         <statement>
-            <p>
+            <p xml:id="auto_yfib9n2u">
                 A photograph has a size of <m>5\, cm</m> by <m>7\, cm</m>. It needs to be enlarged so that the width becomes <m>20\, cm</m>. The height will also increase proportionally. What is the new height of the photograph after the enlargement?
             </p>
         </statement>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_fqaaaukq">
         <statement>
-            <p>
+            <p xml:id="auto_ovj1n35a">
                 A pole of height <m>2.4</m> meters casts a shadow of length <m>1.6</m> meters. A tree casts a shadow of length <m>12</m> meters.
             </p>
 
-            <p>
+            <p xml:id="auto_y6kzwfbz">
                 (a)  Using the concept of similar triangles, find the height of the tree.
             </p>
 
-            <p>
+            <p xml:id="auto_6i2acd48">
                 (b) If the tree's shadow increases to <m>15</m> meters, what would be the new height of the tree, assuming the proportion remains the same?
             </p>
         </statement>

@@ -1,79 +1,79 @@
 <subsection xml:id="subsec-equivalent-vectors">
     <title>Equivalent Vectors</title>
-    <activity>
-        <introduction>
-            <p>
+    <activity xml:id="auto_o5hds8cg">
+        <introduction xml:id="auto_50rrx31n">
+            <p xml:id="auto_d4wphyf1">
                 <alert>Work in groups</alert>
             </p>
-            <p>
+            <p xml:id="auto_pdebz6ei">
                 <alert>What you require:</alert> Graph paper,ruler
             </p>
         </introduction>
-        <task>
+        <task xml:id="auto_fcl81jaq">
             <statement>
-                <p>
+                <p xml:id="auto_cw1h6cp7">
                     Draw the <m>x</m> and <m>y</m> axis on the graph paper.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_wstjl4cw">
             <statement>
-                <p>
+                <p xml:id="auto_edwmzw9l">
                     Plot the points <m>A(0,4), B(3,4), C(0,2)</m> and <m>D(3,2)</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_trjlom70">
             <statement>
-                <p>
+                <p xml:id="auto_6zy3svdw">
                     Draw a line to connect point <m>A</m> and <m>B,</m> add an arrow pointing to point <m>B.</m>
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_uu26oo65">
             <statement>
-                <p>
+                <p xml:id="auto_s3emnlgp">
                     Draw a line to connect point <m>C</m> and <m>D,</m> add an arrow pointing to point <m>D.</m>
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_m0k8uiko">
             <statement>
-                <p>
+                <p xml:id="auto_7u33pwo9">
                     What similarities does vector <m>\textbf{AB}</m> and vector <m>\textbf{CD}</m> have in common?
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_swz3dr2v">
             <statement>
-                <p>
+                <p xml:id="auto_jibiu2z8">
                     What is the name given to vectors <m>\textbf{AB}</m> and <m>\textbf{CD}</m>?
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_lie56vyg">
             <statement>
-                <p>
+                <p xml:id="auto_n4zw289p">
                     Discuss and share your findings with the rest of the class.
                 </p>
             </statement>
         </task>
     </activity>
-    <p>
+    <p xml:id="auto_pnsugvtr">
         <m>\textbf{Key Takeaway}</m>
     </p>
-    <p>
+    <p xml:id="auto_b6cngl0e">
         Two or more vectors are said to be equivalent if they satisfy the following conditions:
     </p>
-    <p>
-        <ol marker="(a)">
-            <li>
-                <p>
+    <p xml:id="auto_p3cs7jj6">
+        <ol xml:id="auto_iq60p9vn" marker="(a)">
+            <li xml:id="auto_e88er42v">
+                <p xml:id="auto_cur5cad9">
                     They have same magnitude.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_raqow84y">
+                <p xml:id="auto_ml8denlx">
                     They point in the same direction.
                 </p>
             </li>
@@ -101,12 +101,12 @@
             </latex-image> 
         </image>
     </figure>
-    <p>
+    <p xml:id="auto_sns67uww">
         In <xref ref="equiv-vectors"/> above, <m>\textbf{MN} = \textbf{PQ}</m> since they have same direction and equal magnitude.
     </p>
-    <example>
+    <example xml:id="auto_x6hp5k1n">
         <statement>
-            <p>
+            <p xml:id="auto_rjza0dtz">
                 Using <xref ref="example-equiv-vect1"/> below, determine whether vector <m>\mathbf{AB}</m> and <m>\mathbf{DC}</m> 
                 are equivalent.
             </p>
@@ -148,7 +148,7 @@
             </figure>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_2g1l0i15">
                 Vector <m>\mathbf{AB} \text{ and } \mathbf{DC}</m> 
                 are equivalent because they have the same magnitude, 
                 <m>|\mathbf{AB}| = |\mathbf{DC}| </m>, and they point in the same 
@@ -157,17 +157,17 @@
         </solution>
     </example>
     <exercises xml:id="exercises-equivalent-vectors">
-        <exercise>
+        <exercise xml:id="auto_rntubvg5">
             <statement>
-                <p>
+                <p xml:id="auto_dl5vziod">
                     Is it possible for two vectors to have the same 
                     direction but <alert>not</alert> to be equivalent? Explain your answer.
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_6p8p2349">
             <statement>
-                <p>
+                <p xml:id="auto_dufdjcz0">
                     In <xref ref="exercises-equiv-vector-1"/>, 
                     identify pairs of <alert>equivalent</alert> vectors 
                     and <alert>non-equivalent</alert> vectors. 
@@ -216,9 +216,9 @@
                 </figure>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_9sdiurnt">
             <statement>
-                <p>
+                <p xml:id="auto_tr67h0e3">
                     Draw two vectors that have the same magnitude and direction but start at different points.
                 </p>
             </statement>

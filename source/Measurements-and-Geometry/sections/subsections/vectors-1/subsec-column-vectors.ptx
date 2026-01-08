@@ -1,35 +1,35 @@
 <subsection xml:id="subsec-column-vectors">
     <title>Column Vectors</title>
-    <activity>
-        <introduction>
-            <p>
+    <activity xml:id="auto_vq1mdpcw">
+        <introduction xml:id="auto_g8pborvk">
+            <p xml:id="auto_bemcbnfb">
                 <alert>Work in groups</alert>
             </p>
         </introduction>
-        <task>
+        <task xml:id="auto_zxggk4jb">
             <statement>
-                <p>
+                <p xml:id="auto_cz67falu">
                     Draw the <m>x</m> axis and <m>y</m> axis on the graph paper.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_q3xups9j">
             <statement>
-                <p> 
+                <p xml:id="auto_6rvo8x9g"> 
                     Plot point <m>A(1,1)</m> and point <m>B(5,3)</m> on the graph.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_3byltfgx">
             <statement>
-                <p>
+                <p xml:id="auto_f3ru4gyn">
                     Draw a directed line from point A to point B.
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_erk9ejge">
             <statement>
-                <p>
+                <p xml:id="auto_5254tvz4">
                     Represent vector AB in terms of its components 
                     as <m>\begin{pmatrix} x \\ y \end{pmatrix}</m>  
                     where <m>x</m> is the horizontal displacement and <m>y</m> is 
@@ -38,18 +38,18 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_j9jjo5x3">
             <statement>
-                <p>
+                <p xml:id="auto_n7blsrkb">
                     Discuss and share your findings with the rest of the class.
                 </p>
             </statement>
         </task>
     </activity>
-    <p>
+    <p xml:id="auto_c9czzwrf">
         <m>\textbf{Key Takeaway}</m>
     </p>
-    <p>
+    <p xml:id="auto_sijqeacz">
         A <alert>vector</alert> expressed in the form of <m>\begin{pmatrix} a \\ b \end{pmatrix}</m>, 
         where <m>a</m> is the horizontal displacement along the <m>x</m> axis and <m>\mathbf{b}</m>
         is the vertical displacement along the <m>y</m> axis is known as a <alert>column vector.</alert>
@@ -95,43 +95,43 @@
                 </latex-image>
             </image>
     </figure>
-    <p>
+    <p xml:id="auto_ke9p4qnz">
         The vector <m>\textbf{OP}</m> illustrates a displacement from the origin <m>O(0,0)</m>
         to the point <m>P(4,5)</m>. This consist of a horizontal displacement of <m>4</m>
         units along the <m>x</m> axis and a vertical displacement of <m>5</m> units in the <m>y</m> axis.
     </p>
-    <example>
+    <example xml:id="auto_2ah4qhco">
         <statement>
-            <p>
+            <p xml:id="auto_7c3jxb1s">
                 Given that: <m>\mathbf{a} = \binom{1}{4}</m> and <m>\mathbf{b} = \binom{5}{3}</m>.
                 Find <m>\mathbf{a} + \mathbf{b}</m> and illustrate the solution graphically.
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_9htp21hh">
                 To determine <m>\mathbf{a} + \mathbf{b}</m>, we calculate
                 the total displacement in both the <m>x</m> and <m>y</m> directions:
             </p>
-            <p>
+            <p xml:id="auto_z0mcbg4n">
                 Horizontal displacement is <m>1 + 5 = 6.</m>
             </p>
-            <p>
+            <p xml:id="auto_jhdk33o3">
                 Vertical displacement is <m>4 + 3 = 7.</m>
             </p>
-            <p>
+            <p xml:id="auto_41kzsdas">
                 <alert>Graphical Representation</alert>
             </p>
-            <p>
+            <p xml:id="auto_sot63fp0">
                 Begin at the point <m>(1,0)</m> on the grid, move <m>1</m> unit horizontally to the right
                 and move <m>4</m> units vertically upwards and mark it as end point.
                 Draw a directed line connecting the two points as shown in the <xref ref="column-vector"/>.
             </p>
-            <p>
+            <p xml:id="auto_ss47i9zx">
                 From the point <m>(4,0)</m> on the grid, move <m>5</m> units horizontally to the right parallel to the <m>x</m> axis,
                 and move <m>3</m> units vertically up and mark it as end point.
                 Draw another directed line to join the two points.
             </p>
-            <p>
+            <p xml:id="auto_ko3g3e2j">
                 Now, to find the resultant vector <m>\mathbf{a} + \mathbf{b}</m>, join the initial point <m>(1,0)</m>
                 with the final point <m>(7,7)</m> and count the total displacements in the <m>x</m> and <m>y</m> directions.
             </p>
@@ -190,77 +190,77 @@
                     </latex-image>
                 </image>
             </figure>
-            <p>
+            <p xml:id="auto_7hnyihk8">
                 Therefore, <m>\mathbf{a} + \mathbf{b} = \binom{1}{4} + \binom{5}{3}</m>
             </p>
-            <p>
+            <p xml:id="auto_b4byqq03">
                 <m>\qquad \qquad \qquad = \binom{6}{7}</m>
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_pa26mrkz">
         <statement>
-            <p>
+            <p xml:id="auto_uq5n7806">
                 If <m>\mathbf{a} = \binom{4}{7} </m> and <m>\mathbf{b} = \binom{3}{5}</m>, 
                 find <m>2\mathbf{a} + 5\mathbf{b}</m>.
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_ia1jbjla">
                 To determine <m>2\mathbf{a} + 5\mathbf{b}</m>, 
                 we multiply vector <m>\mathbf{a}</m> by <m>2</m> and 
                 vector <m>\mathbf{b}</m> by <m>5</m> and finally 
                 we add the resulting vectors.
             </p>
-            <p>
+            <p xml:id="auto_ponvnzo8">
                 <md>
                     <mrow>2 \mathbf{a} \amp = 2 \binom{4}{7} = \binom{2 \times 4}{2 \times 7} = \binom{8}{14}</mrow>
                     <mrow> \amp </mrow>
                     <mrow>5 \mathbf{b} \amp = 5\binom{3}{5} =  \binom{5 \times 3}{5 \times 7} = \binom{15}{25}</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_0tgpzm3a">
                 Therefore, <m>2\mathbf{a} + 5\mathbf{b} = \binom{8}{14} +  \binom{15}{25} = \binom{8+15}{14+25} = \binom{23}{39}</m>
             </p>
         </solution>
     </example>
     <exercises xml:id="exercises-column-vectors">
-        <exercise>
+        <exercise xml:id="auto_ab8xcxl6">
             <statement>
-                <p>
+                <p xml:id="auto_0er2rxhh">
                     If <m>a = \left( \begin{matrix} 2 \\ 5 \end{matrix}\right)</m>, 
                     <m>b = \left( \begin{matrix} 4 \\ -1 \end{matrix}\right)</m> and 
                     <m>c = \left( \begin{matrix} -7 \\ 3 \end{matrix}\right)</m>, find:
                 </p>
-                <p>
-                    <ol marker="(i)" cols="3">
-                        <li>
-                            <p>
+                <p xml:id="auto_rwpfgnjy">
+                    <ol xml:id="auto_lp0iq8at" marker="(i)" cols="3">
+                        <li xml:id="auto_p6vjc297">
+                            <p xml:id="auto_fc6sia0w">
                                 <m>5a + 7c</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_fukahktx">
+                            <p xml:id="auto_nrlvdwh4">
                                 <m>-3c + 4b</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ox6v3lwj">
+                            <p xml:id="auto_2v2a4mwl">
                                 <m>\frac{2}{5}a - 2b</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_zxs0c0zz">
+                            <p xml:id="auto_6g06n2ng">
                                 <m>7c - 2a</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_bza4f1lb">
+                            <p xml:id="auto_a3dcg36u">
                                 <m>\frac{1}{4}a + \frac{3}{5}b - \frac{1}{2}c</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_0qztf7ud">
+                            <p xml:id="auto_bhr76bkh">
                                 <m>5a + 3c - b</m>
                             </p>
                         </li>
@@ -268,21 +268,21 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_3db90g6f">
             <statement>
-                <p>
+                <p xml:id="auto_l69rupsw">
                     Given the column vectors <m>\mathbf{a} = \binom{3}{-2}</m>
                      and <m>\mathbf{b} = \binom{-1}{4}</m>, find the following:
                 </p>
-                <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_zitq7amo">
+                    <ol xml:id="auto_gg8m3hs5" marker="(a)">
+                        <li xml:id="auto_vf4vfotf">
+                            <p xml:id="auto_izn0u3wl">
                                 <m>\mathbf{a} + \mathbf{b}</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_yoixh8u7">
+                            <p xml:id="auto_y9e4fn5g">
                                  <m>2\mathbf{a} - 3\mathbf{b}</m>
                             </p>
                         </li>
@@ -290,9 +290,9 @@
                 </p>
             </statement>
         </exercise>
-        <!-- <exercise>
+        <!-- <exercise xml:id="auto_vykgjl5m">
             <statement>
-                <p>
+                <p xml:id="auto_df3tqlyd">
                     
                 </p>
             </statement>

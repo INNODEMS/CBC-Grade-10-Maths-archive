@@ -1,61 +1,61 @@
 <subsection xml:id="subsec-application-of-quadratic-equations-to-real-life-situations">
     <title>Application Of Quadratic Equations To Real Life Situations.</title>
-    <p>
+    <p xml:id="auto_ac9lzvkw">
         <em><term>Quadratic equations</term></em> are a type of mathematical equation that can be used to describe many different <em><term>real-life</term></em> situations. 
         Whether you're throwing a ball in the air, trying to maximize the area of a garden, or calculating profits for a business, 
         quadratic equations can help solve problems that involve relationships with squared terms.
     </p>
-    <p>
+    <p xml:id="auto_nmmrtdyr">
         In this section, we will learn how to recognize real-life situations that can be modeled by quadratic equations, 
         how to set them up, and how to solve them step by step.
     </p>
-    <p>
+    <p xml:id="auto_i1fryozn">
         A quadratic equation is an equation that can be written in the form:
         <me>
             ax^2 + bx + c = 0
         </me>
         where, 
-        <ul>
-            <li>
-                <p>
+        <ul xml:id="auto_hvrn945t">
+            <li xml:id="auto_sdff5ogm">
+                <p xml:id="auto_953kzeoi">
                     <m>a</m>, <m>b</m> and <m>c</m> are real numbers or constants,
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_577i0f9m">
+                <p xml:id="auto_cy9mfo9z">
                     <m>x</m> is the unknown variable
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_hmfuvjzr">
+                <p xml:id="auto_xt30gz0u">
                     and <m>a \neq 0</m> beacuse if <m>a</m> is <m>0,</m> it would npt be a quadratic
                 </p>
             </li>
         </ul>
     </p>
-    <p>
+    <p xml:id="auto_uv1nzoyd">
         Quadratic equations show up in many situations, especially when something is changing in a way that involves squares (like height, area, or profit).
     </p>
-    <p>
+    <p xml:id="auto_hkmqv52h">
         Lets take a look at some of the situations <em><term>Quadratic Equations</term></em> is involved in real life situations.
     </p>
-    <p>
+    <p xml:id="auto_v95772ui">
         <m>1. \, Projectile \, Motion (Throwing \, a \, Ball).</m>
     </p>
     <image source="projectile.png" width="70%">
         <shortdescription>projectile</shortdescription>
     </image>
-    <p>
+    <p xml:id="auto_fn2078yx">
         One of the most common real-life situations for quadratic equations is <term>projectile motion</term>, such as when you throw a ball in the air. 
         The height of the ball over time can be described by a quadratic equation.
     </p>
 
-    <example>
+    <example xml:id="auto_eznync61">
         <statement>
-            <p>
+            <p xml:id="auto_jm70mb6y">
                 
             </p>
-            <p>
+            <p xml:id="auto_7lsajei8">
                 A rock is dropped from a height of <m>50</m> meters. 
                 Its height above the ground at time <m>t</m> is given by
                 <me>
@@ -65,19 +65,19 @@
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_ffofsljj">
                 The height of the rock above the ground is given by:
                 <me>
                     h(t) = -5t^2 + 50
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_68lpbzdj">
                 To find when the rock reaches the ground, set <m>h(t) = 0</m>:
                 <me>
                     -5t^2 + 50 = 0
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_me4qeql3">
                 Simplify the equation:
                 <me>
                     -5t^2 = -50
@@ -86,35 +86,35 @@
                     t^2 = 10
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_grnl421g">
                 Solve for <m>t</m>:
                 <me>
                     t = \pm \sqrt{10}
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_0in4o9a2">
                 Since time cannot be negative, <m>t = \sqrt{10}</m>.
             </p>
-            <p>
+            <p xml:id="auto_em4tx0z3">
                 Therefore, the rock will take approximately <m>\sqrt{10} \approx 3.16</m> seconds to reach the ground.
             </p>
         </solution>
     </example>
     
-    <p>
+    <p xml:id="auto_j9d1252e">
         <m>2. \, Maximizing \, Area \, (Optimization \, Problem).</m>
     </p>
-    <p>
+    <p xml:id="auto_y6prmyz2">
         Quadratic equations are also used in optimization problems. 
         These are problems where you want to maximize or minimize something, like the area of a garden.
     </p>
 
-    <example>
+    <example xml:id="auto_oirlyh85">
         <statement>
-            <p>
+            <p xml:id="auto_4y3tgi5s">
                 
             </p>
-            <p>
+            <p xml:id="auto_ah5d0dbz">
                 The length of a rectangle is <m>3</m> meters more than its width. If the area of the rectangle is <m>54</m> square meters, 
                 find the dimensions of the rectangle by factoring the quadratic equation.
             </p>
@@ -123,37 +123,37 @@
             </image>
         </statement>
         <solution>            
-            <p>
+            <p xml:id="auto_xmogyafj">
                 Let the width of the rectangle be <m>x</m>. Then the length is <m>x + 3</m>.
             </p>
-            <p>
+            <p xml:id="auto_m2oevykr">
                 The area of the rectangle is given by:
                 <me>
                     x(x + 3) = 54
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_njwcpqo3">
                 Expand and rearrange into standard quadratic form:
                 <me>
                     x^2 + 3x - 54 = 0
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_3x1lcu4s">
                 Factorize the quadratic equation:
                 <me>
                     (x + 9)(x - 6) = 0
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_vp8m2172">
                 Solve for <m>x</m>:
                 <me>
                     x = -9 \, \text{or} \, x = 6
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_xxiuw4mq">
                 Since width cannot be negative, <m>x = 6</m>.
             </p>
-            <p>
+            <p xml:id="auto_41v5yjfp">
                 The dimensions of the rectangle are:
                 <me>
                     \text{Width} = 6 \, \text{meters}, \, \text{Length} = 6 + 3 = 9 \, \text{meters}.
@@ -164,21 +164,21 @@
     
     </example>
 
-    <p>
+    <p xml:id="auto_1d3iifii">
         <m>3. Business \, Applications (Profit \, Function)</m>
     </p>
-    <p>
+    <p xml:id="auto_fgh4zbro">
         Businesses often use quadratic equations to model their profit. 
         For example, the profit a company makes from selling a product can be modeled by a quadratic equation.
     </p>
 
-    <example>
+    <example xml:id="auto_ghlt3bpw">
 
         <statement>
-            <p>
+            <p xml:id="auto_l7tx1tn6">
                 
             </p>
-            <p>
+            <p xml:id="auto_bl7rjpcu">
                 A company's profit <m>P(x)</m> from selling <m>x</m> units of a product is given by the equation:
                 <me>
                     P(x) = -x^2 + 15x - 50
@@ -188,31 +188,31 @@
         </statement>
 
         <solution>
-            <p>
+            <p xml:id="auto_m8ol2126">
                 To find when the company has no profit, set <m>P(x) = 0</m>:
                 <me>
                     -x^2 + 20x - 50 = 0
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_ktbls8mz">
                 Multiply through by <m>-1</m> to simplify:
                 <me>
                     x^2 - 20x + 50 = 0
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_ujlq3dko">
                 Factorize the quadratic equation:
                 <me>
                     (x - 10)(x - 5) = 0
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_a2f6ro8h">
                 Solve for <m>x</m>:
                 <me>
                     x = 10 or x = 5
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_jby29r9l">
                 Therefore, the company will have no profit when it sells either <m>5</m> units or <m>10</m> units.
             </p>
         </solution>
@@ -220,9 +220,9 @@
     </example>
     
     <exercises xml:id="exercises-application-of-quadratic-equations-to-real-life-situations">
-        <exercise>
+        <exercise xml:id="auto_kurprhf7">
             <statement>
-                <p>
+                <p xml:id="auto_lh0ifmga">
                     A stone is thrown into the air from a height of <m>4</m> meters with an initial velocity of <m>8</m> meters per second. 
                             The height of the stone at time <m>t</m> is given by:
                             <me>
@@ -233,18 +233,18 @@
             </statement>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_ak5hgeel">
             <statement>
-                <p>
+                <p xml:id="auto_7w9mtst4">
                     A farmer has <m>200</m> meters of fencing. He wants to build a rectangular garden. 
                     The length is <m>50</m> meters longer than the width. What should the dimensions be to maximize the area?
                 </p>
             </statement>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_d1wdswv3">
             <statement>
-                <p>
+                <p xml:id="auto_ap4ugbwr">
                     A school's profit function is given by:
                     <me>
                         P(x) = -x^2 + 30x - 100
@@ -254,9 +254,9 @@
             </statement>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_iv1vbn2b">
             <statement>
-                <p>
+                <p xml:id="auto_i4ddb4kp">
                     A water fountain shoots water into the air, and its height at any time <m>t</m> (in seconds) is given by the equation:
                     <me>
                         h(t)  = -4.9t^2 + 15t + 2
@@ -266,9 +266,9 @@
             </statement>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_0qr0eypf">
             <statement>
-                <p>
+                <p xml:id="auto_yty7sn8j">
                     Solve the following quadratic equation:
                     <me>
                         x^2 - 7x + 12 = 0
@@ -278,9 +278,9 @@
             </statement>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_3z0t6k1g">
             <statement>
-                <p>
+                <p xml:id="auto_1oosgu66">
                     A company finds that the revenue <m>R(x)</m> it generates from selling <m>x</m> units of a product is given by the quadratic equation:
                     <me>
                         R(x) = 2x^2 + 40x
@@ -290,9 +290,9 @@
             </statement>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_cwaobnxt">
             <statement>
-                <p>
+                <p xml:id="auto_ogjaxgwm">
                     The path of a car is represented by the quadratic equation
                     <me>
                         y = 2x^2 - 8x,

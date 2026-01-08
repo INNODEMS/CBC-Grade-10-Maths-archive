@@ -1,47 +1,47 @@
 <subsection xml:id="subsec-formation-of-quadratic-equations-in-different-situations" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Quadratic Expressions</title>
 
-    <introduction>
-        <activity>
-            <p>
+    <introduction xml:id="auto_9kv4aanr">
+        <activity xml:id="auto_fysgjwcd">
+            <p xml:id="auto_y296r3tt">
                 <em><term>Work in Groups.</term></em>
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_jhbm4itt">
+                <ul xml:id="auto_c0y89iuc">
+                    <li xml:id="auto_0qpr8e4p">
+                        <p xml:id="auto_49o74cho">
                             Identify and label the terms of the quadratic expression: 
                             <term>quadratic term, linear term</term>, and <term>constant term</term>.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_sba5602k">
+                        <p xml:id="auto_nu6carcd">
                             Discuss whether the expression is in standard form and, if not, try to convert it.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_gv17bfpv">
+                        <p xml:id="auto_43jw3zed">
                             Solve the quadratic equation.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_5k98ms7b">
+                        <p xml:id="auto_rqyvod63">
                             Discuss the properties of the expression: whether it can be solved, whether it has real solutions, etc.                                                        
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_l3bm0gz3">
+                        <p xml:id="auto_e02cnbw2">
                             Examples of quadratic expressions:
-                            <ul>
-                                <li>
-                                    <p>
+                            <ul xml:id="auto_uelazl9k">
+                                <li xml:id="auto_93i3r93y">
+                                    <p xml:id="auto_pajp4ioe">
                                         <m>
                                             2x^2 + 5x - 3
                                         </m>
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_o8rz95vf">
+                                    <p xml:id="auto_dn20r7nh">
                                         <m>
                                             3x^2 - 4x + 1
                                         </m>
@@ -50,77 +50,77 @@
                             </ul>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_d9dpfhfq">
+                        <p xml:id="auto_u2498oh0">
                             Identify the coefficients and constants.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_my97vfbk">
+                        <p xml:id="auto_rj33wgp3">
                             Present your findings to the class.
                         </p>
                     </li>
                 </ul>
             </p>
         </activity>
-        <p>
+        <p xml:id="auto_ujghp7fg">
             By the end of this subsection, we will learn how to form quadratic expressions from different scenarios, simplify them, and use them in various real-life applications. 
             By the end, you should be able to recognize quadratic expressions in different situations and form them based on the given conditions.
         </p>
         
-        <p>
+        <p xml:id="auto_0tzu0vja">
             A quadratic expression is an expression of the form:
             <me>
                 ax^2 + bx + c
             </me>
             where;
-            <ul>
-                <li>
-                    <p>
+            <ul xml:id="auto_f3erewbz">
+                <li xml:id="auto_slontqwq">
+                    <p xml:id="auto_jgoyxt4i">
                         <m>a,</m> <m>b</m> and <m>c</m> are constants (real numbers).
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_ymlrfxvq">
+                    <p xml:id="auto_dz6wfi4e">
                         <m>x</m> is a variable (what we look for or finding), and
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_7p34fo03">
+                    <p xml:id="auto_j7rmbg4k">
                         <m>a \neq 0</m> beacuse if <m>a = 0</m>, it would not be a quadratic expression.
                     </p>
                 </li>
             </ul>     
         </p>
-        <p>
+        <p xml:id="auto_1mg81j6c">
             In the previous grades you learned about algebraic expressions
         </p>
-        <p>
+        <p xml:id="auto_734efxfw">
             An expression of the form;
             <me>
                 3x \, \text{or} \, y^2
             </me>
             is called a <term>monomial expression</term>
         </p>
-        <p>
+        <p xml:id="auto_xnmops2t">
             A <term>monomial expression</term> is a an expression with one term.
         </p>
-        <p>
+        <p xml:id="auto_ocimttvl">
             A <term>binomial expression</term> is an expression with two terms <em>ie.</em>
             <me>
                 (a + b) \, \text {or} \, (c + d)
             </me>     
         </p>
-        <p>
+        <p xml:id="auto_gdcovnom">
             Expressions can be formed in various ways;
-            <ul>
-                <li>
-                    <p>
+            <ul xml:id="auto_wylz4xvp">
+                <li xml:id="auto_f7u4tn4v">
+                    <p xml:id="auto_nxpml4rf">
                         Multiplying an expresssion with one term (<em>monmial</em>) with an expression with two terms (<em>a binomial</em>)
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_80abog6z">
+                    <p xml:id="auto_d1z7ehcj">
                         Multiplying two expression with two terms (<em>two binomials</em>).
                     </p>
                 </li>
@@ -132,11 +132,11 @@
     <subsubsection xml:id="subsubsec-multipling-a-binomial-with-a-Monomial">
         <title>Multiplying a monomial by a binomial.</title>
 
-        <activity>
-            <p>
+        <activity xml:id="auto_bqdrf1lk">
+            <p xml:id="auto_yvurso65">
                 <em><term>Work in Groups</term></em>
             </p>
-            <p>
+            <p xml:id="auto_89dpstlb">
                 The following data represents the multiplication of a monomial by a binomial. 
                 Copy the table and complete it.
             </p>
@@ -166,33 +166,33 @@
                     <cell><m></m></cell>
                 </row>
             </tabular>
-            <p>
+            <p xml:id="auto_v4m8z3ll">
                 Multiply the monomial by each binomial using the distributive property. 
                 For example, for 
                 <m>3x(x+4)</m>, distribute <m>3x</m> across the binomial and simplify.
-                <ol>
-                    <li>
-                        <p>
+                <ol xml:id="auto_kfdw5djx">
+                    <li xml:id="auto_4zg8j9r1">
+                        <p xml:id="auto_5l4b00u8">
                             What do you notice about the process of multiplying a monomial by a binomial?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_44hti4vz">
+                        <p xml:id="auto_585gwm6f">
                             How do you apply the distributive property when multiplying terms?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_xdz3g1a4">
+                        <p xml:id="auto_zvktbu6l">
                             Can you create your own examples of a monomial multiplied by a binomial and solve them?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_5nhndh83">
+                        <p xml:id="auto_e48ctkn5">
                             How can you simplify the expressions after distributing the monomial?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_8jlns2sk">
+                        <p xml:id="auto_xj2lzg09">
                             Discuss in your group how the distributive property allows you to break down the multiplication step-by-step.
                         </p>
                     </li>
@@ -201,19 +201,19 @@
         </activity>
         <assemblage xml:id="assemblage-Key-takeway">
             <title>Key Takeaway</title>
-            <p>
+            <p xml:id="auto_ihulttpz">
                 When multiplying a monomial by a binomial, you apply the distributive property, 
                 multiplying the monomial by each term in the binomial, then combining like terms 
                 if necessary.
             </p>
         </assemblage>
-        <example>
+        <example xml:id="auto_3pz4xn62">
 
             <statement>
-                <p>
+                <p xml:id="auto_1nq5tik8">
                     
                 </p>
-                <p>
+                <p xml:id="auto_yu0xjrw6">
                     Simplify:
                     <me>
                         2a(a - 1) -3(a^2 - 1)
@@ -222,18 +222,18 @@
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_67y3ebqc">
                     Opening the brackets
                     <md>
                         <mrow>2a(a - 1) -3(a^2 - 1) \amp = 2a(a) + 2a(-1) + (-3)(a^2) + (-3)(-1) </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_mc3elqtn">
                     <md>
                         <mrow> \amp = 2a^2 - 2a -3a^2 + 3 </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_iy5ifcav">
                     Collecting like terms we form a quadratic expression:
                     <md>
                         <mrow> \amp -a^2 - 2a + 3 </mrow>
@@ -242,19 +242,19 @@
             </solution>
         </example>
         
-        <p>
+        <p xml:id="auto_20ihj4mw">
             From the example above you can see that;
         </p>
-        <p>
+        <p xml:id="auto_nev56jv1">
             <m>(2a) \, \text{and} (-3)</m> are the <term>monomial expressions</term> while <m>(a - 1)\, \text{and} (a^2 - 1)</m> are the <term>binomial expression.</term>
         </p>
 
-        <example>
+        <example xml:id="auto_l8v9gvx6">
             <statement>
-                <p>
+                <p xml:id="auto_r5q0mlsd">
                     
                 </p>
-                <p>
+                <p xml:id="auto_z25pik77">
                     Simplify the following expressions to form a quadratic expression.
                     <me>
                         5(2x^2 + 5) + 6x(x -2)
@@ -262,7 +262,7 @@
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_wi4ewvc3">
                     Opening the brackets:
                     <md>
                         <mrow>5(2x^2 + 5) + 6x(x -2) \amp = 10x^2 + 25 + 6x^2 - 12x </mrow>
@@ -281,28 +281,28 @@
         </example>
 
         <exercises xml:id="exercises-monomial-by-binomial">
-            <exercise>
+            <exercise xml:id="auto_ipehgs4m">
                 <statement>
-                    <p>
+                    <p xml:id="auto_mphb3284">
                         Form a quadratic equation using the following terms:
-                        <ol marker="(i)" cols="2">
-                            <li>
-                                <p>
+                        <ol xml:id="auto_elnfkd0z" marker="(i)" cols="2">
+                            <li xml:id="auto_qaj0fa15">
+                                <p xml:id="auto_mp6ja0cy">
                                     <m>3x(x + 2) - 4(x^2 - 1)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_nzsj16ge">
+                                <p xml:id="auto_4eapgr5r">
                                     <m>8n(n + 5) - 3(n^2 - 6)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_hmaozrwa">
+                                <p xml:id="auto_o5as6kwe">
                                     <m>4p(p - 1) - 5(p^2 + 2)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_q957nqtu">
+                                <p xml:id="auto_fu0co5v4">
                                     <m>7a(a + 3) - 2(a^2 - 2)</m>
                                 </p>
                             </li>
@@ -311,27 +311,27 @@
                 </statement>
             </exercise>
 
-            <exercise>
+            <exercise xml:id="auto_okf75i0f">
                 <statement>
-                    <p>
-                        <ol marker="(a)" cols="2">
-                            <li>
-                                <p>
+                    <p xml:id="auto_6zpaxh1t">
+                        <ol xml:id="auto_cpfn0nbj" marker="(a)" cols="2">
+                            <li xml:id="auto_7gjyz0am">
+                                <p xml:id="auto_31tltkxn">
                                     <m>3m(m - 2) - 6(m^2 + 1)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_z9snhrkh">
+                                <p xml:id="auto_pldzozd3">
                                     <m>9x(x + 3) - 4(x^2 - 4)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_ul13qix6">
+                                <p xml:id="auto_knbdfl8o">
                                     <m>2y(y - 1) - 3(y^2 + 2)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_3dmvjtwk">
+                                <p xml:id="auto_gb9rmwyd">
                                    <m> 2u^2 - 2(2u + 9)</m>
                                 </p>
                             </li>
@@ -340,28 +340,28 @@
                 </statement>
             </exercise>
 
-            <exercise>
+            <exercise xml:id="auto_fd0ductw">
 
                 <statement>
-                    <p>
-                        <ol marker="(i)" cols="2">
-                            <li>
-                                <p>
+                    <p xml:id="auto_aggkj22m">
+                        <ol xml:id="auto_803tswnq" marker="(i)" cols="2">
+                            <li xml:id="auto_jkbudac3">
+                                <p xml:id="auto_ovw42uxy">
                                     <m>5a(a - 3) - 2(a^2 + 4)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_wl3r20o8">
+                                <p xml:id="auto_bqr6i11z">
                                     <m>9x(x -4) -1</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_zma2do3p">
+                                <p xml:id="auto_jbknphpy">
                                     <m>13-(x+4)^2</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_vaz3brc9">
+                                <p xml:id="auto_siv852xp">
                                     <m>p(-2p) + 2(p -1)</m>
                                 </p>
                             </li>
@@ -371,28 +371,28 @@
 
             </exercise>
 
-            <exercise>
+            <exercise xml:id="auto_g161g48j">
 
                 <statement>
-                    <p>
-                        <ol marker="(a)" cols="2">
-                            <li>
-                                <p>
+                    <p xml:id="auto_me0y14zo">
+                        <ol xml:id="auto_qnm0mpzc" marker="(a)" cols="2">
+                            <li xml:id="auto_73pnmgou">
+                                <p xml:id="auto_xqyollei">
                                     <m>2b(b + 4) - 3(b^2 - 2)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_7e19gbal">
+                                <p xml:id="auto_9nlt95yi">
                                     <m>5q(q + 4) - 2(q^2 - 3)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_l7hr9m14">
+                                <p xml:id="auto_4lvc8c8q">
                                     <m>2r(r + 5) - r^2 + 7</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_idvc4nwm">
+                                <p xml:id="auto_clzsqqwu">
                                     <m>2m - 2(m-1)^2</m>
                                 </p>
                             </li>
@@ -408,14 +408,14 @@
     <subsubsection xml:id="subsubsec-multiplying-two-binomials">
         <title>Multipling Two Binomials.</title>
 
-        <activity>
-        <p>
+        <activity xml:id="auto_90btcyp8">
+        <p xml:id="auto_97v52ehp">
             <em><term>Work in Groups</term></em>
         </p>
-        <p>
+        <p xml:id="auto_2hh7ja0i">
             
         </p>
-            <p>
+            <p xml:id="auto_aklohj4s">
                 In groups of 3, look through the table below. 
                 The following pairs of expressions are given. 
                 Complete the table by multiplying the two binomials in the first two columns and writing the result in the third and fourth column.
@@ -446,32 +446,32 @@
                     <cell></cell>
                 </row>
             </tabular>
-            <p>
-                <ol marker="(a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_98zou9zo">
+                <ol xml:id="auto_g3ei0u6d" marker="(a)">
+                    <li xml:id="auto_w739w3ky">
+                        <p xml:id="auto_osfrh3tb">
                             After you have completed the table, 
                             discuss with your group members and write down the results in the table below.
                         </p>
                     </li>
 
-                    <li>
-                        <p>
+                    <li xml:id="auto_b9yi4sry">
+                        <p xml:id="auto_vzcvci4m">
                             Discuss the pattern of the terms in the expanded form when both binomials have positive or negative terms.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_hjzlxg01">
+                        <p xml:id="auto_pxneenbr">
                             What do you notice about the results?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_lc7yeogv">
+                        <p xml:id="auto_uahsskmd">
                             How do the signs in the expressions affect th final expanded expression?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_u1ut9i78">
+                        <p xml:id="auto_l079nlpo">
                             Can you create and expand your own binomial multiplication problems?
                         </p>
                     </li>
@@ -479,16 +479,16 @@
             </p>
         </activity>
 
-        <investigation>
-            <p>
+        <investigation xml:id="auto_am5j3nc9">
+            <p xml:id="auto_1tmorczn">
                 
             </p>
-            <p>
+            <p xml:id="auto_9mxs6az1">
                 What is the FOIL method, and why is it useful for multiplying binomials?
             </p>
         </investigation>
 
-        <p>
+        <p xml:id="auto_9z1tweri">
             Suppose we want to Multiply
             <me>
                 (a + b)(c +d)
@@ -496,19 +496,19 @@
             We have;
         </p>
 
-        <p>
+        <p xml:id="auto_bdbepk3u">
             <md>
                 <mrow>(a + b)(c +d) \amp = (ac) + (ad) + (bc) + (bd)</mrow>
             </md>
         </p>
 
-        <example>
+        <example xml:id="auto_e7diveyq">
 
             <statement>
-                <p>
+                <p xml:id="auto_enofs95i">
                     
                 </p>
-                <p>
+                <p xml:id="auto_w96zgykg">
                     Find the product:
                     <me>
                         (3x - 2)(5x +8)
@@ -517,7 +517,7 @@
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_1t4s50iz">
                     <md>
                         <mrow>(3x) \cdot (5x) \amp = 15x^2 </mrow>
                         <mrow>(3x) \cdot(8) \amp =  24x</mrow>
@@ -537,10 +537,10 @@
             </solution>
         </example>
 
-        <p>
+        <p xml:id="auto_b46ewiyb">
             From the example we can see we formed an algrebaric expressions
         </p>
-        <p>
+        <p xml:id="auto_0zxh63nz">
             The product of two identical binomials is known as the square of the binomial and is written as:
             <me>
                 (a + b)^2
@@ -573,12 +573,12 @@
             Now this is the difference of squares formula.
         </p>
 
-        <example>
+        <example xml:id="auto_q4rl1zhk">
             <statement>
-                <p>
+                <p xml:id="auto_nn4u986q">
                     
                 </p>
-                <p>
+                <p xml:id="auto_hqjqd1hb">
                     Form a qudratic expression:
                     <me>
                         (8x + 5)^2
@@ -587,7 +587,7 @@
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_q5p2nmqu">
                     <md>
                         <mrow>(8x + 5)^2 \amp = (8x + 5)(8x + 5) </mrow>
                     </md>
@@ -604,26 +604,26 @@
         </example>
 
         <exercises xml:id="exercises-two-binomials">
-            <exercise>
+            <exercise xml:id="auto_108jt8f7">
                 <statement>
-                    <p>
+                    <p xml:id="auto_4b66ygex">
                         Form quadratic expression:
-                        <ol marker="(a)." cols="2">
-                            <li>
+                        <ol xml:id="auto_73j998sl" marker="(a)." cols="2">
+                            <li xml:id="auto_xb1slg7e">
                                 <m>2y(y + 4)</m>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_knkw4c37">
+                                <p xml:id="auto_wpgqfpfj">
                                     <m>3x(2x+5)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_zsho03mf">
+                                <p xml:id="auto_amvtf9hr">
                                     <m>-4y(3y - 2)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_v4h4e7kp">
+                                <p xml:id="auto_s9b7k71x">
                                     <m>-3x(4x + 7)</m>
                                 </p>
                             </li>
@@ -631,47 +631,47 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_oys6m15w">
                 <statement>
-                    <p>
-                        <ol marker="(a)." cols="2">
-                            <li>
-                                <p>
+                    <p xml:id="auto_g6nb5gsn">
+                        <ol xml:id="auto_2u6ecgpr" marker="(a)." cols="2">
+                            <li xml:id="auto_zjpiotyq">
+                                <p xml:id="auto_dvpp1y3b">
                                     <m>(y + 5)(y + 2)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_4xxqoror">
+                                <p xml:id="auto_lri2ggcp">
                                     <m>-(4 - x)(x + 4)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_ozt46mk8">
+                                <p xml:id="auto_l2ghn03v">
                                     <m>(s + 6)^2</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_n1rfaa97">
+                                <p xml:id="auto_ed1xuov1">
                                     <m>\left( \left( \frac{1}{4} - \frac{1}{x} \right)^2 \right)^2</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_s26i8s3j">
+                                <p xml:id="auto_td9py64d">
                                     <m>(1 - 3h)(1 + 3h)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_zi2vbaz3">
+                                <p xml:id="auto_p7jqn33o">
                                     <m>(2p + 3)(2p + 2)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_06lhox3d">
+                                <p xml:id="auto_94tls9dh">
                                     <m>(-10)(2y 2 + 8y + 3)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_fc0y2dgq">
+                                <p xml:id="auto_kbd57g4o">
                                     <m>\left(x + \frac{4}{x} \right)^2</m>
                                 </p>
                             </li>
@@ -680,27 +680,27 @@
                 </statement>
             </exercise>
             
-            <exercise>
+            <exercise xml:id="auto_j78ta8ye">
                 <statement>
-                    <p>
-                        <ol cols="2">
-                            <li>
-                                <p>
+                    <p xml:id="auto_kxfzlzth">
+                        <ol xml:id="auto_07l670pu" cols="2">
+                            <li xml:id="auto_h35quv05">
+                                <p xml:id="auto_2a6k2mxm">
                                     <m>(x - 1) (x - 6) </m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_cplu7ttb">
+                                <p xml:id="auto_jet6cgzv">
                                     <m>(x - 2) (x - 3)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_nz0mytw0">
+                                <p xml:id="auto_iox3mwpj">
                                     <m>(2x + 3)(x + 4)</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_xf81skkm">
+                                <p xml:id="auto_jc66eb50">
                                     <m>(3y - 5)(2y + 7)</m>
                                 </p>
                             </li>

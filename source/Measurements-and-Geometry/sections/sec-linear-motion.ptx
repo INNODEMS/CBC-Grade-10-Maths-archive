@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <section xml:id="sec-section-linear-motion" xmlns:xi="http://www.w3.org/2001/XInclude">    
     <title>Linear Motion</title>
-    <introduction>
-        <p>
+    <introduction xml:id="auto_rswehvbi">
+        <p xml:id="auto_giv6z1fj">
             <m>\textbf{Linear motion}</m> refers to the movement of an object in a straight line.
         </p>
-        <p>
+        <p xml:id="auto_ybrbr72r">
             It is described using key concepts such as distance, displacement, speed, velocity and acceleration.
         </p>
-        <p>
+        <p xml:id="auto_gs9xm079">
             <m>\textbf{Linear motion} </m> is present in many real-world scenarios:
         </p>
-        <p>
-            <ol marker="i.">
-                <li>
-                    <p>
+        <p xml:id="auto_zgwcyw9b">
+            <ol xml:id="auto_edh803uz" marker="i.">
+                <li xml:id="auto_vvtqlb9m">
+                    <p xml:id="auto_c8gizywo">
                         Vehicles -  Cars accelerating, stopping, and moving at constant speed.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_3o2l0pgd">
+                    <p xml:id="auto_kinefmfj">
                         Sports - Running, cycling, and swimming events involve linear motion.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_lcyl1suk">
+                    <p xml:id="auto_ms1v773o">
                         Free Fall - Objects falling under gravity move in linear motion.
                     </p>
                 </li>

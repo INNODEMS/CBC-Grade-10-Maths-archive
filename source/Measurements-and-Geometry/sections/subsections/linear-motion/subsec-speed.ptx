@@ -1,169 +1,169 @@
 <subsection xml:id="subsec-speed">
     <title>Speed </title>
-    <activity>
-        <p>
+    <activity xml:id="auto_rz17n4tx">
+        <p xml:id="auto_ft5j74ov">
             <m>{\color{black} \textbf{Work in groups}}</m>
         </p>
-        <p>
+        <p xml:id="auto_r7gd55i6">
             <m>\textbf{Materials :}</m> Stop watch, Measuring tape and ball/round object 
         </p>
-        <p>
-            <ol marker="i).">
-                <li>
-                    <p>
+        <p xml:id="auto_vb30mwtt">
+            <ol xml:id="auto_m4zw4snw" marker="i).">
+                <li xml:id="auto_l94t0kw6">
+                    <p xml:id="auto_89g2umfl">
                         Roll a ball or any round object on the table 
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_21z66r5z">
+                    <p xml:id="auto_oig60j9n">
                         Measure the rolling distance using the tape measure
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_vy3z16k2">
+                    <p xml:id="auto_2q7r1g1p">
                         Record the time when rolling
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_wbwvkmrt">
+                    <p xml:id="auto_a3dt63bp">
                         Find the speed of the rolling ball
                     </p>
                 </li>
             </ol>
         </p>
     </activity>
-    <activity>
-        <p>
+    <activity xml:id="auto_3085x5mk">
+        <p xml:id="auto_ovvf79vg">
             <m>{\color{black} \textbf{Work in groups}}</m>
         </p>
-        <p>
+        <p xml:id="auto_8at3l0iw">
             A family drives 120 km at 60 km/h, stops for a 15-minute break, and then drives another 80 km at 40 km/h. 
             What is the average speed for the entire trip?
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_g4sbfbnk">
+            <ol xml:id="auto_u7jtq7ws">
+                <li xml:id="auto_7wo3lhgb">
+                    <p xml:id="auto_6ocv6sfv">
                         Calculate the time for each driving segment
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_03twwgnw">
+                    <p xml:id="auto_4y6cxnfd">
                         Convert the break time to hours
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_crj2zm8l">
+                    <p xml:id="auto_v2leamag">
                         Calculate the total distance
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_sj7i83fg">
+                    <p xml:id="auto_k13ki7bq">
                         Calculate the total time
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_3jmzf8yc">
+                    <p xml:id="auto_665sea8i">
                         Calculate the average speed
                     </p>
                 </li>
             </ol>
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_4wz0oavq">
         <m>{\color{black} \textbf{Key Takeaway}}</m>
     </p>
-    <p>
+    <p xml:id="auto_urkjsef9">
         <m>\text{Speed}</m> is the rate of change of distance with time. SI unit: <m>km/h</m> .
     </p>
-    <p>
+    <p xml:id="auto_krn1yg11">
         Speed normally varies over time, so the average speed is often used
     </p>
-    <p>
+    <p xml:id="auto_80qx8lc7">
         <md>
             <mrow>\textbf{Average speed} = \frac{\textbf{Total distance covered}}{\textbf{Total time taken}} </mrow>
         </md>
     </p>
-    <example>
+    <example xml:id="auto_n8ycbs9v">
         <statement>
-            <p>
+            <p xml:id="auto_vcnbs753">
                 A car travels 100 km in 2 hours. Find its speed.
             </p>
         </statement>
             <solution>
-                <p>
+                <p xml:id="auto_nqclamqy">
                     <m>\textbf{Speed} = \frac{\textbf{distance}}{\textbf{time}}</m>
                 </p>
-                <p>
+                <p xml:id="auto_cprvzjkl">
                     <m> \textbf{Speed} = \frac{100}{2} = 50 \text{ km/h} </m>
                 </p>
                 
             </solution>
     </example>
-    <example>
+    <example xml:id="auto_be6poeh9">
         <statement>
-            <p>
+            <p xml:id="auto_ndpg6mcz">
                 A motorist covers a distance of 360 km in 3 hours travelling from busia to bahangongo. Calculate the average speed.
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_8l959cug">
                 <m>\textbf{Speed} = \frac{\textbf{distance}}{\textbf{time}}</m>
             </p>
-            <p>
+            <p xml:id="auto_a7vexjnp">
                 <md>
                     <mrow> \textbf{Average speed} = \frac{\textbf{360 km}}{\textbf{3 h}} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_dd8d8a2z">
                 <md>
                     <mrow> \textbf{120 km/h} </mrow>
                 </md>
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_fry31e0x">
         <statement>
-            <p>
+            <p xml:id="auto_bt1d0p1m">
                 Alex is cycling from home to the market. He rides the first 8 km at a speed of 16 km/h. After reaching a park, 
                 Alex takes a 20-minute break to play football with his friends. Then, he cycles the remaining 6 km to the market at a speed of 12 km/h.
                 What was Alex's average speed for the entire journey?
             </p>
         </statement>
         <solution>
-            <p>
-                <ol>
-                    <li>
-                        <p>
+            <p xml:id="auto_fwy7i6ab">
+                <ol xml:id="auto_03x3h1a9">
+                    <li xml:id="auto_xcdkmqan">
+                        <p xml:id="auto_kek6dgts">
                             Calculating the time for each cycling part.
-                            <ul>
-                                <li>
-                                    <p>
+                            <ul xml:id="auto_gssuufq9">
+                                <li xml:id="auto_dfoe4m1k">
+                                    <p xml:id="auto_4fklm1ag">
                                         <m>\textbf{part 1}</m>
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_wi9ouy3n">
                                         Distance: <m>\textbf{8 km}</m>
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_sbk3xa04">
                                         Speed: <m>\textbf{16 km/h}</m>
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_2xghmwld">
                                         <md>
                                             <mrow>\textbf{Time}\, = \, \frac{\textbf{Distance}}{\textbf{Speed}} \, = \, \frac{\textbf{8 km}}{\textbf{16 km/h}} \,  = \textbf{0.5 hours}</mrow>
                                         </md>
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_ytpm1lls">
+                                    <p xml:id="auto_i0k2ayw1">
                                         <m>\textbf{part 2}</m>
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_4u3p3rbm">
                                         Distance: <m>\textbf{6 km}</m>
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_fy88g1o6">
                                         Speed: <m>\textbf{12 km/h}</m>
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_qmcva919">
                                         <md>
                                             <mrow>\textbf{Time}\, = \, \frac{\textbf{Distance}}{\textbf{Speed}} \, = \, \frac{\textbf{6 km}}{\textbf{12 km/h}} \,  = \textbf{0.5 hours}</mrow>
                                         </md>
@@ -172,97 +172,97 @@
                             </ul>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_jeve9t2h">
+                        <p xml:id="auto_f8c0p6ws">
                             Convert the break time to hours
                         </p>
-                        <p>
+                        <p xml:id="auto_4s6ayj49">
                             <m>\frac{\textbf{20 minutes}}{\textbf{60 minutes}} = \frac{1}{3} \, \text{hours}</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_iw2legei">
+                        <p xml:id="auto_qq6ygegv">
                             Calculating the total distance gives
                         </p>
-                        <p>
+                        <p xml:id="auto_1igqbzv7">
                             <md>
                                 <mrow> \textbf {Total distance = 8 km + 6 km = 14 km }</mrow>
                             </md>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_2pcp2lcf">
+                        <p xml:id="auto_gufi2bad">
                             Calculating the total time gives
                         </p>
-                        <p> Total time =
+                        <p xml:id="auto_fllcp9y1"> Total time =
                             <md>
                                 <mrow> \frac{1}{2} \, \text{hours} + \frac{1}{3} \, \text{hours} + \frac{1}{2} \, \text{hours} = 1\frac{1}{3} \, \text{hours}  </mrow>
                             </md>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_4wyqtamn">
+                        <p xml:id="auto_5ul9yj3c">
                             Now Calculating the average speed gives
                         </p>
-                        <p>
+                        <p xml:id="auto_avs8vhpf">
                             <m>\textbf{Average speed} \, = \, \frac{\textbf{Total distance}}{\textbf{Total time}}</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_zj6bvpm0">
                             <m>\textbf{Average speed} \, = \, \frac{\textbf{14 km}}{\textbf{1.33 hours}} \, = \, \textbf{10.53 km/h} </m> 
                         </p>
                     </li>
                 </ol>
             </p>
-            <p>
+            <p xml:id="auto_ybyvkpkm">
                 Alex's average speed for the entire journey was approximately <m>\textbf{10.53 km/h} </m>.
             </p>
         </solution>
     </example>
     <exercises xml:id="exercises-Speed">
-        <exercise>
+        <exercise xml:id="auto_ozwofu9e">
             <statement>
-                <p>
+                <p xml:id="auto_96l9103u">
                     Juma cycled for <m>3</m> hours to a trading centre <m>60</m> km away, then drove <m>250 \,</m>km in a van at 
                     <m>50 \,</m> km/h and finally cycled home at <m>20 \,</m> km/h. Find the average speed for the whole journey.
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_9du78y74">
             <statement>
-                <p>
+                <p xml:id="auto_dim3h3ay">
                     Sarah is rushing to school. She walks the first <m>\textbf{500 meters} \,</m> at <m>\, \textbf{5 km/h}</m>, 
                     realizing she's late, she then sprints the next <m>\textbf{300 meters} \,</m> at <m>\, \textbf{10 km/h}</m>
                     What was her average speed for the entire trip to school?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_6ogfyoz4">
             <statement>
-                <p>
+                <p xml:id="auto_dak3s3m5">
                     John walks to the store, a distance of <m>\textbf{1 km}</m>, at a speed of <m>\textbf{4 km/hr}</m>. He spends <m>\textbf{15 minutes}</m> at the store, and then walks back at <m>\textbf{5 km/hr}</m>. 
                     What was John's average speed for the entire trip, including the time spent at the store
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_gpmagt8v">
             <statement>
-                <p>
+                <p xml:id="auto_afd6nyhb">
                     A hiker covered <m>\textbf{ 12 km in 3 hours}</m>. After taking a <m>\textbf{15 minute}</m> break, 
                     what speed must the hiker maintain to reach their destination within a total travel time of <m>\textbf{4 hours}</m>?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_dcjkxa0z">
             <statement>
-                <p>
+                <p xml:id="auto_fh7sv4u3">
                     A runner completed <m>\textbf{ 10 km in 1.5 hours}</m>.
                     After a <m>\textbf{5 minute}</m> rest, what pace does the runner need to maintain to finish a total distance within <m>\textbf{2 hours}</m>?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_i23ap9ew">
             <statement>
-            <p>
+            <p xml:id="auto_63na72j4">
                 A train journey consisted of three segments. The train traveled for <m>\textbf{ 3 hours at 90 km/h}</m>, then paused form <m>\textbf{ 0.75 hours}</m> at a station,
                 and finally continued for <m>\textbf{ 2 hours at 70 km/h}</m>.
                 What was the average speed of the train for the entire journey?

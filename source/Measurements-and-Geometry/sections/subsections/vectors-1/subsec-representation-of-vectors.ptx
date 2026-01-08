@@ -1,6 +1,6 @@
 <subsection xml:id="subsec-representation-of-vectors">
     <title>Representation of Vectors</title>
-    <p>
+    <p xml:id="auto_85wa03lc">
         We can represent a vector by a line drawn between two points 
         as shown in <xref ref="repsentation-vec"/> below:
     </p>
@@ -23,62 +23,62 @@
             </latex-image>
         </image>
     </figure>
-    <p>
+    <p xml:id="auto_fikynias">
         In <xref ref="repsentation-vec"/>, the direction of
         the vector is indicated by an arrow pointing to the right, while
         its magnitude is determined by the length of <m>PQ</m>.
     </p>
-    <p>
+    <p xml:id="auto_r7gdbm2v">
         A vector <m>PQ</m> can be denoted as <m>\underset{\sim}{PQ}</m> or <m>\overrightarrow{PQ}</m>.The magnitude of vector <m>PQ</m>
         is represented as <m>|PQ|</m>. In this case, we refer to <m>P</m> as <alert>initial point</alert> and <m>Q</m>
         as the <alert>terminal point</alert>
     </p>
-    <p>
+    <p xml:id="auto_p3ann6qr">
         Additionally, a vector can also be represented using a single small letter,such as  <m>\mathbf{a}</m> or <m>\underset{\sim}{\mathbf{a}}</m>.
     </p>
-    <!-- <activity>
-        <introduction>
-            <p>
+    <!-- <activity xml:id="auto_wqlqrkdy">
+        <introduction xml:id="auto_vci0320q">
+            <p xml:id="auto_0ob6puxr">
                 <alert>Work in groups</alert>
             </p>
         </introduction>
-        <task>
+        <task xml:id="auto_35mn6cr9">
             <statement>
-                <p>
+                <p xml:id="auto_nq9ufz4z">
                     
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_cz4s7wrw">
             <statement>
-                <p>
+                <p xml:id="auto_838p16gr">
                     
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_g3kf96i2">
             <statement>
-                <p>
+                <p xml:id="auto_sc8hix2s">
                     
                 </p>
             </statement>
         </task>
     </activity> -->
-    <!-- <example>
+    <!-- <example xml:id="auto_p0uuntic">
         <statement>
-            <p>
+            <p xml:id="auto_m1v4exqj">
                 
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_sbd77xzc">
                 
             </p>
         </solution>
     </example>
-    <exercise>
+    <exercise xml:id="auto_hpmm9oh1">
         <statement>
-            <p>
+            <p xml:id="auto_o6hgaeup">
                 
             </p>
         </statement>

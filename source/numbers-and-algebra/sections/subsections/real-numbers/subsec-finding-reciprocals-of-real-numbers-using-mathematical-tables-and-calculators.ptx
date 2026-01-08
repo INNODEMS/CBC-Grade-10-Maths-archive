@@ -1,110 +1,110 @@
 <subsection xml:id="subsec-Finding-reciprocals-of-real-numbers-using-mathematical-tables-and-calculators" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Finding reciprocals of real numbers using mathematical tables and calculators</title>
-    <introduction>
-        <p>
+    <introduction xml:id="auto_pj6efdru">
+        <p xml:id="auto_e97ozlg7">
             Mathematical tables and calculators provide alternative methods for quickly determining reciprocals, especially when dealing with large numbers or decimal values.
             In this section, we will explore how to use both tools effectively.
         </p>
     </introduction>
     <subsubsection xml:id="subsubsec-finding-reciprocals-of-numbers-using-mathematical-tables">
         <title> Finding reciprocals of numbers using mathematical tables</title>
-        <p>
+        <p xml:id="auto_din67ri9">
           Mathematical tables has reciprocal tables which are specially designed tables that allow you to quickly find the reciprocal of a number without doing any division. 
           Each table lists a number along with its reciprocal, so you can look up the reciprocal directly.   
         </p>
         
-        <activity>
+        <activity xml:id="auto_xnwile85">
             <statement>
-                <p>
+                <p xml:id="auto_zarioye4">
                     
                 </p>
-                 <p>
+                 <p xml:id="auto_5or0tts3">
                 <m>\textbf{Each group should have a mathematical table}</m>
                 </p>
-                <p>
+                <p xml:id="auto_aqha5l2j">
                   1. Working in groups of <m>5</m>, consider the following numbers:
                 </p>
-                <p>
-                    <ol marker="a.">
-                        <li>
-                            <p>
+                <p xml:id="auto_rf7bj1dl">
+                    <ol xml:id="auto_8cq31t4p" marker="a.">
+                        <li xml:id="auto_9rxstz1s">
+                            <p xml:id="auto_9g8v9z0u">
                                 <m>\frac{3}{4}</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_zq2rc9l9">
+                            <p xml:id="auto_kbs2mlva">
                                 <m>\frac{1}{3}</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_0cg5905j">
+                            <p xml:id="auto_id522e8c">
                                 <m>6</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_tbk7gu4x">
+                            <p xml:id="auto_2e0ztuwm">
                                <m> 0.4167</m>
                             </p>
                         </li>
                     </ol>
                 </p>
-                <p>
+                <p xml:id="auto_n38iu8zz">
                   2. Discuss how to use reciprocal tables to find reciprocals of each of the given numbers.
                 </p>
-                <p>
+                <p xml:id="auto_p9hkq7ya">
                   3. Determine the reciprocals of the numbers.
                 </p>
-                <p>
+                <p xml:id="auto_cpprrse4">
                   4. What did you realize?
                 </p>
-                <p>
+                <p xml:id="auto_dkkxes75">
                   5. Share your work with fellow learners.
                 </p>
             </statement>
         </activity>
-        <p>
+        <p xml:id="auto_k5d718wu">
             <m>\textbf{How to find reciprocals of numbers from the table.}</m>
         </p>
-        <p>
+        <p xml:id="auto_453oy37l">
            1. Given a large number e.g <m>1252</m>, express the number in standard form: <m>1.252 \times 10^3</m>.
 
            1. Given a large number e.g <m>1252</m>, express the number in standard form: <m>=1.252 \times 10^3</m>.
         </p>
-        <p>
+        <p xml:id="auto_533prwph">
             2. Next, you find the reciprocal of the number from the reciprocal table as follows.
         </p>
         <image source="reciprocal2.png">
             <shortdescription>sample of the mathematical table</shortdescription>
         </image>
-        <p>
-            <ol marker="a)">
-                <li>
-                    <p>
+        <p xml:id="auto_phbb99dp">
+            <ol xml:id="auto_u6fy60h6" marker="a)">
+                <li xml:id="auto_b4hpd9t1">
+                    <p xml:id="auto_hhpnu37v">
                        Move down the column headed <m>x</m> to locate <m>1.2</m> 
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_rj5srim4">
+                    <p xml:id="auto_x0yyzovs">
                        Move to the right along the row that has <m>1.2</m> to the column headed <m>5</m>.   
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_609dsjin">
+                    <p xml:id="auto_iorlw7jv">
                          Read the number at the intersection of the row and column which is <m>0.8000</m>  
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_qwmjf0t7">
+                    <p xml:id="auto_n3j7817w">
                         Move farther to the right on the same row to the SUBTRACT column headed <m>2</m>.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_u036wpb8">
+                    <p xml:id="auto_wkog345b">
                         Read the number at the intersection of the row and column which is <m>13</m>. 
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_g8tc8o6a">
+                    <p xml:id="auto_l9k7fdws">
                         Subtract the number <m>13</m> from <m> 0.800</m>. While subtracting align <m>13</m> to the right as shown below.
                     </p>
                     <tabular>
@@ -136,241 +136,241 @@
                 </li>
             </ol>
         </p>
-        <p>
+        <p xml:id="auto_dkdvbhbp">
             4.  Calculate the reciprocal of <m>10^3</m>.
         </p>
-        <p>
+        <p xml:id="auto_30s8bi86">
             Since <m>10^3</m> can be written as <m>1000</m> then its reciprocal is <m>\frac{1}{1000}</m>.
         </p>
-        <p>
+        <p xml:id="auto_fj7orn1d">
             5. Multiply <m>0.787</m> by <m>\frac{1}{1000}</m>.
         </p>
-        <p>
+        <p xml:id="auto_mi4yc5qm">
             6. Hence, the reciprocal of <m>1252</m> is given by <m>0.787 \times \frac{1}{1000} = 0.000787</m> 
         </p>
         
-        <example>
+        <example xml:id="auto_qcaqc0yx">
             <statement>
-                <p>
+                <p xml:id="auto_zcyvode0">
                   Use tables to find the reciprocal of <m>0.154</m>. 
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_jgt7xg8d">
            Given <m>0.154</m>, first write it in standard form: <m>1.54 \times 10^{-1}</m>.
         </p>
         <image source="reciprocal2.png">
             <shortdescription>extract of mathematical table</shortdescription>
         </image>
-        <p>
+        <p xml:id="auto_2ejo07m7">
             Then, to locate the reciprocal of the given number:
         </p>
-        <p>
-            <ol marker="i)">
-                <li>
-                    <p>
+        <p xml:id="auto_ddt6tnon">
+            <ol xml:id="auto_8teqjb1d" marker="i)">
+                <li xml:id="auto_id6brt35">
+                    <p xml:id="auto_jiufisra">
                       Move down the column headed <m>x</m> to locate <m>1.5</m>.  
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_yyvmczsv">
+                    <p xml:id="auto_enaewdyu">
                        Move to the right along the row that has <m>1.5</m> to the column headed <m>4</m>. 
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_od8umlty">
+                    <p xml:id="auto_1pa7exxr">
                        Read the number at the intersection of the row and column which is <m>0.6494</m>. 
                     </p>
                 </li>                   
             </ol>
         </p>
-        <p>
+        <p xml:id="auto_2ml2macv">
            Calculate the reciprocal of <m>10^{-1}</m>. 
         </p>
-        <p>
+        <p xml:id="auto_v3hyg9q9">
            Since <m>10^{-1}</m> can be written as <m>\frac{1}{10}</m> then its reciprocal is <m>\frac{10}{1} = 10</m>.
         </p>
-        <p>
+        <p xml:id="auto_cdke1xyc">
             Multiply <m>0.6494</m> by <m>10</m>.
         </p>
-        <p>
+        <p xml:id="auto_b43573ax">
             The reciprocal of <m>0.154</m> is <m>6.494</m>
         </p>
     </solution>
         </example>
-        <example>
+        <example xml:id="auto_02p82z4b">
             <statement>
-                <p>
+                <p xml:id="auto_amsil0z6">
                     Murunga's car consumes <m>\frac{1}{8}</m> liters of fuel per kilometer. Use tables to identify how far Murunga can drive with 1 liter?
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_hoc2mae5">
                     If <m>\frac{1}{8} \text{liters} =1</m>km, 
                 </p>
-                <p>
+                <p xml:id="auto_txcxotje">
                     Then <m> 1 \text{liter}= ?</m> km
                 </p>
-                <p>
+                <p xml:id="auto_5k3yyw6x">
                   To find the distance Murunga drove using <m>1</m> liter, we first convert <m>\frac{1}{8}</m> to a decimal i.e <m>1\div8 = 0.125</m>.
                 </p>
-                <p>
+                <p xml:id="auto_u67pudz1">
                     Next, we write <m>0.125</m> in standard form: <m>1.25 \times 10^{-1}</m>.
                 </p>
                 <image source="reciprocal2.png">
                     <shortdescription>extract of mathematical table</shortdescription>
                 </image>
-                <p>
+                <p xml:id="auto_8s1cm1m4">
                    Move down the column headed <m>x</m> to locate <m>1.2</m>.
                 </p>
-                <p>
+                <p xml:id="auto_06sim888">
                   Move to the right along the row that has <m>1.2</m> to the column headed <m>5</m>.   
                 </p>
-                <p>
+                <p xml:id="auto_fejh6w9g">
                    Read the number at the intersection of the row and column which is <m>0.8000</m>.
                 </p>
-                <p>
+                <p xml:id="auto_k22ctbj9">
                   Calculate the reciprocal of <m>10^{-1}</m>. 
                 </p>
-                <p>
+                <p xml:id="auto_67pxkpaa">
                     Since <m>10^{-1}</m> can be written as <m>\frac{1}{10}</m> then its reciprocal is <m>\frac{10}{1} = 10</m>. 
                 </p>
-                <p>
+                <p xml:id="auto_wuasr39g">
                     Multiply <m>0.8000</m> by <m>10</m>.
                 </p>
-                <p>
+                <p xml:id="auto_y1og5bth">
                    <m>0.8000 \times 10 = 8</m>  
                 </p>
-                <p>
+                <p xml:id="auto_dg9kztlv">
                    Therefore, Murunga can drive <m>8</m> km using <m>1</m> l of fuel.
                 </p>
             </solution>
         </example>
-        <p>
+        <p xml:id="auto_rz5drf7h">
          <m>\textbf{Exercise}</m>
         </p>
-        <p>
+        <p xml:id="auto_3y22n38w">
            1. Find the reciprocals of the following numbers using reciprocal tables:         
         </p>
-        <p>
-          <ol marker="a)" cols="3">
-            <li>
-                <p>
+        <p xml:id="auto_irr9vcdk">
+          <ol xml:id="auto_234sh6uy" marker="a)" cols="3">
+            <li xml:id="auto_hpab3wb5">
+                <p xml:id="auto_1ndrj1cr">
                    <m>4286</m> 
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_767iwam9">
+                <p xml:id="auto_t94azp5f">
                     <m>0.0458</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_3y48jn4a">
+                <p xml:id="auto_ex4dwnoh">
                     <m>0.007582</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_hx0rugc2">
+                <p xml:id="auto_8irg4hm7">
                     <m>2.781</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_mj1x6p9e">
+                <p xml:id="auto_iu8dk1hl">
                     <m>\frac{3}{8}</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_a8hiuweh">
+                <p xml:id="auto_hcs66tnt">
                     <m>\frac{1}{0.1252} + \frac{1}{12.52}</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_vazmrsq7">
+                <p xml:id="auto_rfd2mipo">
                     <m>\frac{4}{0.648}</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_s8twqxci">
+                <p xml:id="auto_q96hy1k2">
                     <m>\frac{6}{0.754} - \frac{1}{75.4}</m>
                 </p>
             </li>
           </ol>
         </p>
-        <p>
+        <p xml:id="auto_t54np1fu">
            2. Use mathematical tables to evaluate each of the following:
         </p>
-        <p>
-            <ol marker="a)" cols="3">
-                <li>
-                    <p>
+        <p xml:id="auto_phz3kkr4">
+            <ol xml:id="auto_0jq5597e" marker="a)" cols="3">
+                <li xml:id="auto_i06mx3j1">
+                    <p xml:id="auto_9ery6sto">
                       <m>\frac{100}{29.56}</m>  
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_h7ogocb7">
+                    <p xml:id="auto_aht3dayb">
                         <m>\frac{1}{\sqrt{0.2704}}</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_0f2omaus">
+                    <p xml:id="auto_wumor5kr">
                         <m>\frac{1}{1.374^2}</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_i3vghoul">
+                    <p xml:id="auto_0grkw7ps">
                         <m>1000 \times \frac{1}{0.7598}</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_sh31g6vv">
+                    <p xml:id="auto_0d22j5l2">
                         <m>\frac{3}{\sqrt{2025}}</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_3gu2jspe">
+                    <p xml:id="auto_3wrvrdux">
                         <m>3.054^2 + \frac{1}{\sqrt {60.84}}</m>
                     </p>
                 </li>
             </ol>
         </p>
-        <p>
+        <p xml:id="auto_d4yj6zf8">
            3. John measures that light takes <m>0.000000455</m> seconds to travel a certain distance.
            Given that frequency is defined as the reciprocal of time, 
            calculate the frequency of the light using mathematical tables.
         </p>
-        <p>
+        <p xml:id="auto_bd58ofrt">
            4. Maria conducted  a survey to find out which games students enjoy. She discovered that <m>0.6</m> of the students preferred playing football. 
               Use mathematical tables to find the reciprocal of <m>0.6</m>.
         </p>
-        <p>
+        <p xml:id="auto_w11wlj0n">
            5. A farmer can plant <m>0.85</m> acres of land in one day. 
            How many days will it take the farmer to plant one acre?(Hint: Use the reciprocal of the planting rate.)Use mathematical tables to find your answer.
         </p>
-        <p>
+        <p xml:id="auto_he4jkmlu">
            6. John can type 80 words per minute.
-           <ol marker="a)" >
-            <li>
-                <p>
+           <ol xml:id="auto_9j0liw4s" marker="a)" >
+            <li xml:id="auto_s6yhzc26">
+                <p xml:id="auto_e0rfx63o">
                     How many minutes does it take him to type one word?  
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_9h17n9ek">
+                <p xml:id="auto_jbln4lv1">
                     Based on your answer, how long will it take him to type a <m>400</m>-word essay?
                 </p>
             </li>
            </ol>
         </p>
-        <p>
+        <p xml:id="auto_tmjwad6v">
            7. A shopkeeper has <m>96</m> apples and packs them in groups of <m>8</m> apples per pack.
-           <ol marker="a)" >
-            <li>
-                <p>
+           <ol xml:id="auto_rj2x6y7e" marker="a)" >
+            <li xml:id="auto_o1ukwm9v">
+                <p xml:id="auto_gaueo5rt">
                     How many packs does the shopkeeper make? 
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_xczo3tp4">
+                <p xml:id="auto_t0n4u3v9">
                     What is the reciprocal of the number of packs?
                 </p>
             </li>
@@ -381,139 +381,139 @@
         <title>Finding reciprocals using a calculator</title>
         
                
-        <activity>
+        <activity xml:id="auto_tm95opdn">
             <statement>
-                <p>
+                <p xml:id="auto_zbz1tyh3">
                     
                 </p>
-                <p>
+                <p xml:id="auto_kxvzw29k">
                    1. Working in groups, use a calculator to work out the reciprocal of <m>151.6</m>
                 </p>
-                <p>
-                    <ol marker="i)">
-                        <li>
-                            <p>
+                <p xml:id="auto_elmhs93x">
+                    <ol xml:id="auto_tb1is6fi" marker="i)">
+                        <li xml:id="auto_4oag1ql4">
+                            <p xml:id="auto_fp0xp1dp">
                                 Press the keys <kbd>1</kbd>, <kbd>÷</kbd>, <kbd>1</kbd> ,<kbd>5</kbd> ,<kbd>1</kbd>, <kbd>.</kbd> ,<kbd>6</kbd> in that order.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_cyewb7qq">
+                            <p xml:id="auto_m09t3myj">
                                Press the key <kbd>=</kbd> 
                             </p>
                         </li>
                     </ol>
                 </p>
-                <p>
+                <p xml:id="auto_wq70pimp">
                     2. Read the displayed result. What is the reciprocal of <m>151.6</m> from the calculator?
                 </p>
-                <p>
+                <p xml:id="auto_3dj7d71x">
                     3. Work out the reciprocal of each of the following numbers using the calculator:
                 </p>
-                <p>
-                    <ol marker="a)" cols="2">
-                        <li>
-                            <p>
+                <p xml:id="auto_7gdl6f3t">
+                    <ol xml:id="auto_ksogfhan" marker="a)" cols="2">
+                        <li xml:id="auto_0r7x6hdw">
+                            <p xml:id="auto_30oxmq0o">
                               <m>0.0038 </m> 
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_s4gznged">
+                            <p xml:id="auto_dayo8mep">
                                 <m>0.5498</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_kewoiq8w">
+                            <p xml:id="auto_778cv213">
                                 <m>\frac{1}{8}</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_k50pb4v8">
+                            <p xml:id="auto_da3k77a4">
                                 <m>564</m>
                             </p>
                         </li>
                     </ol>
                 </p>
-                <p>
+                <p xml:id="auto_ehof2j2h">
                     4. Discuss with other learners how you determine the reciprocal of a number using a calculator.
                 </p>
             </statement>
         </activity>
-             <p> <m>\textbf{Key Takeaway}</m></p>
-                <p>
+             <p xml:id="auto_aidvw83j"> <m>\textbf{Key Takeaway}</m></p>
+                <p xml:id="auto_jkcyzd08">
                 To find reciprocal of a number using a calculator:  
                 </p>
                <image source="/cal.jpeg" width="50%">
                 <shortdescription></shortdescription>
                </image>
-                <p>
-                    <ol>
-                        <li>
-                            <p>
+                <p xml:id="auto_76gs858f">
+                    <ol xml:id="auto_abn6xu34">
+                        <li xml:id="auto_7600hk9j">
+                            <p xml:id="auto_25pjh6yj">
                                 Enter the number into the calculator,
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_zfsrk96v">
+                            <p xml:id="auto_qxpogcns">
                                 Press the reciprocal button <kbd>x⁻¹</kbd> or divide <m>1</m> by the number.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_faax5kyw">
+                            <p xml:id="auto_yhntil2d">
                                 Read the displayed result.
                             </p>
                         </li>
                     </ol>
                 </p>
-                <p>
+                <p xml:id="auto_05djanji">
                     Example: To find the reciprocal of <m>7</m>,
                 </p>
-                <p>
-                    <ol marker="i)">
-                        <li>
-                            <p>
+                <p xml:id="auto_renoelp6">
+                    <ol xml:id="auto_rnic1r14" marker="i)">
+                        <li xml:id="auto_819hybh8">
+                            <p xml:id="auto_41i84l9a">
                             Press the key <kbd>1</kbd>  
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_zj08y488">
+                            <p xml:id="auto_cw5y2z21">
                                 Press the key <kbd>÷</kbd>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_cdz1102v">
+                            <p xml:id="auto_2rwtftmd">
                                 Press the key <kbd>7</kbd>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_7hdiqvq0">
+                            <p xml:id="auto_dhrbhjjg">
                                 Press the key <kbd>=</kbd>
                             </p>
                         </li>
                     </ol>
                 </p>
-                <p>
+                <p xml:id="auto_ozzn45or">
                     Read the displayed result which is <m>0.14285714286</m>. Hence the reciprocal of <m>7</m> given to <m>4</m> decimal places is <m>0.1429</m>.
                 </p>
         
-        <example>
+        <example xml:id="auto_7ovfl8hh">
             <statement>
-                <p>
+                <p xml:id="auto_70q7vzsq">
                     Find the reciprocal of the following using a calculator.
                 </p>
-                <p>
-                    <ol marker="i)" cols="3">
-                        <li>
-                            <p>
+                <p xml:id="auto_ea3fhlup">
+                    <ol xml:id="auto_h256aoeu" marker="i)" cols="3">
+                        <li xml:id="auto_n7l95pe0">
+                            <p xml:id="auto_mw9tozjj">
                               <m> 5.6</m> 
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_fwvsbin9">
+                            <p xml:id="auto_8w4v9w0t">
                                 <m>0.003</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_2j1zjl9p">
+                            <p xml:id="auto_fugbpvgl">
                                 <m>12.8</m>
                             </p>
                         </li>
@@ -521,136 +521,136 @@
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_0j1oiw3j">
                    
                     i)  To find the reciprocal of <m>5.6</m>, press the keys <kbd>1</kbd>, <kbd>÷</kbd>, <kbd>5</kbd>, <kbd>.</kbd> then <kbd>6</kbd>.
                 </p>
-                <p>
+                <p xml:id="auto_6y3ymlq0">
                    Press the key <kbd>=</kbd>
                 </p>
-                <p>
+                <p xml:id="auto_919m1wgp">
                     Read the reciprocal of <m>5.6</m> on the screen of the calculator.
                 </p>
-                <p>
+                <p xml:id="auto_shw3cqd4">
                     Hence the reciprocal of <m>5.6</m> from the calculator is approximately <m>0.1786</m>, when rounded off to <m>4</m> decimal places.
                 </p>
-                <p>
+                <p xml:id="auto_bna1ufks">
                    ii) To calculate the reciprocal of <m>0.003</m> :
                 </p>
-                <p>
+                <p xml:id="auto_9m7ylvwk">
                     Press the keys <kbd>1</kbd>,<kbd>÷</kbd>, <kbd>0</kbd>, <kbd>.</kbd>, <kbd>0</kbd>, <kbd>0</kbd>, then <kbd>3</kbd>.
                 </p>
-                <p>
+                <p xml:id="auto_mnlbwgm7">
                    Press the key <kbd>=</kbd> 
                 </p>
-                <p>
+                <p xml:id="auto_jnj4cbrv">
                     Read the reciprocal of <m>0.003</m> on the screen of the calculator.
                 </p>
-                <p>
+                <p xml:id="auto_bnk7dsvo">
                     Therefore, the reciprocal of <m>0.003</m> from the calculator is: <m>333.333333...</m>. Also written as <m>333.3333</m> when rounded off to <m>4</m> decimal places.
                 </p>
-                <p>
+                <p xml:id="auto_dk08sr4e">
                   iii)  To calculate the reciprocal of <m>12.8</m>:
                 </p>
-                 <p>
+                 <p xml:id="auto_ircumw5q">
                     Press the keys <kbd>1</kbd>, <kbd>÷</kbd>, <kbd>1</kbd>, <kbd>2</kbd>, <kbd>.</kbd> then <kbd>8</kbd>.
                 </p>
-                <p>
+                <p xml:id="auto_tpfcjic5">
                    Press the key <kbd>=</kbd> 
                 </p>
-                <p>
+                <p xml:id="auto_kc1ah9ls">
                     Read the reciprocal of <m>12.8</m> on the screen of the calculator.
                 </p>
-                <p>
+                <p xml:id="auto_9dt7738z">
                     Hence the reciprocal of <m>12.8</m> from the calculator is: <m>0.078125</m>.
                 </p>
             </solution>
         </example>
-        <exercise>
+        <exercise xml:id="auto_ywd9t7td">
             <title>Using a Calculator to Find Reciprocals</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_t5wxzrd4">
+                <p xml:id="auto_pujg9q64">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="calculator-reciprocal" source="stack/1-0-Numbers-Algebra/Real-Numbers/Finding-reciprocals-using-a-calculator/Using-a-calculator-to-find-the-reciprocal-of-a-number.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_skholwm7">
             <title>Finding Reciprocals of Rational and Irrational Numbers</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_e7evb30n">
+                <p xml:id="auto_ia4uzsdd">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="calculator-rational-irrational" source="stack/1-0-Numbers-Algebra/Real-Numbers/Finding-reciprocals-using-a-calculator/Finding-reciprocals-of-rational-and-irrational-numbers-using-a-c.xml"/>
         </exercise>
-        <p>
+        <p xml:id="auto_ozp5yyje">
          <m>\textbf{Exercise}</m>
         </p>
-        <p>
+        <p xml:id="auto_rtanv7p7">
           1. Find the reciprocal of the following numbers using a calculator:
         </p>
-        <p>
-            <ol marker="a)" cols="4">
-                <li>
-                    <p>
+        <p xml:id="auto_5p3ffv23">
+            <ol xml:id="auto_mb1nseqp" marker="a)" cols="4">
+                <li xml:id="auto_ivzio881">
+                    <p xml:id="auto_800xilfl">
                         <m>8</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_ymu40zca">
+                    <p xml:id="auto_jnqjqqly">
                         <m>125</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_dxz5j41w">
+                    <p xml:id="auto_lnv3jna0">
                         <m>598</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_ffgkyk1k">
+                    <p xml:id="auto_736sqc63">
                         <m>8638</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_il9iy9jk">
+                    <p xml:id="auto_lrbenuao">
                         <m>8.861</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_asg19n1s">
+                    <p xml:id="auto_q4a0y3u0">
                         <m>0.00067</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_cow7lsed">
+                    <p xml:id="auto_fxxugbw8">
                         <m>0.01467</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_n0hc3a16">
+                    <p xml:id="auto_hcg69kgr">
                        <m> 0.4875</m>
                     </p>
                 </li>
             </ol>
         </p>
-        <p>
+        <p xml:id="auto_i9xnb5gd">
          2. A school cafeteria has <m>8</m> large trays of food to serve equally among the students. 
           To find out how much food each student will get per tray, the cafeteria manager needs to calculate the reciprocal of <m>8</m>.
           Using a calculator, how can the manager find the reciprocal of <m>8</m>, and what is the answer?
         </p>
-        <p>
+        <p xml:id="auto_7sm46ep0">
           3. A group of friends has <m>5</m> bottles of juice to share equally. Use a calculator to determine how much juice each person gets per bottle.
         </p>
-        <p>
+        <p xml:id="auto_l81r37zo">
           4. If a machine completes a task in <m>6</m> hours, its work rate per hour is the reciprocal of the time. 
            Use a calculator to determine the reciprocal and explain what it represents.
         </p>
-        <p>
+        <p xml:id="auto_0hrcipht">
           5. A car travels <m>12</m> kilometers on <m>1</m> liter of fuel. Use a calculator to find out liters of fuel needed per kilometer.
         </p>
-        <p>
+        <p xml:id="auto_bz5j5q8h">
           6.  Write down <m>3</m> numbers and work out their reciprocals using a calculator.
         </p>
     </subsubsection>

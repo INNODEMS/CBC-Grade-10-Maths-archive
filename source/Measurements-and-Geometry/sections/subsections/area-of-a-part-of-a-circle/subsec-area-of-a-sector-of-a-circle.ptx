@@ -1,27 +1,27 @@
 <subsection xml:id="subsec-area-of-a-sector-of-a-circle">
     <title>Area of a Sector of a Circle</title>
     
-    <activity>
-        <p>
+    <activity xml:id="auto_108lbvx4">
+        <p xml:id="auto_afcvcht4">
             <m>\textbf{Work in groups}</m>
         </p>
-        <p>
+        <p xml:id="auto_8ikk61t3">
             <term>What you require:</term>
         </p>
-        <p>
+        <p xml:id="auto_6grbo6oj">
             A graph paper and a razorblade or a pair of scissor✂️
         </p>
-        <p>
-            <ol marker="(i)">
-                <li>
-                    <p>
+        <p xml:id="auto_oxgcr881">
+            <ol xml:id="auto_6z8g5tb3" marker="(i)">
+                <li xml:id="auto_jm0mv7oq">
+                    <p xml:id="auto_vrm8a582">
                         Draw a circle of radius <m>7 \, cm</m> on a graph paper.
                     </p>
                 </li>
-                <li>Cut out the circle along its boundary.</li>
-                <li>Mark the centre of the circle.</li>
-                <li>
-                    <p>
+                <li xml:id="auto_szxzq7jo">Cut out the circle along its boundary.</li>
+                <li xml:id="auto_un87xpph">Mark the centre of the circle.</li>
+                <li xml:id="auto_90t5myka">
+                    <p xml:id="auto_6t1onewd">
                         Measure an angle of <m>30^\circ</m> at the centre and cut 
                         out as shown.
                     </p>
@@ -54,21 +54,21 @@
 
                     </image>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_vttael96">
+                    <p xml:id="auto_vqplrxud">
                         Estimate the area by counting the number of squares enclosed by the arc and the 
                         two radii of the circle.
                     </p>
                 </li>
-                <li>Express the angle of the sector (<m>30^\circ</m>) 
+                <li xml:id="auto_k9qzggg0">Express the angle of the sector (<m>30^\circ</m>) 
                 as a fraction of the angle at the centre of the circle (<m>360^\circ</m>).</li>
-                <li>
-                    <p>
+                <li xml:id="auto_jn4ne7bf">
+                    <p xml:id="auto_esoccr99">
                         Multiply the fraction obtained in (6) by the area of the circle.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_sdp0gakf">
+                    <p xml:id="auto_1gpg4v7l">
                         Discuss and share the result with other groups.
                     </p>
                 </li>
@@ -76,21 +76,21 @@
         </p>
         
     </activity>
-    <p>
+    <p xml:id="auto_e6kc133e">
         <m>\textbf{Key Takeaway}</m>
     </p>
     
-    <p>
+    <p xml:id="auto_9jnbl9q0">
         A <m>\textbf{sector}</m> is a region bounded by two radii and an arc.
     </p>
-    <p>
+    <p xml:id="auto_ln4dtt7f">
         <term>Minor sector</term> is one whose area is less than a half of the area of the circle.
     </p>
-    <p>
+    <p xml:id="auto_d1flh124">
         <term>Major sector</term> is onewhose area is greater than a half of the 
         area of the circle.
     </p>
-    <p>
+    <p xml:id="auto_s3jkxfhk">
         See the figure below;
     </p>
     <image width="80%">
@@ -121,54 +121,54 @@
         
     </image>
         
-    <p>
+    <p xml:id="auto_0r8he2tr">
         <term>The Area of a Sector</term>
     </p>
     
-    <p>
+    <p xml:id="auto_5mv2smk7">
         <md>
             <mrow> \text{Area of a Sector}=\amp \frac{\theta}{360} \times  \pi r^2</mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_1ppjilbw">
         where:
     </p>
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_e5j2e309">
+        <ul xml:id="auto_mzt9m6x6">
+            <li xml:id="auto_gsevfnvi">
+                <p xml:id="auto_rifvohx3">
                     <m>\theta</m> is in degrees,
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_iztrizgr">
+                <p xml:id="auto_1wylr3wz">
                     <m>r</m> is the radius of the circle,
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_sxpw8td9">
+                <p xml:id="auto_m3kz2fwf">
                     <m>\pi \,≈ \,3.142\, \text{or} \, \frac{22}{7}.</m>
                 </p>
             </li>
         </ul>
     </p>
     
-    <example>
+    <example xml:id="auto_qpv27m9c">
         <statement>
-            <p>
+            <p xml:id="auto_k5t1embo">
                 Find the area of a sector of a circle of 
                 radius <m>7 \,cm</m> if the angle subtended at the 
                 centre is <m> 90^\circ</m>.
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_18igr5bn">
                 The values given are, <m>\theta=90^\circ \, , \, r= 7\,cm</m>
             </p>
-            <p>
+            <p xml:id="auto_ckcgams2">
                 <m>\text{Area}= \frac{\theta}{360} \times \pi r^2</m>
             </p>
-            <p>
+            <p xml:id="auto_buzh9jli">
                 <md>
                     <mrow> \text{Area}=\amp \frac{90}{360} \times \frac{22}{7} \times  ( 7^2)</mrow>
                     <mrow> =\amp \frac{1}{4} \times \frac{22}{7} \times 49 </mrow>
@@ -178,9 +178,9 @@
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_l3n43lr4">
         <statement>
-            <p>
+            <p xml:id="auto_8ad9lbqz">
                 Find the area of a sector of a circle shown below;(use <m>\pi=3.142</m>) 
                 
             </p>
@@ -210,13 +210,13 @@
             </image>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_tqgmj386">
                 The values given are, <m>\theta=45^\circ \, , \, r= 10\,cm</m>
             </p>
-            <p>
+            <p xml:id="auto_mx7b363z">
                 <m>\text{Area}= \frac{\theta}{360} \times \pi r^2</m>
             </p>
-             <p>
+             <p xml:id="auto_1rdpsjbn">
                 <md>
                     <mrow> \text{Area}\amp \frac{45}{360} \times 3.142 \times  ( 10^2)</mrow>
                     <mrow> =\amp \frac{1}{8} \times 3.142 \times 100 </mrow>
@@ -227,9 +227,9 @@
             
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_v81ngv5v">
         <statement>
-            <p>
+            <p xml:id="auto_gway6bh0">
                 The shaded region in the figure
                 below shows the area swept out on a
                 flat windscreen by a wiper.
@@ -270,28 +270,28 @@
             </image>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_r600w5cv">
                 The area of the rigion is goten by subtracting the <m>\textbf{Area of the smaller sector}</m> 
                 from <m>\textbf{Area of the larger sector}</m> .
             </p>
-            <p>
+            <p xml:id="auto_4sxe3pp9">
                 Use <m>\text{Area}= \frac{\theta}{360} \times \pi r^2</m>
             </p>
-            <p>
+            <p xml:id="auto_3vihmsrq">
                 <m>\textbf{Area of the larger sector}</m> 
             </p>
-            <p>
+            <p xml:id="auto_2v4w3g6o">
                 <md>
                     <mrow>R= \amp 16\,cm + 4\,cm </mrow>
                     <mrow>= \amp 20\,cm </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_fbikvn8e">
                 <md>
                     <mrow>\theta= \amp 120^\circ </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_e2e522ul">
                 <md>
                     <mrow> A=\amp \frac{120}{360} \times \frac{22}{7} \times  20^2 </mrow>
                     <mrow> =\amp \frac{1}{3} \times \frac{22}{7} \times 400</mrow>
@@ -299,21 +299,21 @@
                     
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_8lpij5ha">
                 <m>\textbf{Area of the smaller sector}</m> 
             </p>
-            <p>
+            <p xml:id="auto_c6xkwihv">
                 <md>
                     <mrow>r= \amp 16\,cm  </mrow>
                     
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_05mjor3a">
                 <md>
                     <mrow>\theta= \amp 120^\circ </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_kkirr1wg">
                 <md>
                     <mrow> A=\amp \frac{120}{360} \times \frac{22}{7} \times  16^2 </mrow>
                     <mrow> =\amp \frac{1}{3} \times \frac{22}{7} \times 256</mrow>
@@ -321,10 +321,10 @@
                     
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_r915n9d5">
                 Therefore,
             </p>
-            <p>
+            <p xml:id="auto_agjhswun">
                 <md>
                     <mrow> \text{Area of the region}=\amp \textbf{Area of the larger sector} -\textbf{Area of the smaller sector}</mrow>
                     <mrow> =\amp 419.047619 \,cm^2- 268.19047  \,cm^2</mrow>
@@ -333,55 +333,55 @@
             </p>
         </solution>
     </example>
-    <p>
+    <p xml:id="auto_uenjrc9e">
         <m>\textbf{Exercises}</m>
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_fz6aaken">
+        <ol xml:id="auto_vngq0vd2">
+            <li xml:id="auto_lnf2aoix">
+                <p xml:id="auto_x6e1hfs5">
                     A sector of a circle of radius <m>r</m>is
                     subtended at the centre by an angle
                     of <m>\theta</m>. Calculate the area of the sector
                     if:
                 </p>
-                <p>
-                    <ol marker="(a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_zf50h238">
+                    <ol xml:id="auto_idz8n6xx" marker="(a)">
+                        <li xml:id="auto_nu9jzidh">
+                            <p xml:id="auto_a3752xvj">
                                 <m>r=10\,m ,\quad \theta=264^\circ</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_v54br685">
+                            <p xml:id="auto_fawrl5t7">
                                 <m>r=8.4\,cm ,\quad \theta=40^\circ</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_darngtdc">
+                            <p xml:id="auto_fhszwg99">
                                 <m>r=1.4\,cm ,\quad \theta=80^\circ</m>
                             </p>
                         </li>
                     </ol>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_rv19bt6p">
+                <p xml:id="auto_cbwngvjg">
                     The area of a sector of a circle is <m> \,cm^2</m>
                     . Find the radius of the circle if the
                     angle subtended at the centre is <m>140^\circ</m>. (Take <m>\pi= \frac{22}{7}</m>)
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_hv9tyeim">
+                <p xml:id="auto_h7cw0o10">
                     A goat is tethered at the corner of a
                     fenced rectangular grazing field. If
                     the length of the rope is <m>21 \,m</m>, what
                     is its grazing area?
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_h9naboi7">
+                <p xml:id="auto_3gw31pxb">
                     Shown below is a sector of a circle, with radius <m>x\,cm</m> 
                 </p>
                 <image width="60%">
@@ -407,15 +407,15 @@
                     
                 </image>
 
-                <p>
+                <p xml:id="auto_949s1e8r">
                     The area of the sector is <m>18 \pi \,cm^2</m>
                 </p>
-                <p>
+                <p xml:id="auto_p09jxfay">
                     Find the length of <m>x</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_vwvb63ed">
+                <p xml:id="auto_7zw0q3r2">
                     A sector has an angle of <m>\frac{\pi}{3}</m> radians and a radius of <m>8 \,cm</m>. Find its area.
                 </p>
             </li>

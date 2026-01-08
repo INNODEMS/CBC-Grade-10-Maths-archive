@@ -1,8 +1,8 @@
 <subsection xml:id="subsec-Rotation-on-different-planes">
     <title>Rotation on Different Planes</title>
 
-    <introduction>
-        <p>
+    <introduction xml:id="auto_j0rd2h04">
+        <p xml:id="auto_t27bpsno">
             Rotation on different planes" refers to the concept of rotating an object or point around various axes within different planes in a three-dimensional space.
         </p>
     </introduction>
@@ -10,36 +10,36 @@
     <subsubsection xml:id="subsubsec-rotation-in-the-cartesian-plane">
         <title>Rotation in the Cartesian Plane</title>
 
-        <activity>
-            <introduction>
-                <p>
+        <activity xml:id="auto_tqpddpji">
+            <introduction xml:id="auto_f6jmxza5">
+                <p xml:id="auto_pmpive49">
                     <alert>Work in pairs</alert>
                 </p>
             </introduction>
 
-            <task>
+            <task xml:id="auto_wu7orxlz">
                 <statement>
-                    <p>
+                    <p xml:id="auto_pin4n8jf">
                         Draw a large <m>X-</m> axis (horizontal) and <m>Y-</m> axis (Vertical) on a graph of paper. Mark the origin <m>(0,0)</m> where the two axis meet.
                     </p>
                 </statement>
             </task>
 
-            <task>
+            <task xml:id="auto_x1xqifik">
                 <statement>
-                    <p>
+                    <p xml:id="auto_w3e2fibd">
                         Pick any point <m>P\, (x,y)</m>  and plot this point on the plane and label it for example let;s use <m>P\, (3,2)</m>.
                     </p>
                 </statement>
             </task>
 
-            <task>
+            <task xml:id="auto_52q2yu9d">
                 <statement>
-                    <p>
+                    <p xml:id="auto_y3wh9euv">
                         Rotate the point in a counterclockwise direction around the origin with different angles as shown below:
                     </p>
 
-                    <p>
+                    <p xml:id="auto_l6va6piy">
                          <me>(i) \textbf{+90°}</me>
                     </p>
 
@@ -47,7 +47,7 @@
                         <shortdescription></shortdescription>
                     </image>
 
-                    <p>
+                    <p xml:id="auto_bwkhfi9r">
                         <me>(ii)  \textbf{+180°}</me>
                     </p>
 
@@ -55,7 +55,7 @@
                         <shortdescription></shortdescription>
                     </image>
 
-                    <p>
+                    <p xml:id="auto_xgtj1gzr">
                          <me>(iii) \textbf{+270°}</me>
                     </p>
 
@@ -63,7 +63,7 @@
                         <shortdescription></shortdescription>
                     </image>
 
-                    <p>
+                    <p xml:id="auto_udq53tf3">
                          <me>(iv) \textbf{+360°}</me>
                     </p>
 
@@ -73,12 +73,12 @@
                 </statement>
             </task>
 
-            <task>
-                <statement><p>
+            <task xml:id="auto_hj90fd9c">
+                <statement><p xml:id="auto_up66wt0f">
                        Similary rotate the point in a clockwise direction around the origin with different angles as shown below:
                     </p>
 
-                    <p>
+                    <p xml:id="auto_ioznzz7g">
                          <me>(i) \textbf{-90°}</me>
                     </p>
 
@@ -86,7 +86,7 @@
                         <shortdescription></shortdescription>
                     </image>
 
-                    <p>
+                    <p xml:id="auto_vn0dtloa">
                         <me>(ii)  \textbf{=-180°}</me>
                     </p>
 
@@ -94,7 +94,7 @@
                         <shortdescription></shortdescription>
                     </image>
 
-                    <p>
+                    <p xml:id="auto_04ugruuh">
                          <me>(iii) \textbf{-270°}</me>
                     </p>
 
@@ -102,7 +102,7 @@
                         <shortdescription></shortdescription>
                     </image>
 
-                    <p>
+                    <p xml:id="auto_0n5trdyk">
                          <me>(iv) \textbf{-360°}</me>
                     </p>
 
@@ -113,31 +113,31 @@
             </task>
         </activity>
 
-          <p>
+          <p xml:id="auto_x4oy7afs">
               <m>\textbf{Key Takeaway}</m>
         </p>
 
-        <p>
-            <ol marker="(a.)">
-                <li>
-                    <p>
+        <p xml:id="auto_xbffh37o">
+            <ol xml:id="auto_q5zr92wu" marker="(a.)">
+                <li xml:id="auto_m8igyvng">
+                    <p xml:id="auto_lh5yfs73">
                         The image of point <m>P</m> remains the same when rotated through <m>\pm\, 180^\circ</m> (clockwise or counterclockwise) about the origin.
                     </p>
                 </li>
 
-                <li>
-                    <p>
+                <li xml:id="auto_3ky8qxfg">
+                    <p xml:id="auto_7r6673wz">
                         A rotation through <m>\pm\, 360^\circ</m> and <m>0^\circ</m> about the origin does not change the position of the object.
                     </p>
                 </li>
             </ol>
         </p>
 
-        <p>
+        <p xml:id="auto_ax4681rt">
             In summary, a point <m>(p,q)</m> which is rotated through the indicated angles about the origin is shown in the table below.
         </p>
 
-        <table>
+        <table xml:id="auto_x9nsym9a">
             <title></title>
             <tabular top="medium" bottom="medium" left="medium" right="medium">
                 <row>
@@ -167,7 +167,7 @@
         </table>
 
 
-        <p>
+        <p xml:id="auto_fz7lv60t">
             The figure below shows triangle <m>ABC</m> and its images after rotations about the origin with different angles of rotation (<m>90^\circ</m>, <m>180^\circ</m>, <m>270^\circ</m> and <m>360^\circ</m>).
         </p>
             <figure xml:id="rotation-of-different-angles">
@@ -177,7 +177,7 @@
                 </image>
             </figure>
 
-        <table>
+        <table xml:id="auto_1zf2sj09">
             <title></title>
             <tabular top="medium" left="medium" right="medium">
                 <row>
@@ -267,23 +267,23 @@
         </table>
 
       
-        <p>
+        <p xml:id="auto_cp0aw9iu">
             <m>\textbf{Rotation of Points by a Given Angle Around a Specified Center}</m>
         </p>
 
-        <p>
+        <p xml:id="auto_pg9sgk07">
             Consider a point <m>A\, (4,3)</m> .We are required to finding the coordinates of its image after a Rotation taking the centre to be <m>(1,2)</m> and angle of rotation to be <m>90^\circ</m> ;
         </p>
 
-        <p>
+        <p xml:id="auto_xw5r3ilv">
             <m>(4,3)</m> is mapped onto <m>(0,5)</m>.
         </p>
 
-        <p>
+        <p xml:id="auto_o4ejp3sf">
             Given the point <m>(4,3)</m> and the centre of rotation <m>(1,2)</m>, To obtain this point <m>(0,5)</m> without a graph, We follow this steps;
         </p>
 
-        <p>
+        <p xml:id="auto_mhqwzx0t">
             <md>
                 <mrow>\text{x-coordinate}= \amp 1-(3-2)=0</mrow>
                 <mrow>\text{y-coodinate}= \amp 2+(4-1)=5</mrow>
@@ -291,23 +291,23 @@
             </md>
         </p>
 
-        <p>
+        <p xml:id="auto_noxzkihv">
             from the given points, for point <m>(4,3)</m>,We let <m>p=4</m> and <m>q=3</m> and for the given centre <m>(1,2)</m> we let <m>x=1</m> and <m>y=2</m>.
         </p>
 
-        <p>
+        <p xml:id="auto_3l0y62ra">
              <m>\textbf{In general a point (p,q) rotated through 90° about the centre (x,y) is mapped on to the point (x-(q-y)\, ,y+(p-x))}</m>
         </p>
 
-        <p>
+        <p xml:id="auto_0qzfpo6a">
             Considering the same point <m>P</m>, but now the angle of rotation to be <m>180^\circ</m>; To find the coordinates of its image we follow the following steps:
         </p>
 
-        <p>
+        <p xml:id="auto_nkhz90lg">
             Given the point <m>(4,3)</m> and the centre of rotation <m>(1,2)</m>, To find the point of the image we follow the following steps;
         </p>
 
-        <p>
+        <p xml:id="auto_4zaxkq35">
             <md>
                 <mrow>\text{x-coordinate}= \amp (2 \times 1) -4</mrow>
                 <mrow>= \amp -2</mrow>
@@ -317,34 +317,34 @@
             </md>
         </p>
 
-        <p>
+        <p xml:id="auto_a405c4xf">
             <m>\textbf{In general a point (p,q) rotated through 180° about the centre (x,y) is mapped on to the point (2x-p\, ,2y-q)}</m>
         </p>
 
-        <example>
+        <example xml:id="auto_ja2f7rs3">
             <statement>
-                <p>
+                <p xml:id="auto_z7yyo8zr">
                     
                 </p>
-                <p>
+                <p xml:id="auto_39sbfxbt">
                     A triangle <m>ABC</m> with coordinates <m>A\,(2,1)</m>, <m>B\, (3,2)</m> and <m>C\, (3,4)</m> is rotated through the centre and angle of <m>90^\circ</m> in a clockwise direction.Find the coordinates of its image
                 </p>
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_j7r5io4b">
                     Since triangle <m>ABC</m> is rotated in a clockwise direction with an angle of <m>90^\circ</m> through the origin, then the angle of rotation is <m>-90^\circ</m>
                 </p>
 
-                <p>
+                <p xml:id="auto_ejnzzth6">
                     According to the rule, If we have our points <m>(p,q)</m> which will be mapped to <m>(q,-p)</m> if rotated through the centre and angle of rotation is <m>-90^\circ</m>
                 </p>
 
-                <p>
+                <p xml:id="auto_kw5dzaf4">
                     Therefore, we will individually apply the rotation formula to all three given points.
                 </p>
 
-                <p>
+                <p xml:id="auto_9c2s2ozx">
                     <md>
                         <mrow>A (2,1) \rightarrow\amp A'(1,-2)</mrow>
                         <mrow>B (3,2) \rightarrow\amp B'(2,-3)</mrow>
@@ -352,7 +352,7 @@
                     </md>
                 </p>
 
-                <p>
+                <p xml:id="auto_qk62dweh">
                      The coordinates of triangle <m>A'B'C'</m> are <m>A'\, (1,-2)</m>, <m>B'\, (2,-3)</m> and <m>C'\, (4,-3)</m>
                 </p>
             </solution>
@@ -360,71 +360,71 @@
 
         <exercises xml:id="exercises-rotation-on-different-planes">
 
-        <exercise>
-            <p>
+        <exercise xml:id="auto_s35jlri0">
+            <p xml:id="auto_c2n6t1bg">
                 A point <m>P\, (4,3)</m> maps onto <m>P'\, (-1,4)</m> under a rotation R centre <m>(1,1)</m>. Find the angle of rotation.
             </p>
         </exercise>
 
-        <exercise>
-            <p>
+        <exercise xml:id="auto_mqm2bj81">
+            <p xml:id="auto_ljmgx0rs">
                 Describe the rotation which maps the rectangle whose verticies are <m>P\, (2,2)</m>, <m>Q\, (6,2)</m>, <m>R\,(6,4)</m> and <m>S\, (2,4)</m> onto a rectangle whose verticies are <m>P'\,(2,-2)</m>, <m>Q'\,(2,-6)</m>, <m>R'\,(4,-6)</m> and <m>S'\, (4,-2)</m>
             </p>
         </exercise>
 
-        <exercise>
-            <p>
+        <exercise xml:id="auto_bviv5dy2">
+            <p xml:id="auto_ap0mdb9s">
                 Give the coordinates of the image of each of the following points when rotated through <m>180^\circ</m> in a clockwise direction about <m>(2,1)</m>
             </p>
 
             <sidebyside>
-                <p>
+                <p xml:id="auto_wc63qgtm">
                     (a)  (4,-2)
                 </p>
 
-                <p>
+                <p xml:id="auto_scw3qsrg">
                     (b)  (-2,2)
                 </p>
 
-                <p>
+                <p xml:id="auto_x6uslvtq">
                     (c)  (4,4)
                 </p>
 
-                <p>
+                <p xml:id="auto_xkr1a5qq">
                     (d)  (-2,-1)
                 </p>
 
-                <p>
+                <p xml:id="auto_mp91y636">
                     (e)  (-3,2)
                 </p>
             </sidebyside>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_fpdkdz1u">
             <statement>
-                <p>
+                <p xml:id="auto_oyatdzzy">
                     Find the coordinates of the verticies of the image of a triangle whose verticies are <m>P\, (-4,6)</m>, <m>Q\, (-4,2)</m> and <m>R\, (-2,2)</m> when rotated about the origin through:
                 </p>
 
                 <sidebyside>
-                    <p>
+                    <p xml:id="auto_wvemblo2">
                     (a) <m>-90^\circ</m>
                 </p>
 
-                <p>
+                <p xml:id="auto_9ts853ln">
                     (b) <m>-180^\circ</m>
                 </p>
 
-                <p>
+                <p xml:id="auto_3k3pdajl">
                     (c) <m>270^\circ</m>
                 </p>
                 </sidebyside>
             </statement>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_i0ww4x8q">
             <statement>
-                <p>
+                <p xml:id="auto_hx5dvd5g">
                     The parallelogram whose verticies are <m>A\, (4,4)</m>, <m>B\, (8,4)</m>, <m>C\, (2,2)</m> and <m>D\, (6,2)</m> is rotated to give an image whose verticies are <m>A'\, (4,-2)</m>, <m>B'\, (4,-6)</m>, <m>C'\, (2,0)</m> and <m>D'\, (2,-4)</m>. Find the centre and angle of rotation.
                 </p>
             </statement>

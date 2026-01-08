@@ -1,8 +1,8 @@
 <section xml:id="sec-quadratic-expressions-and-equations-1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Quadratic Expressions and Equations 1</title>
     
-    <introduction>
-        <p>
+    <introduction xml:id="auto_asrknf8b">
+        <p xml:id="auto_lfuenaur">
             In this section, we will explore quadratic expressions and equations, 
             which are important concepts in algebra. Quadratics might sound complicated, 
             but they are actually all around us, 
@@ -11,35 +11,35 @@
             like calculating areas. You will also learn different ways to solve these equations, such as factorization. 
             By the end, you will not only know how to solve quadratic equations but also understand how they apply to everyday problems.
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_comqesnm">
+            <ul xml:id="auto_kegp6i69">
+                <li xml:id="auto_ch9bbo1y">
+                    <p xml:id="auto_oyqljfbw">
                         Define quadratic expressions and equations.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_x8glzboh">
+                    <p xml:id="auto_srhm7xo5">
                         Derive quadratic identities from the concept of area.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_ok264mym">
+                    <p xml:id="auto_jtjxlk06">
                         Solve quadratic equations by factorization.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_99moes7e">
+                    <p xml:id="auto_qjuptu4h">
                         Derive quadratic formula and use it to solve quadratic equations.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_yzfgx1u2">
+                    <p xml:id="auto_p3zo8x52">
                         Form quadratic equations different in different situations.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_rpd58sfw">
+                    <p xml:id="auto_49flkqdo">
                         Explore use of quadratic equations in real life situations.
                     </p>
                 </li>

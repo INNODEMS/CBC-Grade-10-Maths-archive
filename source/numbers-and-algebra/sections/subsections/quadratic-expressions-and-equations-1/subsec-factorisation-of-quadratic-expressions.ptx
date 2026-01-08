@@ -1,7 +1,7 @@
 <subsection xml:id="subsec-factorization-quadratic-expressions-in-different-situations" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Factorisation Of Quadratic Expressions.</title>
-    <introduction>
-        <p>
+    <introduction xml:id="auto_oaukgeyv">
+        <p xml:id="auto_mqnovuwx">
             Factorisation is the process of breaking down a quadratic expression into a product of simpler binomials.
         </p>
     </introduction>

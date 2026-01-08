@@ -1,7 +1,7 @@
 <section xml:id="sec-real-numbers" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Real Numbers</title>
-    <introduction>
-         <p>
+    <introduction xml:id="auto_pj7lqvtf">
+         <p xml:id="auto_91g1rx2d">
         Real numbers represented as <m>\mathbb{R}</m> are a set of numbers that include all rational and irrational numbers. They can be positive, negative, or zero, and can be represented on the number line.
         The table below shows classification of real numbers with examples.
     </p>
@@ -38,13 +38,13 @@
     <!-- <image source="/Real_Number_Classification.png">
         <shortdescription></shortdescription>
     </image> -->
-    <p>
+    <p xml:id="auto_xfmvp4qg">
         <m>\textbf{NOTE:}</m> Real numbers do not include complex numbers like the square root of negative one <m> \left(    \sqrt{-1}   \right) </m>.
     </p>
-    <p>
+    <p xml:id="auto_epoigite">
         <m>{\color{blue}\text{How do we use real numbers in day-to-day activities?}}</m>
     </p>
-    <p>
+    <p xml:id="auto_32imi3gx">
         We use real numbers in everyday life for tasks such as managing finances while budgeting or shopping, measuring ingredients for cooking, tracking time and distance when traveling, and interpreting data on digital devices.
     </p>
     </introduction>

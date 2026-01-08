@@ -1,69 +1,69 @@
 <subsubsection xml:id="subsubsec-factorisation-when-the-coefficient-of-x-squared-is-not-one" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Factorisation When The Coefficient Of <m>x^2</m> Is Not One.</title>
-    <p>
+    <p xml:id="auto_wke8z7ye">
         The general form of a quadratic expression is <m>ax^2 + bx + c</m>, where <m>a</m>, <m>b</m> and <m>c</m> are constants. 
     </p>
-    <p>
+    <p xml:id="auto_66xazu7e">
         In this section we are going to discuss how to factorise a quadratic expression when the <m>a</m> in <m>ax^2 + bx + c</m> is not equal to <m>1</m>.
     </p>
-    <p>
+    <p xml:id="auto_kzp5fqms">
         Consider the following identities:
-        <ol marker="(a)">
-            <li>
-                <p>
+        <ol xml:id="auto_9pwumbh4" marker="(a)">
+            <li xml:id="auto_5yoy3yv1">
+                <p xml:id="auto_oyarizcd">
                     <m>(3x + 2)(2x + 1)</m>
                 </p>
-                <p>
+                <p xml:id="auto_wfr7i8yc">
                     <me>
                         = (3x \times 2x) + (3x \times 1) + (2 \times 2x) + (2 \times 1)
                     </me>                    
                 </p>
-                <p>
+                <p xml:id="auto_kmh284c6">
                     <me>
                         = 6x^2 + 3x + 4x + 2
                     </me>                    
                 </p>
-                <p>
+                <p xml:id="auto_8tb0z5di">
                     <me>
                         = 6x^2 + 7x + 2
                     </me>                    
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_j6hf54ht">
+                <p xml:id="auto_v3zvfy7r">
                     <m>(3x - 2)(4x - 3)</m>
                 </p>
-                <p>
+                <p xml:id="auto_3it7sea2">
                     <me>
                         = (3x \times 4x) - (3x \times 3) - (2 \times 4x) + (2 \times 3)
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_w730c46b">
                     <me>
                         = 12x^2 - 9x - 8x + 6
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_3f793cyr">
                     <me>
                         = 12x^2 - 17x + 6
                     </me>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_d424cifi">
+                <p xml:id="auto_mdksifdq">
                     <m>(2x + 3)(3x - 4)</m>
                 </p>
-                <p>
+                <p xml:id="auto_hra51tz2">
                     <me>
                         = (2x \times 3x) - (2x \times 4) + (3 \times 3x) - (3 \times 4)
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_c993u8kc">
                     <me>
                         = 6x^2 - 8x + 9x - 12
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_zoha721e">
                     <me>
                         = 6x^2 + x - 12
                     </me>
@@ -72,70 +72,70 @@
         </ol>
     </p>
 
-    <p>
+    <p xml:id="auto_twk67f0n">
         From the above examples, we can see that the factorisation of a quadratic expression when the coefficient of <m>x^2</m> is not one 
         is similar to the factorisation of a quadratic expression when the coefficient of <m>x^2</m> is one.
     </p>
-    <p>
+    <p xml:id="auto_qhtklj2t">
         Factors are multiplied to get the final expresions on the righthand side (RHS) of the equations. 
     </p>
 
-    <investigation>
-    <p>
+    <investigation xml:id="auto_5jj20s7a">
+    <p xml:id="auto_7ej35qzk">
         
     </p>
-        <p>
+        <p xml:id="auto_3nxql2c0">
             Given the quadratic expressions on the right-hand side of the equation, 
             how can you be able factor them?
         </p>
     </investigation>
-    <p>
+    <p xml:id="auto_145blvvl">
         Consider the expression <m>6x^2 + 7x + 2</m>.
     </p>
-    <p>
+    <p xml:id="auto_j2v7w6uq">
         The problem can factorised as follows: 
     </p>
-    <p>
-        <ol marker="(i)">
-            <li>
-                <p>
+    <p xml:id="auto_n6bymvlm">
+        <ol xml:id="auto_2odgjulj" marker="(i)">
+            <li xml:id="auto_slliyyeq">
+                <p xml:id="auto_sjtr4gbl">
                     Look for two numbers such that:
-                    <ol>
-                        <li>
-                            <p>
+                    <ol xml:id="auto_355l5mb4">
+                        <li xml:id="auto_f62nprul">
+                            <p xml:id="auto_kx77s55a">
                                 Their product is equal to the product of the coefficient of <m>x^2</m> and the constant term, i.e. <m>6 \times 2 = 12</m>.
                             </p>
-                            <p>
+                            <p xml:id="auto_bjwdwlzs">
                                 In this case <m>6</m> is the coefficient of <m>x^2</m> and <m>2</m> is constant term.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ihio58zj">
+                            <p xml:id="auto_b7nz70v5">
                                 Their sum is <m>7</m>, where <m>7</m> is the coefficient of <m>x</m>.
                             </p>
-                            <p>
+                            <p xml:id="auto_gszqbk19">
                                 The terms are <m>3</m> and <m>4</m>
                             </p>
                         </li>
                     </ol>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_lm0n7nq2">
+                <p xml:id="auto_hg4s7zua">
                     Rewrite the term <m>7x</m> as the sum of the two numbers found in step <em>(i)(b)</em>.
                 </p>
-                <p>
+                <p xml:id="auto_t4r19gvr">
                     Thus,
                     <me>
                         6x^2 + 7x + 2 = 6x^2 + 3x + 4x + 2
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_orq39krk">
                     <me>
                         = 3x(2x + 1) + 2(2x + 1)
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_wiejmaco">
                     <me>
                         = (3x + 2)(2x + 1)
                     </me>
@@ -144,33 +144,33 @@
         </ol>
     </p>
     
-    <example>
+    <example xml:id="auto_xu0m58ri">
         <statement>
-            <p>
+            <p xml:id="auto_p3lfep9d">
                 
             </p>
-            <p>
+            <p xml:id="auto_t0kq2ln9">
                 Factorise the expression <m>12x^2 - 17x + 6</m>.
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_2me9d519">
                 Multiply the coefficient of <m>x^2</m>  (which is 12) by the constant term (which is 6):
                 <me>
                     12 \times 6 = 72
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_7n32vngc">
                 Find two numbers that multiply to give <m>72</m> and add up to <m>-17</m>. The two numbers are <m>-8</m> and <m>-9</m>.
                 <me>-9 \times -8 = 72</me> and <me>-9 + -8 = -17</me>
             </p>
-            <p>
+            <p xml:id="auto_ntljjqju">
                 Splt the middle term using these two numbers:
                 <me>
                     12x^2 - 9x - 8x + 6
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_yxuzhmij">
                 Factor by grouping:
                 <me>
                     3x(4x - 3) - 2(4x - 3)
@@ -184,60 +184,60 @@
         </solution>
     </example>
 
-    <example>
+    <example xml:id="auto_psop3f38">
 
         <statement>
-            <p>
+            <p xml:id="auto_dlwjc3xq">
                 
             </p>
-            <p>
+            <p xml:id="auto_3b4c8g8z">
                 Factorise the expression <m>3x^2 - 5x - 2</m>.
             </p>
         </statement>
 
         <solution>
-            <p>
+            <p xml:id="auto_brn3k77u">
                 The expression can be factorised as follows:
-                <ol>
-                    <li>
-                        <p>
+                <ol xml:id="auto_qgtid8so">
+                    <li xml:id="auto_uwgr8v4w">
+                        <p xml:id="auto_gw83dazr">
                             Look for two numbers such that:
-                            <ol>
-                                <li>
-                                    <p>
+                            <ol xml:id="auto_qk4i6vpn">
+                                <li xml:id="auto_2ri77b7q">
+                                    <p xml:id="auto_lyl6diwj">
                                         Their product is equal to the product of the coefficient of <m>x^2</m> and the constant term, i.e. <m>3 \times -2 = -6</m>.
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_gs55cq9b">
                                         In this case <m>3</m> is the coefficient of <m>x^2</m> and <m>-2</m> is constant term.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_0raowobt">
+                                    <p xml:id="auto_j4uf4y7p">
                                         Their sum is <m>-5</m>, where <m>-5</m> is the coefficient of <m>x</m>.
                                     </p>
-                                    <p>
+                                    <p xml:id="auto_9jf24y2z">
                                         The terms are <m>-6</m> and <m>1</m>
                                     </p>
                                 </li>
                             </ol>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_n73c2h5b">
+                        <p xml:id="auto_vh1k72g2">
                             Rewrite the term <m>-5x</m> as the sum of the two numbers found in step 1.
                         </p>
-                        <p>
+                        <p xml:id="auto_vfqw2opn">
                             Thus,
                             <me>
                                 3x^2 - 5x - 2 = 3x^2 - 6x + x - 2
                             </me>
                         </p>
-                        <p>
+                        <p xml:id="auto_47vwkuyd">
                             <me>
                                 = 3x(x - 2) + 1(x - 2)
                             </me>
                         </p>
-                        <p>
+                        <p xml:id="auto_2sj78ur8">
                             <me>
                                 = (3x + 1)(x - 2)
                             </me>
@@ -252,109 +252,109 @@
     
 
     <exercises xml:id="exercises-when-the-coefficient-of-x-squared-is-not-one">
-        <exercise>
+        <exercise xml:id="auto_ukowd90r">
             <statement>
-                <p>
+                <p xml:id="auto_m3dvjre8">
                     Factorise the following expressions:
-                    <ol marker="1" cols="2">
-                        <li>
-                            <p>
-                                <ol marker="(a)">
-                                    <li>
-                                        <p>
+                    <ol xml:id="auto_9a7uapmn" marker="1" cols="2">
+                        <li xml:id="auto_yw70aom5">
+                            <p xml:id="auto_hcj0i5zk">
+                                <ol xml:id="auto_ya4lcwi6" marker="(a)">
+                                    <li xml:id="auto_x8qlr84c">
+                                        <p xml:id="auto_9134q7kp">
                                             <m>3x^2 + 4x - 7</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_dkfwitzq">
+                                        <p xml:id="auto_auvwt9m0">
                                             <m>5x^2 - 9x + 4</m>                                        
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>                                        
+                                    <li xml:id="auto_m27t72ci">
+                                        <p xml:id="auto_r4qahmeu">                                        
                                             <m>11x^2 - 15x + 10</m>                                       
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>                                                                               
+                                    <li xml:id="auto_pkv4jzh7">
+                                        <p xml:id="auto_jhs7puxe">                                                                               
                                             <m>17x^2 - 25x + 16</m> 
                                         </p>
                                     </li>
                                 </ol>
                             </p>
                         </li>
-                        <li>
-                            <p>
-                                <ol marker="(a)" cols="2">
-                                    <li>
-                                        <p>
+                        <li xml:id="auto_u5mded7h">
+                            <p xml:id="auto_ni75ydon">
+                                <ol xml:id="auto_xjpuqgw0" marker="(a)" cols="2">
+                                    <li xml:id="auto_psjgbwvd">
+                                        <p xml:id="auto_gh2zj6jq">
                                             <m>2x^2 + 7x + 3</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>                                        
+                                    <li xml:id="auto_8vk0wyda">
+                                        <p xml:id="auto_fxgbm9bf">                                        
                                             <m>13x^2 - 17x + 12</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>                                                                         
+                                    <li xml:id="auto_111uaauy">
+                                        <p xml:id="auto_o1q1v80v">                                                                         
                                             <m>6x^2 + 5x - 4</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>                                        
+                                    <li xml:id="auto_k34jr68n">
+                                        <p xml:id="auto_7zk2jt1l">                                        
                                             <m>4x^2 + 19x - 13</m>
                                         </p>
                                     </li>
                                 </ol>
                             </p>
                         </li>
-                        <li>
-                            <p>
-                                <ol marker="(a)" cols="2">
-                                    <li>
-                                        <p>
+                        <li xml:id="auto_0gm246be">
+                            <p xml:id="auto_2spx45e0">
+                                <ol xml:id="auto_dfhb9jww" marker="(a)" cols="2">
+                                    <li xml:id="auto_6yk0mjfb">
+                                        <p xml:id="auto_llcv82ld">
                                             <m>7x^2 - 13x + 6</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>                                        
+                                    <li xml:id="auto_5md6wwtt">
+                                        <p xml:id="auto_bzmyuygj">                                        
                                             <m>8x^2 + 3x - 5</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>                                        
+                                    <li xml:id="auto_td4qrukx">
+                                        <p xml:id="auto_ofrrye1z">                                        
                                             <m>9x^2 - 14x + 8</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_g3ybmne8">
+                                        <p xml:id="auto_e0jfjybc">
                                             <m>10x^2 + 11x - 6</m>
                                         </p>
                                     </li>
                                 </ol>
                             </p>
                         </li>
-                        <li>
-                            <p>
-                                <ol marker="(a)" cols="2">
-                                    <li>
-                                        <p>
+                        <li xml:id="auto_glorcbrz">
+                            <p xml:id="auto_31cgu9wh">
+                                <ol xml:id="auto_e3cxo188" marker="(a)" cols="2">
+                                    <li xml:id="auto_z7ha0ior">
+                                        <p xml:id="auto_qlsuyqxi">
                                             <m>15x^2 - 21x + 14</m>                                        
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_694x1fna">
+                                        <p xml:id="auto_5ko57d34">
                                             <m>4x^2 - 11x + 6</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>                                        
+                                    <li xml:id="auto_j3cogl40">
+                                        <p xml:id="auto_zmvnmty7">                                        
                                             <m>12x^2 + 13x - 11</m>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>                                      
+                                    <li xml:id="auto_d92j7a1k">
+                                        <p xml:id="auto_b0jpiuz8">                                      
                                             <m>16x^2 + 23x - 15</m>                                        
                                         </p>
                                     </li>

@@ -1,34 +1,34 @@
 <subsection xml:id="subsec-congruence-tests-for-triangles">
     <title>Congruence Tests for Triangles</title>
-    <activity>
+    <activity xml:id="auto_x5rpdu6b">
     <statement>
-      <p>
+      <p xml:id="auto_chsu8928">
         <term>Work in groups</term>
       </p>
-      <p>
+      <p xml:id="auto_83xluki4">
         Conditions for Congruence in Triangles 
       </p>
-      <p>
+      <p xml:id="auto_thu0mmx1">
         <term>Materials</term>
       </p>
-      <p>
-        <ul>
-          <li>
-            <p>
+      <p xml:id="auto_1641dl6b">
+        <ul xml:id="auto_d0yf9srg">
+          <li xml:id="auto_aap6rheh">
+            <p xml:id="auto_28aftx0r">
               Construction paper
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_hskxbkux">
+            <p xml:id="auto_uwtbrw3u">
               Pencil, ruler, protractor
             </p>
           </li>
         </ul>
       </p>
-      <p>
+      <p xml:id="auto_nwivfisn">
         <term>Instructions</term>
       </p>
-      <p>
+      <p xml:id="auto_k1zbpwmm">
         Trace the following triangles on a construction paper.
       </p>
 
@@ -254,71 +254,71 @@
           </latex-image>
         </image>
       </sidebyside>
-      <p>
+      <p xml:id="auto_d2vscp7l">
         Identify pairs of congruent triangles.
       </p>
-      <p>
+      <p xml:id="auto_9zc2jxav">
         From the pairs of congruent triangles you have identified, which pairs fit the following criteria:
       </p>
-      <p>
-        <ol>
-          <li>
-            <p>
+      <p xml:id="auto_vli9r96f">
+        <ol xml:id="auto_7f1adq5p">
+          <li xml:id="auto_88f6ma1m">
+            <p xml:id="auto_4qnqgwji">
               The three sides of one triangle is equal to the three sides of the corresponding triangle.
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_y71jlue8">
+            <p xml:id="auto_aw951fd8">
               Two sides and an included angle of one triangle is equal to the two corresponding sides and the included angle of the other triangle.
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_byevwh1y">
+            <p xml:id="auto_r0we1i9c">
               One side and two included angles of one triangle is equal to the corresponding side and the two included angles of the other triangle.
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_1v1pkx30">
+            <p xml:id="auto_xoz6xd0u">
               One side and the hypotenuse of a right-angled triangle are equal to the hypotenuse and the corresponding side of another right-angled triangle.
             </p>
           </li>  
         </ol>
       </p>
 
-      <p>
+      <p xml:id="auto_3ib8bzhp">
         <term>Key Takeaway</term>
       </p>
-      <p>
+      <p xml:id="auto_n07q05ya">
          Congruence in triangles dependS on the measure of the sides and angles.
             Two triangles are said to be congruent if a pair of the corresponding sides and corresponding angles are equal.
       </p>
-      <p>
+      <p xml:id="auto_ej5lpxfk">
         Criteria for congruence tests in triangles include:
       </p>
-      <p>
-        <ul>
-          <li>
-            <p>
+      <p xml:id="auto_6raxtdnu">
+        <ul xml:id="auto_4jadev25">
+          <li xml:id="auto_eenvc2zj">
+            <p xml:id="auto_lbutyzxu">
              <term>Side-side-side (SSS):</term> the three sides of one triangle is equal to the three sides of the corresponding triangle.
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_ux32yj8f">
+            <p xml:id="auto_fw334pbv">
               <term>Side-angle-side (SAS):</term> two sides and an included angle of one triangle is equal to the two corresponding sides and the included angle of the other triangle.
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_smc4671c">
+            <p xml:id="auto_9whdqsjy">
               <term>Angle-side-angle (ASA):</term> one side and two included angles of one triangle is equal to the corresponding side and the two included angles of the other triangle.
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_fuz01efx">
+            <p xml:id="auto_he2u24lk">
               <term>Right angle-hypotenuse-side (RHS):</term> one side and the hypotenuse of a right-angled triangle are equal to the hypotenuse and the corresponding side of another right-angled triangle.
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_mhb4gxij">
+            <p xml:id="auto_3xyeqdsm">
               <term>Angle-angle-side (AAS):</term> one side and two included angles of one triangle is equal to the corresponding side and the two included angles of the other triangle.
             </p>
           </li>
@@ -329,9 +329,9 @@
     </statement>
   </activity>
 
-    <example>
+    <example xml:id="auto_ce85rbmy">
       <statement>
-        <p>
+        <p xml:id="auto_9c3wj83e">
           Check if the triangles below are congruent and state the test of congruence criterion.
         </p>
 
@@ -380,25 +380,25 @@
         </image>
      </statement>
      <solution>
-      <p>
+      <p xml:id="auto_nio0tz5i">
           From the figure, identify corresponding sides and angles.
         </p>
-        <p>
+        <p xml:id="auto_7tnho9o9">
           Sides <m>AB = PR = 3\, cm \text{ and } BC = PQ = 8\,cm</m>
         </p>
-        <p>
+        <p xml:id="auto_hfh7mqus">
           <m>\angle B = \angle P = 60^\circ.</m>
         </p>
-        <p>
+        <p xml:id="auto_ueckgbw0">
           Therefore, <m>\Delta ABC \cong \Delta PQR</m> by <term>SAS</term> criterion
         </p>
      </solution>
     </example>
   
     <exercises xml:id="exercises-congruence-tests-for-triangles">
-      <exercise>
+      <exercise xml:id="auto_pgc9yggu">
       <statement>
-        <p>
+        <p xml:id="auto_lexhey4y">
           Check if the triangles below are congruent and state test of congruence criterion.
         </p>
 
@@ -437,9 +437,9 @@
       </statement>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_ccvojbey">
       <statement>
-        <p>
+        <p xml:id="auto_95knwt9e">
           Show that <m>\Delta ABC \cong \Delta ADB</m> if <m>AD = AE = BE = BC.</m> 
         </p>
 
@@ -476,18 +476,18 @@
       </statement>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_sbg6sfr3">
       <statement>
-        <p>
+        <p xml:id="auto_69g30fjy">
           <m>A(0,4)\, B(-3,0) \text{ and } C(0,2)</m> are the coordinates of <m>\Delta ABC.</m> Reflect the triangle over mirror line <m>x = 0.</m>
            Prove that the triangle and its image are congruent and state the test of congruence criterion. 
         </p>
       </statement>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_4iegqlpa">
       <statement>
-        <p>
+        <p xml:id="auto_tk99czgm">
           Construct an equilateral triangle <m>UVW</m> with sides <m>6\,cm.\,X</m> is the midpoint of <m>UW</m> and <m>VX</m> is perpendicular to <m>UW.</m>
            Show that <m>\Delta UVX \, \cong \, \Delta VWX.</m> State the test of congruence criterion.
         </p>

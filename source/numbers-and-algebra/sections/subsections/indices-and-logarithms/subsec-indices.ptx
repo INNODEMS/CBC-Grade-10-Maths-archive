@@ -1,31 +1,31 @@
 <subsection xml:id="subsec-indices" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Indices</title>
-    <introduction>
+    <introduction xml:id="auto_1xu0tksh">
     <title>Introduction</title>
 
-        <p>
+        <p xml:id="auto_64i2fnpo">
             Mathematics involves working with very large and very small numbers, which can be simplified using indices. An <m>index</m> (plural, <m>indices</m>) also called <m>exponent</m> or <m>power</m> is a way of writing repeated multiplication of the same number. 
         </p>
-        <p>
+        <p xml:id="auto_8frga6ja">
             <term>Why Are Indices Important?</term>
         </p>
-        <p>
+        <p xml:id="auto_e1s6fx84">
             Indices are widely used in:
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_frkiqf4e">
+            <ul xml:id="auto_6g0nz871">
+                <li xml:id="auto_ymk88j5u">
+                    <p xml:id="auto_i5h3wa5u">
                         Scientific notation writing, where numbers are sometimes very large and sometimes very small, such as the speed of light or the size of an atom.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_u6ma9mhh">
+                    <p xml:id="auto_oihb0468">
                         Physics and Engineering to understand exponential growth and decay rates, such as radioactive decay and population growth.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_qteznnbk">
+                    <p xml:id="auto_fdmhvi8d">
                         Finance and money in calculating compound interest.
                     </p>
                 </li>
@@ -37,51 +37,51 @@
 
     <subsubsection xml:id="subsubsec-express-numbers-in-index-form">
         <title>Expressing Numbers in Index Form</title>
-        <p>
+        <p xml:id="auto_6ihs9l9h">
             Numbers can be written in different ways. One useful way is index notation also called exponential notation. Index notation, is a way of writing repeated multiplication of the same number.
         </p>
-        <p>
+        <p xml:id="auto_dv3az8sw">
             Exponent is commonly known as the <term>power</term>.
         </p>
 
-        <activity>
-            <p>
+        <activity xml:id="auto_mb78mvh2">
+            <p xml:id="auto_xyi2wyq1">
                 <term>Work in groups:</term>
             </p>
-            <p>
+            <p xml:id="auto_edrvswia">
                 <term>Materials Needed:</term> One <m>A4</m> sheet of paper per student. A piece of paper is approimately. <m>0.1</m> mm thick
             </p>
-            <p>
+            <p xml:id="auto_9fj0wln4">
                 <term>Instruction:</term>
             </p>
-            <p>
+            <p xml:id="auto_kbnteh8f">
                 Form groups of <m>2-3</m> students each. A piece of paper is approximately. <m>0.1</m> mm thick
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_txfoozue">
+                <ul xml:id="auto_z4p2ws05">
+                    <li xml:id="auto_e4lskld4">
+                        <p xml:id="auto_70u3pyw0">
                             Take a piece of paper and fold it in half once. Count the number of layers.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_vtx3lzh0">
+                        <p xml:id="auto_kiueazr4">
                             Fold it in half again and count the number of layers.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_wfklpxu3">
+                        <p xml:id="auto_rfirqata">
                             Continue folding and record your observations in a table.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_f88m8x0c">
+                        <p xml:id="auto_rc7gnh5l">
                             Express the number of layers using index notation.
                         </p>
                     </li>
                 </ul>
             </p>
-            <table>
+            <table xml:id="auto_a9wxcct4">
                 <title>Table Showing the Growth of Paper Thickness with Each Fold</title>
                 <tabular top="medium" bottom="medium" left="medium" right="medium">
                     <row>
@@ -122,25 +122,25 @@
                 </tabular>
             </table>
 
-            <p>
-                <ol marker = "a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_q61hbwxt">
+                <ol xml:id="auto_6sx5ryxh" marker = "a)">
+                    <li xml:id="auto_6rw3i5i5">
+                        <p xml:id="auto_blc34w1f">
                             What pattern do you observe in the numbers of layers?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_fnhlc7ev">
+                        <p xml:id="auto_cik9v0a7">
                             Can you express the pattern using indices?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_rfrgll7j">
+                        <p xml:id="auto_pxk80s6b">
                             If you could fold the paper 10 times, how thick would it be?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ugut5d5a">
+                        <p xml:id="auto_ul03r2c6">
                             Can you think of other situations where things double repeatedly?
                         </p>
                     </li>
@@ -148,64 +148,64 @@
             </p>
         </activity>
 
-        <p>
+        <p xml:id="auto_o9wgn3eb">
             When writing Index Notation we represent it as:
         </p>
-        <p>
+        <p xml:id="auto_brv4fzh4">
             <me>
                 a^n
             </me>
         </p>
-        <p>
+        <p xml:id="auto_z9l8esa1">
             Where:
         </p>
-        <p>
+        <p xml:id="auto_yy5vkmgr">
             <m>a</m> is the base (the number being multiplied).
         </p>
-        <p>
+        <p xml:id="auto_73l40ren">
             <m>n</m> is the <m>exponent/ index /power</m> (the number of times the base is multiplied by itself).
         </p>
-        <p>
+        <p xml:id="auto_7gav226g">
             Therefore given <m>x</m> as a whole number;
         </p>
-        <p>
+        <p xml:id="auto_fu758py9">
             <m>
                 x^a = x \times x \times x</m> .......(<m>a </m> is the number of times <m>x</m> is repeated)
             
         </p>
-        <p>
+        <p xml:id="auto_vy6haapb">
             <term>Example:</term>
         </p>
-        <p>
+        <p xml:id="auto_s1o63h8s">
             <m>a^2</m> = <m>a \times a</m>  (<m>a</m>  repeated twice)
         </p>
-        <p>
+        <p xml:id="auto_5bgv8bdi">
             <m>2^3</m> = <m>2 \times 2 \times 2</m>  (<m>2</m>  repeated thrice)
         </p>
-        <p>
+        <p xml:id="auto_qi1hrmad">
             <m> = 8</m>
         </p>
-        <p>
+        <p xml:id="auto_xbdd5u44">
             <m>5^4</m> = <m>5 \times 5 \times 5 \times 5</m>  (<m>5</m>  repeated four times)
         </p>
-        <p>
+        <p xml:id="auto_o8zijfik">
             <m>= 625</m>
         </p>
-        <exercise>
+        <exercise xml:id="auto_b30smnz7">
             <title>Expressing Whole Numbers in Index Form</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_ped9bvfc">
+                <p xml:id="auto_yxca61z9">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="express-whole-index" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Expressing-Numbers-in-Index-Form/Expressing-a-whole-numbers-in-index-form.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_bp9bix56">
             <title>Expressing Cube Power Results in Index Form</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_vmhrmu5j">
+                <p xml:id="auto_wr7i4d5q">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="express-cube-index" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Expressing-Numbers-in-Index-Form/Expressing-cube-power-results-in-index-form.xml"/>
@@ -216,171 +216,171 @@
     <subsubsection xml:id="subsec-laws-of-indices">
         <title>Laws of Indices</title>
 
-        <p>
+        <p xml:id="auto_72nnydkq">
             When we need to work with indices efficiently, we use a set of rules called the Laws of Indices. They are useful in carrying out operations involving indices.
         </p>
-        <p>
+        <p xml:id="auto_aga7smny">
             <term>a) Product Law</term>
         </p>
-        <p>
+        <p xml:id="auto_erj1hqg3">
             When multiplying numbers with the same base, add their powers.
         </p>
-        <p>
+        <p xml:id="auto_7qxdh8c7">
             i.e <m> a^m \times a^n = a^{m + n}</m>
         </p>
-        <p>
+        <p xml:id="auto_ld5r1kun">
             <term>Example:</term>
         </p>
-        <p>
+        <p xml:id="auto_bkaxphvg">
             <me>3^2 \times 3^4 = 3^{2 + 4}</me> 
         </p>
-        <p>
+        <p xml:id="auto_diax44lq">
             <me>
                 = 3^6
             </me>
         </p>
 
-        <p>
+        <p xml:id="auto_r752otum">
             <term>b) Quotient Law</term>
         </p>
-        <p>
+        <p xml:id="auto_0mxlnhzj">
             When dividing numbers with the same base, subtract their powers.
         </p>
-        <p>
+        <p xml:id="auto_vc76huby">
             i.e <m> \frac {a^m}{a^n}</m> = <m>a^{m-n}</m>
         </p>
-        <p>
+        <p xml:id="auto_o4utbf6q">
             <term>Example:</term>
         </p>
-        <p>
+        <p xml:id="auto_1io0xac7">
             <me>5^7 \div 5^3 = \frac {5^7}{5^3} = \frac {5 \times 5 \times 5 \times 5 \times 5 \times 5 \times 5}{5 \times 5 \times 5}</me>
         </p>
-        <p>
+        <p xml:id="auto_r4gennrb">
             <me>= 5^{(7 - 3)} </me>
         </p>
-        <p>
+        <p xml:id="auto_hhw1s2u9">
             <me>
                 = 5^4 
             </me>
         </p>
 
-        <p>
+        <p xml:id="auto_wk3yimm9">
             <term>c) Power of a Power Law</term>
         </p>
-        <p>
+        <p xml:id="auto_1ebzr32g">
             When raising a power to another power, multiply the powers.
         </p>
-        <p>
+        <p xml:id="auto_1syub9vr">
             i.e <m>(a^m)^n</m> = <m>a^{(m \times n)}</m>
         </p>
-        <p>
+        <p xml:id="auto_dtcjbel5">
             <term>Example:</term>
         </p>
-        <p>
+        <p xml:id="auto_cb435ej8">
             <me>{(3^2)}^3 = (3 \times 3) \times (3 \times 3) \times (3 \times 3) </me> 
         </p>
-        <p>
+        <p xml:id="auto_33nabo4o">
             <me>
                 =3^{(2 \times 3)}
             </me>
         </p>
-        <p>
+        <p xml:id="auto_fg5elcto">
             <me>
                 = 3^6
             </me>
         </p>
 
-        <p>
+        <p xml:id="auto_dsucfuly">
             <term>d) Power of a Product Law</term>
         </p>
-        <p>
+        <p xml:id="auto_rdtzkbrh">
             When raising a power to a product factor, multiply the power to all factors inside the bracket.
         </p>
-        <p>
+        <p xml:id="auto_9pib1cyo">
             i.e <m>(ab)^n</m> = <m>a^n \times b^n</m>
         </p>
-        <p>
+        <p xml:id="auto_r8b6mrx0">
             <term>Example:</term>
         </p>
-        <p>
+        <p xml:id="auto_ydc6zi9v">
             <me>(2 \times 3)^3 = 2^3 \times 3^3 </me> 
         </p>
-        <p>
+        <p xml:id="auto_xs18yogn">
             <me>
                 = 8 \times 27
             </me>
         </p>
-        <p>
+        <p xml:id="auto_1wupauo8">
             <me>
                 = 216
             </me>
         </p>
 
-        <p>
+        <p xml:id="auto_tebmxnt9">
             <term>e) Fractional Powers</term>
         </p>
-        <p>
+        <p xml:id="auto_6tweqqkz">
             A fractional power represents a root.
         </p>
-        <p>
+        <p xml:id="auto_wqkb2z9c">
             i.e <m>(a^{\frac {m}{n}})</m>
         </p>
-        <p>
+        <p xml:id="auto_cajnsllh">
             <me> (a^m)^{\frac {1}{n}} = \sqrt [n]{a^m}</me>
         </p>
-        <p>
+        <p xml:id="auto_wedjbvtl">
             <term>Example:</term>
         </p>
-        <p>
+        <p xml:id="auto_bnrv7ysi">
             Solve:
         </p>
-        <p>
-            <ol marker = "i)">
-                <li>
-                    <p>
+        <p xml:id="auto_lpasmy3m">
+            <ol xml:id="auto_dv878tqi" marker = "i)">
+                <li xml:id="auto_tsybc8h1">
+                    <p xml:id="auto_5yxjkv53">
                         <m>8^{\frac {1}{3}}</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_cjas85g3">
                         <me>= \sqrt [3]{8^1}</me>
                     </p>
-                    <p>
+                    <p xml:id="auto_uwh67u05">
                         <me>
                             =2
                         </me>
                     </p>
-                    <p>
+                    <p xml:id="auto_k2ffn0n8">
                         Similarly we can say,
                     </p>
-                    <p>
+                    <p xml:id="auto_lihk3lre">
                         <me>
                             8 = 2 \times 2 \times 2 = 2^3
                         </me>
                     </p>
-                    <p>
+                    <p xml:id="auto_luv9dbc1">
                         <me>8^{\frac {1}{3}} = {(2^3)}^{\frac {1}{3}}</me>
                     </p>
-                    <p>
+                    <p xml:id="auto_y22dglop">
                         <me>
                             = 2^{(3 \times \frac {1}{3})}
                         </me>
                     </p>
-                    <p>
+                    <p xml:id="auto_ce4b4qzn">
                         <me>
                             = 2
                         </me>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_mjohrhny">
+                    <p xml:id="auto_kgslqisn">
                         <m>(\frac {4}{5})^3</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_o9357gqb">
                         <me>(\frac {a}{b})^3 = \frac {a^3}{b^3} </me>
                     </p>
-                    <p>
+                    <p xml:id="auto_tqeolyea">
                         <me>(\frac {4}{5})^3 = \frac {4^3}{5^3}</me>
                     </p>
-                    <p>
+                    <p xml:id="auto_qux9r14e">
                         <me>
                             = \frac {64}{125}
                         </me>
@@ -388,7 +388,7 @@
                 </li>
             </ol>
         </p>
-        <table>
+        <table xml:id="auto_aolw4zio">
         <title>Summary of the Laws of Indices</title>
             <tabular top="medium" bottom="medium" left="medium" right="medium">
                 <row>
@@ -424,54 +424,54 @@
             </tabular>
         </table>
 
-        <p>
+        <p xml:id="auto_r80p4ca3">
             <term>Important</term>
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_nn0ufvn7">
+            <ul xml:id="auto_dapxxbrb">
+                <li xml:id="auto_uzkayboc">
+                    <p xml:id="auto_8ptx65ox">
                         The laws apply only when the bases are the same
                     </p>
                 </li>
             </ul>
         </p>
 
-        <activity>
+        <activity xml:id="auto_sjpcbc8d">
             <statement>
-                <p>
+                <p xml:id="auto_hkf83xm5">
                     <term>Work in groups:</term>
                 </p>
-                <p>
+                <p xml:id="auto_6bwtclca">
                     <term>Materials Needed:</term> A pen and a notebook
                 </p>
-                <p>
+                <p xml:id="auto_kdrvo996">
                     <term>Instructions:</term>
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_d4q2flkm">
+                    <ul xml:id="auto_nsoa9kok">
+                        <li xml:id="auto_0k1bvv66">
+                            <p xml:id="auto_wkth6nfn">
                                 Form groups of three
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_zxeeaq24">
+                            <p xml:id="auto_9xezxii1">
                                 Each group gets a set of index question (on flashcards or written on the board).
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_zjtw4k0v">
+                            <p xml:id="auto_6707ltil">
                                 Write the question on your notebook
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_c24qmuii">
+                            <p xml:id="auto_i6pbzos3">
                                 Simplify using the laws of indices that applies to your question.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_lh5j8x6o">
+                            <p xml:id="auto_x0g0cz5x">
                                 Each group to present their working to the class.
                             </p>
                         </li>
@@ -500,20 +500,20 @@
             </image>
         </sidebyside>
 
-        <example>
+        <example xml:id="auto_6qm6c9cs">
             <statement>
-                <p>
+                <p xml:id="auto_2acadqtj">
                     Simplify the expression:
                 </p>
-                <p>
+                <p xml:id="auto_tclj55wl">
                     <m>2^3  \times  2^4</m>
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_0jk679oz">
                     Expand each power:
                 </p>
-                <p>
+                <p xml:id="auto_sywjhz9z">
                     <me>
                         2^3  = ( 2 \times 2 \times 2 )
                     </me>
@@ -524,10 +524,10 @@
                         ( 2 \times 2 \times 2 ) \times ( 2 \times 2 \times 2 \times 2 )
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_fht4ig46">
                     Count the total number of factors
                 </p>
-                <p>
+                <p xml:id="auto_mb4jmfb7">
                     <me>
                         2^{(3+4)} = 2^7
                     </me>
@@ -538,71 +538,71 @@
             </solution>
         </example>
 
-        <exercise>
+        <exercise xml:id="auto_o4vsqk3t">
             <title>Applying the Product Law of Indices</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_uxz5he9z">
+                <p xml:id="auto_31ppjyrw">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="indices-product-law" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Laws-of-Indices/Applying-the-product-law-of-indices.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_sch3pvut">
             <title>Simplify Indices</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_bvsvhf3l">
+                <p xml:id="auto_ctoeh8lw">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="simplify-indices" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Laws-of-Indices/Simplify-indices.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_r6m54xtv">
             <title>Applying Mixed Laws of Indices</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_n07fqizn">
+                <p xml:id="auto_ayxhamv9">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="mixed-laws-indices" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Laws-of-Indices/Applying-mixed-laws-of-indices.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_w67jkk3a">
             <title>Algebraic Simplification of Indices</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_0njr6aoz">
+                <p xml:id="auto_m6fgd7zy">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="algebraic-simplification-indices" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Laws-of-Indices/Algebraic-Simplification-of-indices.xml"/>
         </exercise>
 
         <exercises xml:id="exercises-Lawas-of-indices">
-            <exercise>
+            <exercise xml:id="auto_hekze62w">
                 <statement>
-                    <p>
+                    <p xml:id="auto_fo6gbt2w">
                         Apply the index laws in solving the following expressions:
                     </p>
-                    <p>
-                        <ol marker = "a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_xhrdnzdk">
+                        <ol xml:id="auto_qhiu8uqq" marker = "a)">
+                            <li xml:id="auto_08lhf7jo">
+                                <p xml:id="auto_sr6oxfca">
                                         <m>2^6 \times 2^4 \qquad \qquad \qquad \qquad \text{e)}\,\, 8^3 \times 8^2 \div 8^4</m> 
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_4k5em52z">
+                                <p xml:id="auto_kzz3slas">
                                     <m>5^7 \div 5^3 \qquad \qquad \qquad \qquad \text{f)}\,\, (6^2 \times 6^3) \div 6^4</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_d3uwfn2m">
+                                <p xml:id="auto_w063vpyi">
                                     <m>{(4^3)}^2 \qquad \qquad \qquad \qquad \qquad \text{g)}\,\, {(x^3y^2)}^4</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_kqfp40oq">
+                                <p xml:id="auto_3hvcq1hq">
                                     <m>\frac {9^5}{9^2} \times 9^3 \qquad \qquad \qquad \qquad \text{h)}\,\, \frac {m^8}{m^5} \times {(m^2)}^3</m>
                                 </p>
                             </li>
@@ -610,46 +610,46 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_p0r6fi0u">
                 <statement>
-                    <p>
+                    <p xml:id="auto_yhdl0ftb">
                         Mr. Gitonga is a farmer. He divides his rectangular field into smaller equal plots. The total area of the field is <m>5^8 \, \, m^2</m>, and each small plot has an area of <m>5^3 \,\, m^2</m>. How many smaller plots does Mr. Gitonga get? Express your answer using indices.
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_zn4g3cbf">
                 <statement>
-                    <p>
+                    <p xml:id="auto_i37h7ogs">
                         Mkurugenzi Company investments grows exponentially. It was initially worth <m>4^5</m> Kenyan shillings, but after two years, it was multiplied by <m>4^3</m>. Use indices to represent the total investment value after the two years.
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_cgjpt1j6">
                 <statement>
-                    <p>
+                    <p xml:id="auto_oyz5y24r">
                         Mathematics department has <m>2^6</m> books that can be borrowed and the science section has <m>2^4</m> books. Write an index expression for the total number of books in both sections if they were combined into a single shelf.
                     </p>
         </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_da8nexew">
                 <statement>
-                    <p>
+                    <p xml:id="auto_ygarpiaf">
                         A carpenter is building square tables of different sizes. The first table he makes has an area of <m>3^2</m> square metres. Each new table he builds is twice the length of the previous one.
                     </p>
-                    <p>
-                        <ol marker = "a.">
-                            <li>
-                                <p>
+                    <p xml:id="auto_to9nwpe1">
+                        <ol xml:id="auto_exkh2xc7" marker = "a.">
+                            <li xml:id="auto_jj9hjnpw">
+                                <p xml:id="auto_fr0msgq1">
                                     Express the area of the second and third tables in index form.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_xbw462a6">
+                                <p xml:id="auto_ukow1oh0">
                                     Using the Laws of Indices, find the total area of the first three tables combined.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_wjmyuibx">
+                                <p xml:id="auto_xd2tcilw">
                                     If the carpenter continues doubling the table size, what will be the area of the <m>5^{th}</m> table?
                                 </p>
                             </li>
@@ -664,198 +664,198 @@
 
     <subsubsection xml:id="subsubsec-negative-and-zero-indices">
         <title>Zero and Negative Indices</title>
-        <p>
+        <p xml:id="auto_lh7kjkgi">
              Indices help us simplify repeated multiplication of the same number. But what happens when the exponent is zero or negative?
         </p>
-        <p>
+        <p xml:id="auto_toxn3q14">
             <term>Zero Indices (Zero Exponent/Power Zero Law)</term>
         </p>
-        <activity>
+        <activity xml:id="auto_x6d018cc">
             <statement>
-                <p>
+                <p xml:id="auto_obx9r8by">
                     <term>Material needed:</term> 
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_wx8rt8nk">
+                    <ul xml:id="auto_m8hf9n25">
+                        <li xml:id="auto_mjqfxmh0">
+                            <p xml:id="auto_by1y3tj2">
                                 Pen and paper
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_wqeuinl3">
+                            <p xml:id="auto_08sz462q">
                                 A calculator
                             </p>
                         </li>
                     </ul>
                 </p>
-                <p>
+                <p xml:id="auto_midp8ijh">
                     <term>Instructions:</term>
                 </p>
-                <p>
+                <p xml:id="auto_xynecgg2">
                     Look at the pattern below and complete the missing values:
                 </p>
-                <p>
+                <p xml:id="auto_0pqnpbo1">
                     <me>
                         2^4 = 16
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_tlzxnm50">
                     <me>
                         2^3 = 8
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_3wn8aier">
                     <me>
                         2^2 = 4
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_2ut2c3o7">
                     <me>
                         2^1 = 2
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_tn3awyx2">
                     <me>
                         2^0 = ?
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_ok8edrxp">
                     From the activity;
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_ja0bcgyw">
+                    <ul xml:id="auto_gc3cbole">
+                        <li xml:id="auto_vi0mayvf">
+                            <p xml:id="auto_iapd0f0x">
                                  What pattern do you notice as the exponent decreases by <m>1</m>?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_z5t2q0m7">
+                            <p xml:id="auto_1k1b827o">
                                 What happens when the exponent reaches zero?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_4f9fc54o">
+                            <p xml:id="auto_pp8fizjv">
                                 Can you try the same pattern with <m>3^n</m>?
                             </p>
                         </li>
                     </ul>
                 </p>
-                <p>
+                <p xml:id="auto_d9kqkt58">
                     <term>Key Takeaway:</term>
                 </p>
-                <p>
+                <p xml:id="auto_7whly9up">
                     Any non-zero number raised to power zero is always <m>1</m>.
                 </p>
-                <p>
+                <p xml:id="auto_5djbsbpj">
                     i.e <m>(a^0)</m> = <m>1</m>
                 </p>
             </statement>
         </activity>
 
-        <p>
+        <p xml:id="auto_wk74eonb">
             <term>Negative Indices</term>
         </p>
-        <activity>
+        <activity xml:id="auto_14uarol6">
             <statement>
-                <p>
+                <p xml:id="auto_djw41lak">
                     Look at the pattern below and complete the missing values:
                 </p>
-                <p>
+                <p xml:id="auto_fcqhoc29">
                     <me>
                         3^3 = 27
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_ck6g90q6">
                     <me>
                         3^2 = 9
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_qm3ecjcx">
                     <me>
                         3^1 = 3
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_hx026in5">
                     <me>
                         3^0 = 1
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_y2uk4d3b">
                     <me>
                         3^{-1} = ?
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_w52uuret">
                     <me>
                         3^{-2} = ?
                     </me>
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_shnaoysm">
+                    <ul xml:id="auto_8siyads4">
+                        <li xml:id="auto_8bitn030">
+                            <p xml:id="auto_tr40jptv">
                                  Write the answers as fractions and decimal values.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_4o2avoxy">
+                            <p xml:id="auto_mbrtkoyj">
                                 What do you notice about the negative exponents?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_1ejo0gk4">
+                            <p xml:id="auto_xbfft8c0">
                                 Can you try the same pattern using <m>5^n</m>?
                             </p>
                         </li>
                     </ul>
                 </p>
-                <p>
+                <p xml:id="auto_0jzj4cpd">
                     <term>Key Takeaway:</term>
                 </p>
-                <p>
+                <p xml:id="auto_bv2n5wiq">
                     A negative exponent means taking the reciprocal of the base.
                 </p>
-                <p>
+                <p xml:id="auto_qc5o1xcy">
                     i.e <m>a^{-n}</m> = <m>\frac {1}{a^n}</m>
                 </p>
             </statement>
         </activity>
-        <p>
+        <p xml:id="auto_y6mre11p">
             <term>Discussion:</term>
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_1cuaky79">
+            <ul xml:id="auto_4903aa4a">
+                <li xml:id="auto_dt25nqgy">
+                    <p xml:id="auto_mkkrksi8">
                         What do zero and negative indices represent, and how do they simplify expressions?
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_j60p0g8x">
+                    <p xml:id="auto_ld5ln3yb">
                         How do negative exponents help express very small values and implify small numbers?
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_8o9terts">
+                    <p xml:id="auto_f9sm2ojl">
                         Why does any nonzero number raised to power zero equal <m>1</m>? What happens when the base is zero?
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_gipc5pry">
+                    <p xml:id="auto_7osx35tk">
                         Where do we see numbers decreasing exponentially or repeated division in real life?
                     </p>
                 </li>
             </ul>
         </p>
 
-        <example>
+        <example xml:id="auto_qlil8cte">
             <statement>
-                <p>
+                <p xml:id="auto_okh4e9d6">
                     The school need to make desks for grade <m>10</m> students. A carpenter is cutting wooden planks for the desks. The length of each plank decreases by half as he cuts smaller sections.
                 </p>
-                <table>
+                <table xml:id="auto_rr6jfgf2">
                     <title>Plank Lengths and Index Notation</title>
                     <tabular top="medium" bottom="medium" left="medium" right="medium">
                         <row>
@@ -886,120 +886,120 @@
                     </tabular>
                 </table>
 
-                <p>
+                <p xml:id="auto_nmcafa9s">
                     <term>Hint:</term> The negative exponent represents how many times the length has been halved.
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_0au50wtu">
                     Each cut divides the plank by <m>2</m>:
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_vxdm9icf">
+                    <ul xml:id="auto_l8v1murf">
+                        <li xml:id="auto_bj2qvipc">
+                            <p xml:id="auto_d7gxgxhv">
                                 The original plank is <m>2^0 = 1</m> metre
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_52hytdvf">
+                            <p xml:id="auto_tryrxdjg">
                                 The first cut halves the plank:
                             </p>
-                            <p>
+                            <p xml:id="auto_gcuu7iqq">
                                 <me>
                                     2^{-1} = \frac {1}{2} metres
                                 </me>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_obekym20">
+                            <p xml:id="auto_nbjfo5jr">
                                 The second cut halves it again:
                             </p>
-                            <p>
+                            <p xml:id="auto_ug14avrk">
                                 <me>
                                     2^{-2} = \frac {1}{2^2} = \frac {1}{4} metres
                                 </me>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_yicg4jya">
+                            <p xml:id="auto_imo7dlbu">
                                 The third cut follows the same pattern:
                             </p>
-                            <p>
+                            <p xml:id="auto_qn7cv01q">
                                 <me>
                                     2^{-3} = \frac {1}{2^3} = \frac {1}{8} metres
                                 </me>
                             </p>
-                            <p>
+                            <p xml:id="auto_vn070wdo">
                                 If <m>n</m> represents the number of cuts, the remaining plank length <m>L</m> follows a trend which can bw represented as:
                             </p>
-                            <p>
+                            <p xml:id="auto_1wga2ipc">
                                 <me>
                                     L = 2^{-n}
                                 </me>
                             </p>
-                            <p>
+                            <p xml:id="auto_c9j1swh1">
                                 where:
                             </p>
-                            <p>
+                            <p xml:id="auto_ycoiq76n">
                                 <m>n</m> = number of cuts
                             </p>
-                            <p>
+                            <p xml:id="auto_s8yjgn8d">
                                 <m>L</m> = remaining length after <m>n</m> cuts
                             </p>
                         </li>
                     </ul>
                 </p>
-                <p>
+                <p xml:id="auto_uqc5rll8">
                     Using this formula, let's calculate the length after <m>4</m> cuts:
                 </p>
-                <p>
+                <p xml:id="auto_8wik21ux">
                     <me>
                         L = 2^{-4} = \frac {1}{2^4}= \frac {1}{16} metres
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_8d3p9qlc">
                     After <m>4</m> cuts, the remaining plank length is <m>\frac {1}{16}</m> metres
                 </p>
-                <p>
+                <p xml:id="auto_kic6tmn5">
                     <term>Key Takeaway</term>
                 </p>
-                <p>
+                <p xml:id="auto_ddyk5wle">
                     ✔ Negative indices represent repeated division.
                 </p>
-                <p>
+                <p xml:id="auto_3rey8dpv">
                     ✔ This pattern appears in real-life situations like paper folding, battery energy life, and population decay.
                 </p>
             </solution>
         </example>
 
-        <exercise>
+        <exercise xml:id="auto_7y2s457u">
             <title>Simplifying Zero Index</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_ptfd3xpi">
+                <p xml:id="auto_k8a216v2">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="simplify-zero-index" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Zero-and-Negative-Indices/simplifying-Zero-index.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_t6wyu9ee">
             <title>Applying Negative Index Laws</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_v5grvwov">
+                <p xml:id="auto_jagrlp6q">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="negative-index-laws" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Zero-and-Negative-Indices/Applying-negative-index-laws-to-simplify-expressions.xml"/>
         </exercise>
 
         <exercises xml:id="exercises-negative-and-zero-indices">
-            <exercise>
+            <exercise xml:id="auto_j7w61do0">
                 <statement>
-                    <p>
+                    <p xml:id="auto_jzqh9ean">
                         Fill in the missing values following the same halving pattern:
                     </p>
-                    <table>
+                    <table xml:id="auto_setijoqr">
                         <title>Plank Lengths and Index Notation</title>
                         <tabular top="medium" bottom="medium" left="medium" right="medium">
                             <row>
@@ -1036,20 +1036,20 @@
                     </table>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_z9prncu7">
                 <statement>
-                    <p>
+                    <p xml:id="auto_j7aotyss">
                         In the <m>Msomii</m> Community Library, the maths-book shelf has <m>64</m> books. The librarian organizes the books by removing half of them every day.
                     </p>
-                    <p>
-                        <ol marker = "a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_6yr3n55i">
+                        <ol xml:id="auto_s3ryuegc" marker = "a)">
+                            <li xml:id="auto_b0acbkdy">
+                                <p xml:id="auto_lqfdiekz">
                                     Express the number of books left after <m>3</m> days using indices.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_bigl1bkt">
+                                <p xml:id="auto_3a9rrrqo">
                                     How many books remain after <m>5</m> days?
                                 </p>
                             </li>
@@ -1057,27 +1057,27 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_8v54dzvu">
                 <statement>
-                    <p>
+                    <p xml:id="auto_mca1d6y8">
                         The Board of Management decided to buy a school van for Maths club in your school. The van costs Ksh <m>1,000,000</m>. Its value decreases by half every <m>3</m> years due to depreciation. Express the van's value after <m>9</m> years in index form and find how much the van will be worth after <m>15</m> years?
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_svsaqpo3">
                 <statement>
-                    <p>
+                    <p xml:id="auto_mc5swa14">
                         A patient takes <m>400</m> mg of a medicine. Every <m>4</m> hours, the amount of medicine in the body reduces to <m>\frac {1}{2}</m> of what was left.
                     </p>
-                    <p>
-                        <ol marker = "a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_251poqto">
+                        <ol xml:id="auto_u2p8n2pp" marker = "a)">
+                            <li xml:id="auto_6zzfa8vi">
+                                <p xml:id="auto_gtso6j7q">
                                     Write an index expression for the medicine remaining after <m>12</m> hours.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_403jm78h">
+                                <p xml:id="auto_rajmm5oe">
                                     How much medicine remains after <m>20</m> hours?
                                 </p>
                             </li>
@@ -1085,20 +1085,20 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_pp3zr3fl">
                 <statement>
-                    <p>
+                    <p xml:id="auto_vicptjxm">
                         A school installs <m>100</m> energy-saving bulbs. Every year, a quarter of them stop working and need replacement. 
                     </p>
-                    <p>
-                        <ol marker = "a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_rzfs5yyj">
+                        <ol xml:id="auto_pb8r7epu" marker = "a)">
+                            <li xml:id="auto_cdwodvao">
+                                <p xml:id="auto_75b7csug">
                                     Write an index expression for the number of working bulbs after <m>4</m> years.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_vq4swsb1">
+                                <p xml:id="auto_i4x1oso1">
                                     How many bulbs are still functional after <m>6</m> years?
                                 </p>
                             </li>
@@ -1111,150 +1111,150 @@
 
     <subsubsection xml:id="subsubsec-application-of-indices-in-real-life-situations">
         <title>Applications of Indices in Real-Life situations</title>
-        <example>
+        <example xml:id="auto_2ml3ojpt">
             <statement>
-                <p>
+                <p xml:id="auto_ay6ihw84">
                     Kakamega town's population doubles every 10 years. If the population today is 50,000 people, what will it's population be in 30 years time?
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_qgwqv0mo">
                     Since the population doubles every <m>10</m> years, we observe the following:
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_tdm8e11j">
+                    <ul xml:id="auto_ruac1y72">
+                        <li xml:id="auto_ej8twvqa">
+                            <p xml:id="auto_8mways9w">
                                 After <m>10</m> years  →  <m>50, 000 \times 2</m> = <m>100, 000</m> people
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_s27wg5r0">
+                            <p xml:id="auto_q18oxzsx">
                                 After <m>20</m> years  →  <m>100, 000 \times 2</m> = <m>200, 000</m> people
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_0k48mw2u">
+                            <p xml:id="auto_g6r9vvx2">
                                 After <m>30</m> years  →  <m>200, 000 \times 2</m> = <m>400, 000</m> people
                             </p>
                         </li>
                     </ul>
                 </p>
-                <p>
+                <p xml:id="auto_vfpu8uru">
                     Instead of calculating step by step, we can use indices.
                 </p>
-                <p>
+                <p xml:id="auto_7hfaw1jm">
                     Since the population doubles every <m>10</m> years, we use the exponential growth model:
                 </p>
-                <p>
+                <p xml:id="auto_s0d3m1au">
                     <me>
                          P = P_0 \times P^{\frac {t}{10}}
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_h7izh3r3">
                     Where:
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_9vjod6ih">
+                    <ul xml:id="auto_phz7oofk">
+                        <li xml:id="auto_6px5qug0">
+                            <p xml:id="auto_me6cc3mz">
                                 <m>P</m> = population after <m>t</m> years
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_c57vxiw4">
+                            <p xml:id="auto_fdsnq19g">
                                 <m>P_0</m> = Initial population <m>(50 000)</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_gx6o43e9">
+                            <p xml:id="auto_68c3efsr">
                                 <m>t</m> = number of years <m>(30)</m> years
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_9pmc54nf">
+                            <p xml:id="auto_zcu599li">
                                 The base <m>2</m> represents doubling every <m>10</m> years
                             </p>
                         </li>
                     </ul>
                 </p>
-                <p>
+                <p xml:id="auto_n2qqr3yz">
                     Therefore:
                 </p>
-                <p>
+                <p xml:id="auto_jonfxlje">
                     <me> P = 50 000 \times  2^{\frac {30}{10}}</me>
                 </p>
-                <p>
+                <p xml:id="auto_zxr25yfn">
                     Since <m>\frac {30}{10} =3,</m> we simplify:
                 </p>
-                <p>
+                <p xml:id="auto_wsn360b3">
                     <me> P = 50 000 \times  2^3</me>
                 </p>
-                <p>
+                <p xml:id="auto_dfw2a58f">
                     We now calculate <m>2^3</m> ;
                 </p>
-                <p>
+                <p xml:id="auto_5hhc837g">
                     <me>
                         2^3 = 2 \times 2 \times 2 = 8
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_kl2vr0ez">
                     Now,
                 </p>
-                <p>
+                <p xml:id="auto_ux2w4khh">
                     <me>P = 50, 000 \times 8</me>
                 </p>
-                <p>
+                <p xml:id="auto_7sp36bal">
                     <me>
                         = 400, 000
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_lz2n01iy">
                     In <m>30</m> years time, the town's population will be <m>400,000</m> people
                 </p>
             </solution>
         </example>
 
-        <exercise>
+        <exercise xml:id="auto_z00w899a">
             <title>Population Growth Model Using Indices</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_xvn5km1p">
+                <p xml:id="auto_3bp9fe32">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="population-growth-indices" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Applications-of-Indices-in-Real-Life-situations/Presenting-Population-growth-model-using-indices.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_uedlef87">
             <title>Application of Indices in Compound Growth</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_pwpsyt2y">
+                <p xml:id="auto_rf80yb57">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="compound-growth-indices" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Indices/Applications-of-Indices-in-Real-Life-situations/Application-of-indices-in-compound-growth.xml"/>
         </exercise>
 
         <exercises xml:id="exercises-pplication-of-indices-in-real-life-situations">
-            <exercise>
+            <exercise xml:id="auto_u6kyk8j3">
                 <statement>
-                    <p>
+                    <p xml:id="auto_9vpwltq8">
                         The Science Club of Bidii Secondary School is conducting an experiment on bacteria growth. They place <m>1,000</m> bacteria in a petri dish and observe that the bacteria triple every <m>5</m> hours.
                     </p>
-                    <p>
-                        <ol marker = "a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_1ux3b7r3">
+                        <ol xml:id="auto_shqka7i9" marker = "a)">
+                            <li xml:id="auto_e9xrtc6v">
+                                <p xml:id="auto_2o4hu7wv">
                                     How many bacteria will be present after <m>10</m> hours?
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_0v0g9gae">
+                                <p xml:id="auto_wxocqnxc">
                                     How many bacteria will be present after <m>20</m> hours?
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_76d94lnn">
+                                <p xml:id="auto_9vke7uh3">
                                     How long will it take for the bacteria to reach <m>243,000</m>?
                                 </p>
                             </li>
@@ -1262,20 +1262,20 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_2yy7dg5x">
                 <statement>
-                    <p>
+                    <p xml:id="auto_z81nhw5p">
                         During the tree planting month in the school, the principal planted <m>3</m> trees in the first week. Each week, the number of trees planted by the principle triples.
                     </p>
-                    <p>
-                        <ol marker = "a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_m8bk064v">
+                        <ol xml:id="auto_j0ewre76" marker = "a)">
+                            <li xml:id="auto_w1bu99t6">
+                                <p xml:id="auto_h0se2t5f">
                                     How many trees will be planted by the <m>5^{th}</m> week?
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_c6hiwcq3">
+                                <p xml:id="auto_n0dobo7s">
                                     How long will it take for the principal to plant at least <m>2,000</m> trees?
                                 </p>
                             </li>
@@ -1283,20 +1283,20 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_kq4756xl">
                 <statement>
-                    <p>
+                    <p xml:id="auto_wtgu2h4s">
                         Upendo Bank offers compound interest where an investment grows by a factor of <m>1.05</m> per year. A person invests Ksh <m>50,000</m>.
                     </p>
-                    <p>
-                        <ol marker = "a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_y80ckfgx">
+                        <ol xml:id="auto_6oabpz1e" marker = "a)">
+                            <li xml:id="auto_3v0krmqy">
+                                <p xml:id="auto_r2uy5ytm">
                                     Write an index notation for the amount after <m>10</m> years.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_jx0b5yxh">
+                                <p xml:id="auto_n38461j2">
                                     Find the total amount after <m>10</m> years.
                                 </p>
                             </li>
@@ -1304,20 +1304,20 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_nf8raobn">
                 <statement>
-                    <p>
+                    <p xml:id="auto_stmybm2a">
                         The storage capacity of computers has been increasing exponentially. The school library computer storage was <m>2</m> GB in the year <m>2000</m>, and its capacity doubles every <m>2</m> years.
                     </p>
-                    <p>
-                        <ol marker = "a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_3xuyeowp">
+                        <ol xml:id="auto_zk41xwp2" marker = "a)">
+                            <li xml:id="auto_eusforhx">
+                                <p xml:id="auto_iidr2fjv">
                                     Write an expression using indices for the capacity after <m>8</m> years.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_tmkjk5kv">
+                                <p xml:id="auto_wfus0ohf">
                                     What will the storage capacity be after <m>5</m> years?
                                 </p>
                             </li>
@@ -1325,20 +1325,20 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_jaqwf3yu">
                 <statement>
-                    <p>
+                    <p xml:id="auto_i9sw61as">
                         A doctor prescribes a medicine that reduces to <m>\frac {1}{4}</m> of its original amount in the body every <m>6</m> hours.
                     </p>
-                    <p>
-                        <ol marker = "a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_waxfrroe">
+                        <ol xml:id="auto_ijwsmnyb" marker = "a)">
+                            <li xml:id="auto_1hwonjvu">
+                                <p xml:id="auto_52ebpz5i">
                                     Express the remaining amount after <m>18</m> hours in index form.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_5wxljz2l">
+                                <p xml:id="auto_eajajeix">
                                     If the initial dosage was <m>200</m> mg, calculate the amount left after <m>18</m> hours.
                                 </p>
                             </li>
@@ -1346,20 +1346,20 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_1krx1qer">
                 <statement>
-                    <p>
+                    <p xml:id="auto_8x6vt7iw">
                         The intensity of sound is measured in decibels and follows an exponential scale. If a normal conversation is <m>10^2</m> times louder than a whisper and a jet engine is <m>10</m> times louder than a whisper:
                     </p>
-                    <p>
-                        <ol marker="a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_by2yr4cq">
+                        <ol xml:id="auto_ywd6z83o" marker="a)">
+                            <li xml:id="auto_j6vnpej6">
+                                <p xml:id="auto_52t1vn8k">
                                     How many times louder is a jet engine compared to a normal conversation?
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_pqgsdvdj">
+                                <p xml:id="auto_7rtixfps">
                                     Express this in index notation.
                                 </p>
                             </li>

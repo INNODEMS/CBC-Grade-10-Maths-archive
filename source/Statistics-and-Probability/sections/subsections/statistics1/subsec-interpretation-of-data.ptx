@@ -1,10 +1,10 @@
 <subsection xml:id="subsec-interpretation-of-data">
     <title>Interpretation of data</title>
-    <introduction>
-        <p>
+    <introduction xml:id="auto_sd5i9utx">
+        <p xml:id="auto_i0q3wy1e">
             Interpretation of data is the process of examining and explaining the meaning of organized or represented data in order to draw conclusions, make decisions or solve problems.
         </p>
-        <p>
+        <p xml:id="auto_pdn9f164">
             Once data is collected and represented in tables, graphs or charts, we look for patterns, relationships and trends to understand what the data is telling us.
         </p>
     </introduction>
@@ -12,11 +12,11 @@
     <subsubsection xml:id="subsubsec-interpreting-histograms-and-frequency-polygons-of-data">
         <title>Interpreting Histograms and Frequency Polygons of Data</title>
         
-        <activity>
-        <p>
+        <activity xml:id="auto_x5qm9bvs">
+        <p xml:id="auto_0ycz933o">
             <m>\textbf{Work in groups}</m>
         </p>
-        <p>
+        <p xml:id="auto_ovq7c290">
             The histogram below represent a household's daily water consumption (in liters) recorded over a month.
         </p>
         <image width="50%">
@@ -56,20 +56,20 @@
                 \end{tikzpicture}
             </latex-image>
         </image>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_us125g2t">
+            <ol xml:id="auto_4owqqc2s">
+                <li xml:id="auto_naqhkkbj">
+                    <p xml:id="auto_1zadvta1">
                         Determine the day when the water consumption was high.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_g78se75y">
+                    <p xml:id="auto_07mumw80">
                          Determine the day when the water consumption was low.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_gs4oai4i">
+                    <p xml:id="auto_tbozfta8">
                         Discuss and share with other group.
                     </p>
                 </li>
@@ -77,13 +77,13 @@
         </p>
     </activity>
     
-    <p>
+    <p xml:id="auto_7lu6xrer">
         <m>\textbf{Key Takeaway and Definitions}</m>
     </p>
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_8o7yv78f">
+        <ul xml:id="auto_vy22btmn">
+            <li xml:id="auto_9h44ik0l">
+                <p xml:id="auto_md24nar9">
                     Interpretation of data helps us understand collected information by finding patterns, trends, and connections so we can make better decisions.
                 </p>
             </li>
@@ -91,9 +91,9 @@
     </p>
 
    
-    <example>
+    <example xml:id="auto_x3xx3zbb">
         <statement>
-            <p>
+            <p xml:id="auto_07rewlyg">
                 The histogram below represents the ages of attendees recorded by the organizers at a community event.
             </p>
             <image width="60%">
@@ -131,20 +131,20 @@
                     \end{tikzpicture}
                 </latex-image>
             </image>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_q2vompvt">
+                <ol xml:id="auto_mz7kbz1h" marker="a)">
+                    <li xml:id="auto_ey8xm14d">
+                        <p xml:id="auto_lgwlcrs2">
                             How many age groups are represented in the histogram?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_5fklry01">
+                        <p xml:id="auto_j1tij64j">
                             What is the total number of attendees recorded in the histogram?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_taeqimyb">
+                        <p xml:id="auto_nfynvi5k">
                             Which age group has the highest number of attendees?
                         </p>
                     </li>
@@ -152,35 +152,35 @@
             </p>
         </statement>
         <solution>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_q329e0ra">
+                <ol xml:id="auto_ntmcqf2w" marker="a)">
+                    <li xml:id="auto_xu8gls42">
+                        <p xml:id="auto_v0d7erde">
                             By counting the number of bars in the histogram, we can determine the number of age groups.
                         </p>
-                        <p>
+                        <p xml:id="auto_jx7my0h5">
                             The bars are <m>5</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_9ze1w7lr">
                             Therefore, there were five age groups that attended the event.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_amo7gfqy">
+                        <p xml:id="auto_7svzck1i">
                             The total number of attendees is the sum of all frequencies (heights of the bars).
                         </p>
-                        <p>
+                        <p xml:id="auto_wgr4ov5h">
                             <m>50+25+40+35+15</m> = <m>165</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_4o0c39n2">
                             Therefore, the number of attendees were <m>165</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_0o0siqf5">
+                        <p xml:id="auto_fp6xgynz">
                             The age group corresponding to the tallest bar has the highest number of attendees.
                         </p>
-                        <p>
+                        <p xml:id="auto_g3tph382">
                             Therefore, the age group <m>10 - 15</m> had the highest number of attendees, with a total of <m>50</m> participants.
                         </p>
                     </li>
@@ -189,9 +189,9 @@
         </solution>
         
     </example>
-    <example>
+    <example xml:id="auto_hwekqpib">
         <statement>
-            <p>
+            <p xml:id="auto_35k6mi3w">
                 The graph below represents a histogram and frequency polygon of the distribution of exam scores of students in a Grade 10 class.
             </p>
             <image width="60%">
@@ -243,20 +243,20 @@
                     \end{tikzpicture}
                 </latex-image>
             </image>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_hwuuj8qj">
+                <ol xml:id="auto_vsdwaeax" marker="a)">
+                    <li xml:id="auto_ori3jzla">
+                        <p xml:id="auto_39098o4q">
                             Describe the shape of the distribution of exam scores.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_xqu2fzg4">
+                        <p xml:id="auto_qtopiecg">
                             What is the midpoint of the class interval <m>70 - 85</m>?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_wpbbtdh9">
+                        <p xml:id="auto_z3agwq62">
                             Compare the height of the first bar (<m>40 - 55</m> score range) to the height of the last bar (<m>85 - 95</m> score range). What does this tell you about the number of students in those score ranges?
                         </p>
                     </li>
@@ -264,20 +264,20 @@
             </p>
         </statement>
         <solution>
-            <p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_dp5retjt">
+                <ol xml:id="auto_cnquer2b" marker="a)">
+                    <li xml:id="auto_4p5ebi8h">
+                        <p xml:id="auto_42n308wc">
                             The distribution is skewed to the right (positively skewed). 
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_xkyoxnhr">
+                        <p xml:id="auto_zqgjzkc9">
                             <m>77.5</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_fp5tspun">
+                        <p xml:id="auto_uazizmob">
                             The first bar is much taller than the last bar. This means that many more students got scores in the <m>40 - 55</m> range than in the <m>85 - 95</m> range.
                         </p>
                     </li>
@@ -286,9 +286,9 @@
         </solution>
     </example>
     <exercises xml:id="exercises-interpretation-of-histogram-and-frequency-polygon">
-        <exercise>
+        <exercise xml:id="auto_3cmavm05">
             <statement>
-                <p>
+                <p xml:id="auto_vmldqnln">
                     The following histogram shows sales of milk (in litres) sold by Akiru.
                 </p>
                 <image width="60%">
@@ -330,25 +330,25 @@
                         \end{tikzpicture}
                     </latex-image>
                 </image>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_ld8wt5md">
+                    <ol xml:id="auto_y5h7lawd" marker="a)">
+                        <li xml:id="auto_upkpthn8">
+                            <p xml:id="auto_lnx6n94o">
                                 What does the y-axis represent?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_zxa9unr3">
+                            <p xml:id="auto_i95mhv5y">
                                 What does the x-axis represent?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_vkfo5md2">
+                            <p xml:id="auto_la4of2y9">
                                 Which day did Akiru  
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_gwl6kybm">
+                            <p xml:id="auto_uc7xts83">
                                 Describe the shape of the histogram. Is it symmetrical or skewed? If skewed, is it skewed left or right?
                             </p>
                         </li>
@@ -356,9 +356,9 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_oapf8i75">
             <statement>
-                <p>
+                <p xml:id="auto_lbva4t18">
                     The following histogram shows the height of students in a grade 10 class.
                 </p>
                 <image width="70%">
@@ -398,41 +398,41 @@
                         \end{tikzpicture}
                     </latex-image>
                 </image>
-                <p>
+                <p xml:id="auto_af34coxf">
                     Use the information from the graph to answer the following questions:
                 </p>
-                <ol marker="a)">
-                    <li>
-                        <p>
+                <ol xml:id="auto_ettc3s9v" marker="a)">
+                    <li xml:id="auto_78hxn5ia">
+                        <p xml:id="auto_7md54ggd">
                             Calculate the frequency of individuals with heights between <m>145 \textbf{ cm}</m> and <m>155 \textbf{ cm}</m> Show your working
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_iwkdfkzm">
+                        <p xml:id="auto_mxbz0ob5">
                             Identify the modal class.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_epla0los">
+                        <p xml:id="auto_4mvtrhl1">
                             Estimate the total number of individuals represented in the histogram.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_vs7y683f">
+                        <p xml:id="auto_zl49wi8c">
                             Explain one difference between a histogram and a bar graph.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_x44g67b3">
+                        <p xml:id="auto_kktd2dnd">
                             Describe the overall shape of the height distribution shown in the histogram.
                         </p>
                     </li>
                 </ol>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_8oatu2ty">
             <statement>
-                <p>
+                <p xml:id="auto_3xa00w3w">
                     Interpret the histogram and frequency polygon graph below and answer the questions given.
                 </p>
                 <image width="50%">
@@ -480,40 +480,40 @@
                         \end{tikzpicture}
                     </latex-image>
                 </image>
-                <p>
-                    <ol marker="a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_hg45bydm">
+                    <ol xml:id="auto_x5gw103h" marker="a)">
+                        <li xml:id="auto_jxj8vkvp">
+                            <p xml:id="auto_aaembawt">
                                 Describe the overall shape of this rainfall distribution graph.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_dnyrna21">
+                            <p xml:id="auto_7sgzt1fv">
                                 At which rainfall ranges do the frequencies seem to decline?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_eptpnmi4">
+                            <p xml:id="auto_ep5eyp85">
                                 Calculate the total frequency across all rainfall ranges.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_qdl989j9">
+                            <p xml:id="auto_mrwap8uc">
                                 What range of rainfall appears most frequently?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_l0yljkv3">
+                            <p xml:id="auto_rg50191f">
                                 Estimate the median rainfall range from this distribution.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_uhjgdvys">
+                            <p xml:id="auto_qlwfg4rr">
                                 Which rainfall range appears to be the mode of this distribution?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_hbyk7wc5">
+                            <p xml:id="auto_7r612zas">
                                 What might cause variations in rainfall distribution?
                             </p>
                         </li>

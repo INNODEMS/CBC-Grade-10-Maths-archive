@@ -1,24 +1,24 @@
 <subsection xml:id="subsec-volume-of-a-triangular-prism">
     <title>Volume of a Triangular Prism</title>
-        <activity>
+        <activity xml:id="auto_p6oq4vvx">
             <statement>
                 
-                <p>
+                <p xml:id="auto_01wk0my1">
                     Work together in small groups of 5 to:</p>
-                        <p> Discuss ideas</p>
-                        <p> Distribute tasks (e.g., measuring, cutting, assembling)</p>
-                        <p> Share calculations
+                        <p xml:id="auto_oe4fjxj2"> Discuss ideas</p>
+                        <p xml:id="auto_x4wbn489"> Distribute tasks (e.g., measuring, cutting, assembling)</p>
+                        <p xml:id="auto_69stfl1t"> Share calculations
                 </p>
-                 <p>
-                    <ul>
-                        <li>
-                            <p>
+                 <p xml:id="auto_st9kfejl">
+                    <ul xml:id="auto_mpw1pvwq">
+                        <li xml:id="auto_2kyspeiq">
+                            <p xml:id="auto_lqcu4g6s">
                             Building a Bridge 
                             </p>
-                            <p>
+                            <p xml:id="auto_gvsrqgo1">
                             <m>\text{V } = \text{Base Area} \times \text{Height}</m> 
                             </p>
-                            <p>
+                            <p xml:id="auto_2keu1qq3">
                                 where the base area is given by <m> \frac{1}{2} \times \text{Base} \times \text{height of the triangle}</m>.
                             </p>
                         </li>
@@ -62,51 +62,51 @@
                     \end{tikzpicture}
                 </latex-image>
                 </image>
-               <p>
+               <p xml:id="auto_evvy7cv7">
                  Skills to be Developed: Measurement, visualization, real-world connection
-                <ul>
-                    <li>
-                        <p>
+                <ul xml:id="auto_2zcb7vf5">
+                    <li xml:id="auto_kiud0jvp">
+                        <p xml:id="auto_rago1awe">
                             Materials needed:
                         </p>
-                        <p>
+                        <p xml:id="auto_5lvwkid1">
                            ● Cardboard or wooden sticks 
                         </p>
-                        <p>
+                        <p xml:id="auto_ghwoat7m">
                            ●  triangular prisms
                         </p>
-                        <p>
+                        <p xml:id="auto_t9ngcxyb">
                            ● Using the cardboards or wooden sticks construct a bridge model with the triangular prism acting as supports as shown alongside.
                         </p>
-                        <p>
+                        <p xml:id="auto_tiacglod">
                            ● Have them measure the base, height of the triangle, and length of the prism. 
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_gqk937jq">
+                        <p xml:id="auto_h2yvrhyz">
                             Use the formula to calculate the volume of the prism-shaped supports.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_p3qwvw5p">
+                        <p xml:id="auto_vs3n1zdb">
                             Compare different bridge designs and discuss which structure is the strongest.
                         </p>
-                        <p>
+                        <p xml:id="auto_85kbyjxf">
                            Why Choose the "Build a Bridge" Activity? 
                         </p>
-                        <p>
+                        <p xml:id="auto_2c1bgt9e">
                            ● Bridges are a perfect example of triangular prisms in engineering. Many bridges use triangular trusses because they:</p>
-                           <p>  Distribute weight evenly</p>
-                           <p> Provide structural stability</p>
-                            <p>Are used in real-life construction
+                           <p xml:id="auto_1v52twql">  Distribute weight evenly</p>
+                           <p xml:id="auto_e3mfio6s"> Provide structural stability</p>
+                            <p xml:id="auto_seh32m1b">Are used in real-life construction
                         </p>
-                        <p>
+                        <p xml:id="auto_shsw1txu">
                             ● By building a model bridge, students get to see, touch and manipulate triangular prisms, helping them connect abstract mathematical concepts to real-world engineering.
                         </p>
-                        <p>
+                        <p xml:id="auto_abj8kt91">
                              <m>\textbf{More Than Just Math!} </m></p>
 
-                            <p>The <m>\textbf{"Build a Bridge"} </m>activity isn't just about calculating volume—it’s about seeing math in action! 
+                            <p xml:id="auto_qppvlg2p">The <m>\textbf{"Build a Bridge"} </m>activity isn't just about calculating volume—it’s about seeing math in action! 
                         </p>
                     </li>
                 </ul>
@@ -146,10 +146,10 @@
                 </image>   
         
         
-            <example>
+            <example xml:id="auto_zhi5awct">
      <statement>
 
-        <p>
+        <p xml:id="auto_j34o3mb2">
            Find the Surface area of the triangular prism below. 
         </p> 
         <image width="50%">
@@ -184,20 +184,20 @@
     </image> 
      </statement>
      <solution>
-        <p>
+        <p xml:id="auto_7wi7rxuf">
            Step 1: Find the area of the base. 
         </p>
-        <p>
+        <p xml:id="auto_oxrsgppy">
             <md>
                 <mrow> \text{area of a triangle} = \amp \frac{1}{2} b\, \times \,h</mrow>
                 <mrow> = \amp \frac{1}{2} \times 8 \text{cm}  \times 12\, \text{cm} </mrow>
                 <mrow> = \amp 48\, \text{cm}^2</mrow>
             </md>
         </p>
-        <p>
+        <p xml:id="auto_9txwajjz">
            Step 2: Multiply the area of the base by the height of the solid to find the volume 
         </p>
-        <p>
+        <p xml:id="auto_xsctqzhe">
             <md>
                 <mrow>\text{volume} = \amp  \text{area of base} \times \text{height}</mrow>
                 <mrow> = \amp \frac{1}{2} b \times h \times H</mrow>
@@ -205,15 +205,15 @@
                 <mrow> = \amp 576\, \text{cm}^3</mrow>
             </md>
         </p>
-        <p>
+        <p xml:id="auto_tlyg774o">
             The volume of the triangular prism is<m> \, 576 \, \text{cm}^3</m>
         </p>
      </solution>
     </example>   
-    <p>
+    <p xml:id="auto_y3tsx87m">
         <m>\textbf{Exercise}</m>
     </p>
-    <p>
+    <p xml:id="auto_zodn4x72">
             1. A triangular prism has a volume of 360 cm³. The base of the triangular cross-section is 10 cm, and the height of the triangle is 9 cm.
          Find the length of the prism.
     </p>
@@ -246,13 +246,13 @@
         </latex-image>
     
     </image> 
-    <p>
+    <p xml:id="auto_b1tcskwi">
       2.  
 
         A water trough is in the shape of a triangular prism. The triangular cross-section has a base of 10 cm and a height of 12 cm. The trough is 2 meters long.
         How much water can it hold in liters? (Hint: 1 cm³ = 1 mL, and 1,000 mL = 1 L)
     </p>
-    <p>
+    <p xml:id="auto_3y9pxrbp">
         3. A triangular prism has a triangular base with a base length of 8 cm and a height of 6 cm. Find the total volume of the solid.
     </p>
     <image width="50%">
@@ -285,21 +285,21 @@
     
     </image> 
         
-    <p>
+    <p xml:id="auto_auhooss4">
         
        4. A storage container is shaped like two triangular prisms joined together along their rectangular faces. Each triangular prism has a base of 5 cm, a height of 4 cm, and a length of 20 cm.
       Find the total volume of the container.
     </p>
-    <p>
+    <p xml:id="auto_ejh0nx47">
       5.  A house-shaped block consists of a rectangular prism 6 cm by 8 cm by 12 cm with a triangular prism (with a base of 8 cm and a height of 6 cm) attached on top.
         The figures below shows the blocks whey they are divided into two equal halves. Find the total volume of the solid.
     </p>
-   <p>
+   <p xml:id="auto_jgvfi47o">
       6.  A company manufactures Toblerone-shaped chocolate bars, which are shaped like triangular prisms. Each bar has a triangular cross-section with a base of 5 cm and a height of 4 cm, and the length of the chocolate bar is 30 cm.
         Find the volume of a single chocolate bar.
         If 100 bars are packed into a box, what is the total volume of chocolate in the box?
     </p>
-    <p>
+    <p xml:id="auto_5ud4mr0z">
       7.  An architect designs a triangular prism-shaped roof for a house. The triangular cross-section has a base of 6 m and a height of 4 m. The length of the roof is 12 m.
        Calculate the total volume of the roof structure.
     </p>

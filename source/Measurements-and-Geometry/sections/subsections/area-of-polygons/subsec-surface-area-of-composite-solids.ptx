@@ -2,92 +2,92 @@
     <title>Surface Area of Composite solids</title>
 
      
-	 	<activity>
+	 	<activity xml:id="auto_ivijlm70">
 		<statement>
-			<p>
+			<p xml:id="auto_4b8b0w08">
 				<m>\textbf{Tree Model Surface Area}</m>
 			</p>
-			<p>
+			<p xml:id="auto_w55xhc9l">
 				Theme: Modeling a tree using a cylinder \<m>textbf{trunk}</m> and hemisphere <m>\textbf{tree top}</m> or cone <m>\textbf{pine tree top}</m>
 			</p>
-			<p>
+			<p xml:id="auto_9sho1221">
 				We  will model a tree trunk as a composite solid, then calculate the total surface area, excluding the part where the top and trunk connect.
 			</p>
-			<p>
-				<ul>
-					<li>
-						<p>
+			<p xml:id="auto_anx39ab6">
+				<ul xml:id="auto_7bjzjudv">
+					<li xml:id="auto_tlj76fyk">
+						<p xml:id="auto_00h4lgrr">
 							<m>\textbf{Materials needed:}</m>
 						</p>
 					</li>
-					<li>
-						<p>
+					<li xml:id="auto_qjxs1ar6">
+						<p xml:id="auto_xyvvs9jf">
 							Nets or templates for:
 						</p>	
-						<p>
+						<p xml:id="auto_0c6iwoi2">
 							 Cylinder (tree trunk)
 						</p>
-						<p>
+						<p xml:id="auto_ahpfhbgo">
 							 Cone or hemisphere (tree top)
 						</p>   
 					</li>
-					<li>
-						<p>
+					<li xml:id="auto_2rskzxsj">
+						<p xml:id="auto_z9n24t7u">
 							Scissors, glue or tape
 						</p>
 					</li>
-					<li>
-						<p>
+					<li xml:id="auto_7t0ral6w">
+						<p xml:id="auto_4l9ypgjz">
 							Rulers and string
 						</p>
-						<p>
+						<p xml:id="auto_7b8e6liq">
 							 Step-by-Step Instructions.
 						</p>
-						<p>
+						<p xml:id="auto_l84vfav9">
 							1. Create the Model
 						</p>
 					</li>
-					<li>
-						<p>
+					<li xml:id="auto_oqzzzzqi">
+						<p xml:id="auto_n1lj209r">
 							Each student or group builds a tree model using
 						</p>
 					</li>
-					<li>
-						<p>
+					<li xml:id="auto_f2e2tslo">
+						<p xml:id="auto_6itvkg9k">
 							A cylinder for the trunk
 						</p>
 					</li>
-					<li>
-						<p>
+					<li xml:id="auto_52x7zshh">
+						<p xml:id="auto_3wus8xwu">
 
                             Either a cone (pine tree) or a hemisphere (bushy tree) for the top
 							
 						</p>
-						<p>
+						<p xml:id="auto_7kllb656">
 							For example, a pine tree would be a cone on top of a cylinder.
 						</p>
-						<p>
+						<p xml:id="auto_hky39e93">
 							2. Label Dimensions
 						</p>
 					</li>
-					<li>
-						<p>
+					<li xml:id="auto_8x0bi9ou">
+						<p xml:id="auto_ktuvfwse">
 							Measure and label your dimensions (or give them pre-set values). For example:
                         </p>
-							<p>	♦ Radius of trunk = 3 cm</p>
+							<p xml:id="auto_zlz19ns1">	♦ Radius of trunk = 3 cm</p>
 
-							<p>	♦ Height of trunk = 10 cm</p>
+							<p xml:id="auto_p2ojchc3">	♦ Height of trunk = 10 cm</p>
 
-							<p>	♦ Radius of cone = 3 cm</p>
+							<p xml:id="auto_7tp7tzt4">	♦ Radius of cone = 3 cm</p>
 
-							<p>	♦ Slant height of cone = 5 cm
+							<p xml:id="auto_qgocj62g">	♦ Slant height of cone = 5 cm
 						</p>
-						<p>
+						<p xml:id="auto_wvy1otmx">
 							3. Surface Area Calculation
 						</p>
 					</li>
-					<li>
-						<p>
+					<li xml:id="auto_qp2let8m">
+						<p xml:id="auto_bxitydkp">
 							Surface area of cylinder:
 
 							♦ Lateral area: <m>2 \pi r h</m>
@@ -97,54 +97,54 @@
 							♦ Do NOT count the top circle — it is covered by the cone
 						</p>
 					</li>
-					<li>
-						<p>
+					<li xml:id="auto_zy51oqkq">
+						<p xml:id="auto_1cu97de5">
 							Surface area of cone:
 						</p>
-						<p>
+						<p xml:id="auto_u6k2wfuf">
 							♦ Lateral area: <m>2 \pi r \ell</m>
 						</p>	
-                        <p>
+                        <p xml:id="auto_jyrn1xk1">
 						♦ Do NOT count the base of the cone — it is attached to the trunk
                         </p>
-						<p>
+						<p xml:id="auto_fkkqubt7">
 						♦ Add all visible surfaces:
 						</p>
-						<p>
+						<p xml:id="auto_qxwanvr5">
 						♦ <m>\text{S.A}_{\text{total}} = \textbf{Lateral area of cone} + \textbf{Lateral area of cylinder} + \textbf{Base of cylinder}</m>
 						</p>
 					</li>
-					<li>
-						<p>
+					<li xml:id="auto_uekceonr">
+						<p xml:id="auto_z2dxy8hp">
 							Sample Calculation:
                         </p>
-						<p>
+						<p xml:id="auto_pxigwvvl">
                           With the above values:
                         </p>
-						<p>
+						<p xml:id="auto_fh5hc4uf">
 						Cylinder lateral: <m>2\pi \times (3 \, \text{cm})\times(10 \, \text{cm}) = 60 \, \text{cm} \times 3.14 =188.40 \, \text{cm}^2</m>
                          </p>
-						 <p>
+						 <p xml:id="auto_x50rma2m">
 						Cylinder base: <m>\pi \times (3 \, \text{cm})^2 =9 \, \text{cm} \times 3.14 = 28.26\, \text{cm}^2</m>
                           </p>
-						  <p>
+						  <p xml:id="auto_op79w8lx">
 						Cone lateral: <m>\pi (3 \, \text{cm}) \times (5 \, \text{cm}) = 15 \, \text{cm} \times 3.14 = 47.10 \,\text{cm}^2</m>
 						</p>
-						<p>
+						<p xml:id="auto_fbw6m8sp">
 							<m>S.A = 188.40 \, \text{cm}^2 + 28.26\, \text{cm}^2 + 47.10 \,\text{cm}^2 = 263.76 \, \text{cm}^2</m>
 						</p>
 					</li>
-					<li>
-						<p>
+					<li xml:id="auto_v2sj8m8v">
+						<p xml:id="auto_io30wia0">
 							<m>\textbf{Study Questions}</m>
 						</p>
-						<p>
+						<p xml:id="auto_5jut27ix">
                           Why don’t we count the base of the cone or the top of the cylinder?
 						</p>
-						<p>
+						<p xml:id="auto_k9dfrevh">
 							What happens if the cone is bigger than the cylinder?
 						</p>
-						<p>
+						<p xml:id="auto_r6x0o707">
 							How would the surface area change if the tree had branches modeled as small cylinders?
 						</p>
 					</li>
@@ -152,21 +152,21 @@
 			</p>
 		</statement>
 	</activity>
-	   <p>
+	   <p xml:id="auto_z1dd9jjh">
 		 A <m>\textbf{Solid}</m> is a three dimensional shape. <m> \textbf{Solids}</m> are objects with three dimensions i.e Width, Length and Height and they have surface area and volumes.. 
 	 </p>
-    <p>
+    <p xml:id="auto_cifkqu3p">
       <m>\textbf{Area of composite solids} </m>
 	</p>
-	<p>
+	<p xml:id="auto_x2fyrmw2">
 		When two or more different solids are placed together, the result is composite solids. The surface area of a composite solids can be found by adding areas of the parts of the solids.
 	</p>
 
     
-<example>
+<example xml:id="auto_fzc16mmp">
 	<statement>
 		<sidebyside>
-		 <p>
+		 <p xml:id="auto_nmjivecb">
 			Find the surface area of the figure alongside. Leave your answer in <m>\text{m}^2</m>
 		 </p>	
 		 </sidebyside>	
@@ -209,7 +209,7 @@
 			\end{tikzpicture}
 		</latex-image>
 		</image>
-		<p>
+		<p xml:id="auto_4yjltcbu">
 			Surface Area of a cone.
 			<md>
 				<mrow>\text{CSA_{cone}} = \amp \pi r \times ( \ell = \sqrt{r^2 +h^2} )</mrow>
@@ -219,7 +219,7 @@
 				<mrow> = \amp 6,280 \text{cm}^2 </mrow>
 			</md>
 		</p>
-		<p>
+		<p xml:id="auto_xnth19r6">
 			Curved Surface Area of the Cylinder
 			<md>
 				<mrow>\text{CSA_{cylinder}} = \amp  2\pi r \times h</mrow>
@@ -229,7 +229,7 @@
 				<mrow> = \amp 12, 560 \,\text{cm}^2 </mrow>
 			</md>
 		</p>
-		<p>
+		<p xml:id="auto_dwqluy3p">
 			Base Area of the Cylinder (since only the bottom is exposed)
 			<md>
 				<mrow> \text{Base Area} = \amp \pi r^2 </mrow>
@@ -238,7 +238,7 @@
 			</md>
 
 		</p>
-		<p>
+		<p xml:id="auto_hag4m43h">
 			Total Surface Area <m> = \text{CSA_{cylinder}} + \text{CSA_{cone}}  + \,\text{Base Area}  </m>
 			<md>
 				<mrow> = \amp 12, 560\, \text{cm}^2 + 6,280 \, \text{cm}^2 + 5024 \, \text{cm}^2   </mrow>
@@ -257,20 +257,20 @@
 		</solution>
 	
 </example>
-<p>
+<p xml:id="auto_aes84tms">
 	<m>\textbf{Exercise}</m>
 </p>
 <sidebyside>
-	<p>
+	<p xml:id="auto_qmzt5h5c">
 	1. The solid below is made of a cube and a square pyramid whose height is 33cm and cube sides measures 14cm. Answer the following
-   <ol marker="a)">
-	<li>
-		<p>
+   <ol xml:id="auto_1w42brc3" marker="a)">
+	<li xml:id="auto_soiscs03">
+		<p xml:id="auto_80gro80x">
 			Find the surface area of the solid shown. Give your answers to two decimal places.
 		</p>
 	</li>
-	<li>
-		<p>
+	<li xml:id="auto_qzbrsdlg">
+		<p xml:id="auto_vpc2cc1t">
 			Now determine the volume of the composite solids.
 		</p>
 	</li>
@@ -320,7 +320,7 @@
    </image>
 </sidebyside>
 <sidebyside>
-	<p>
+	<p xml:id="auto_p05vioy0">
 	2. Calculate the volume and surface area of the solid alongside.
    </p>
    
@@ -349,15 +349,15 @@
    </latex-image>
    </image>
 </sidebyside>
-<p>
+<p xml:id="auto_zeho9c51">
 	3. A right circular icecream cone with a radius of 3 cm and a height of 12 cm holds a half scoop of ice cream in the shape of a hemisphere on top. If the ice cream melts completely, will it fit inside the cone? Show all calculations to justify your answer.
    </p>
-<p>
+<p xml:id="auto_jrob5iol">
 	4. A lampshade is in the shape of a frustum of a cone. The top and bottom circular openings have diameters of 12 cm and 20 cm, respectively. 
 	If the slant height is 15 cm, find the lateral surface area of the lampshade.
 </p>
 <sidebyside>
-	<p>
+	<p xml:id="auto_bu2r79dk">
 	5. Mogaka a grade 10 student was trying to sketch an image of a ice cream cone container with icecream. Find the surface area of the sketched image alongside.
 </p>
 <image width="45%">
@@ -383,10 +383,10 @@
    </latex-image>
    </image>
    </sidebyside>
-   <p>
+   <p xml:id="auto_9ndu0goi">
 	6.A birthday cake has a cylindrical base of radius 10 cm and height 15 cm. The top is shaped like a hemisphere with the same radius. Find the total volume of the cake.
    </p>
-<p>
+<p xml:id="auto_nnvszvfz">
 	7.A goblet consists of a hemisphere on top of a cylindrical base. 
 	The hemisphere has a radius of 5 cm, and the cylinder has the same radius with a height of 12 cm.
 	 Find the surface of the goblet and determine how much liquid it can hold.

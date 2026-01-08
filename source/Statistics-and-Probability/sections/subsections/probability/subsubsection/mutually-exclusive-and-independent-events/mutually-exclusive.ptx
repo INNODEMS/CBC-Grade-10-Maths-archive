@@ -1,121 +1,121 @@
 <subsubsection xml:id="subsec-mutually-exclusive">
     <title>Mutually Exclusive</title>
-    <activity>
-        <p>
+    <activity xml:id="auto_bmvewp3q">
+        <p xml:id="auto_qftcs904">
             <m>{\color{black} \textbf{Work in groups}}</m>
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_zbwpq18v">
+            <ol xml:id="auto_ydog05vx">
+                <li xml:id="auto_g58oaqzk">
+                    <p xml:id="auto_zvt5gjan">
                         Define  Mutually exclusive events
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_j7hssq6h">
+                    <p xml:id="auto_o5uerzr4">
                         State one example of Two events that are mutually exclusive
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_qhjqe761">
+                    <p xml:id="auto_8hkedr6c">
                         In a class of 40 students, 18 take French, 22 take German, and no student takes both.
-                        <ol marker="a).">
-                            <li>
-                                <p>
+                        <ol xml:id="auto_ef2bgxve" marker="a).">
+                            <li xml:id="auto_jeeni4xx">
+                                <p xml:id="auto_hy6qz9zk">
                                     What is the probability that a randomly selected student takes French or German?
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_gxao1dlz">
+                                <p xml:id="auto_tpzv0284">
                                     Are the events “taking French” and “taking German” mutually exclusive? Explain.
                                 </p>
                             </li>
                         </ol>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_zi54ddsj">
+                    <p xml:id="auto_e2eeg0u9">
                         Compare and discuss answers with other groups
                     </p>
                 </li>
             </ol>
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_miya7f4i">
         <m>{\color{black} \textbf{Key Takeaway}}</m>
     </p>
-    <p>
+    <p xml:id="auto_c4svk6g6">
         Two events are mutually exclusive if they cannot occur at the same time.
     </p>
-    <p>
+    <p xml:id="auto_fe63ocbn">
         This means that if one event happens, the other cannot.
     </p>
-    <p>
+    <p xml:id="auto_2y4hc4l4">
         If <m>\textbf{A} </m> and <m>\text{B}</m> are mutually exclusive events, then;
         <md>
             <mrow> \textbf{P(A and B) = 0} </mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_vn1jbecu">
         <md>
             <mrow> \textbf{P}(\textbf{A} \cap \textbf{B} ) \, = \, 0 </mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_nitq32w8">
         The probability of either <m>\textbf{A}</m> or <m>\textbf{B}</m> occurring is;
         <md>
             <mrow>\textbf{P(A or B) = P(A) + P(B)} </mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_qs1eg2oh">
         <m>\text{Example} </m>
-        <ul>
-            <li>
-                <p>
+        <ul xml:id="auto_hwtaw0dz">
+            <li xml:id="auto_zpthikbm">
+                <p xml:id="auto_972l8g1l">
                     A traffic light being red and the same traffic light being green at the exact same time.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_0vmqcka6">
+                <p xml:id="auto_h3rky3kd">
                     You are sleeping and you are wide awake at the exact same moment.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_bwyiymm9">
+                <p xml:id="auto_gliaq75s">
                     A door being open and the same door being closed at the same time.
                 </p>
             </li>
         </ul>
     </p>
-    <example>
+    <example xml:id="auto_91tun6bf">
         <statement>
-            <p>
+            <p xml:id="auto_4hoqsfcf">
                 Roll a fair six-sided die, what is the probability of rolling either a <m>3</m> or a <m>5</m>?
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_spxdpuu4">
                 Sample Space
                 <md>
                     <mrow>\textbf{S = {1, 2, 3, 4, 5, 6}} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_whxg3url">
                 Favorable Outcomes
-                <ul>
-                    <li>
-                        <p>
+                <ul xml:id="auto_pgq1peuy">
+                    <li xml:id="auto_ainap9rk">
+                        <p xml:id="auto_fdp8xws3">
                             <m>\textbf{P(3)} = \frac{1}{6}</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_vo1vr41o">
+                        <p xml:id="auto_54q06phl">
                             <m>\textbf{P(5)} = \frac{1}{6}</m>
                         </p>
                     </li>
                 </ul>
             </p>
-            <p>
+            <p xml:id="auto_bomvc2if">
                 Since rolling a 3 and rolling a 5 are mutually exclusive events;
                 <md>
                     <mrow>\textbf{P(3 or 5)} = \textbf{P(3) + P(5)}  </mrow>
@@ -127,32 +127,32 @@
                     <mrow> = \frac{2}{6} = \frac{1}{3} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_g9x3ukcn">
                 the probability of rolling a <m>3</m> or <m>5</m> is <m>\frac{1}{3}</m> or <m>33.33\%</m>
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_rwaihog0">
         <statement>
-            <p>
+            <p xml:id="auto_n6b482ai">
                 A card is drawn from a standard deck of 52 playing cards.
                 Let Event A be drawing a Heart and Event B be drawing a Spade.
                 Are these events mutually exclusive? Explain
             </p>
-            <p>
-                <ol marker="a).">
-                    <li>
-                        <p>
+            <p xml:id="auto_weqyyh3j">
+                <ol xml:id="auto_r2stf299" marker="a).">
+                    <li xml:id="auto_qdu2mfeq">
+                        <p xml:id="auto_fr3ocszv">
                             Find <m> \textbf{P(A) and P(B)} </m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ugyt0b5r">
+                        <p xml:id="auto_1qq09v9j">
                             Calculate <m>\textbf{P(A or B)}</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_sxn6xz8r">
+                        <p xml:id="auto_xa9oonqc">
                             What is <m>\textbf{P}(\textbf{A} \, \cap \, \textbf{B})</m>
                         </p>
                     </li>
@@ -160,63 +160,63 @@
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_4dda3mj9">
                 Two events are mutually exclusive if they cannot happen at the same time.
                 Since a card cannot be both a Heart and a Spade, the events are mutually exclusive.
             </p>
-            <p>
-                <ol>
-                    <li>
-                        <p>
+            <p xml:id="auto_bagi6n54">
+                <ol xml:id="auto_nyv4icx9">
+                    <li xml:id="auto_z1voabn0">
+                        <p xml:id="auto_o4utq8ip">
                             We calculate the probability of drawing a Heart or a Spade.
                         </p>
-                        <p>
+                        <p xml:id="auto_egw1zaw8">
                             Since there are <m>\textbf{13 Hearts}</m> in the deck,
                         </p>
-                        <p>
+                        <p xml:id="auto_xun4s3fn">
                             <md>
                                 <mrow> \textbf{P(A)} \, = \, \frac{13}{52} </mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_muznxooc">
                             Since there are <m>\textbf{13 Spades}</m> in the deck,
                         </p>
-                        <p>
+                        <p xml:id="auto_waehv05j">
                             <md>
                                 <mrow> \textbf{P(B)} \, = \, \frac{13}{52} </mrow>
                             </md>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_lfb87wab">
+                        <p xml:id="auto_a676drrc">
                             For mutually exclusive events, we use,
                         </p>
-                        <p>
+                        <p xml:id="auto_htq4v4xo">
                             <md>
                                 <mrow> \textbf{P(A or B) = P(A) + P(B)} </mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_7w8e08nj">
                             <md>
                                 <mrow> = \frac{13}{52} + \frac{13}{52} </mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_59c7holr">
                             <md>
                                 <mrow> = \frac{26}{52} </mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_ox2iijtq">
                             <md>
                                 <mrow> = \frac{1}{2} </mrow>
                             </md>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_bm1v07rq">
+                        <p xml:id="auto_kccwwysa">
                             Since these events are mutually exclusive, their intersection is zero:
                         </p>
-                        <p>
+                        <p xml:id="auto_42z2dgg8">
                             <md>
                                 <mrow> \textbf{P} (\textbf{A} \cap \textbf{B}) = 0 </mrow>
                             </md>
@@ -227,36 +227,36 @@
         </solution>
     </example>
     <exercises xml:id="exercises-mutually-exclusive-events">
-        <exercise>
+        <exercise xml:id="auto_617qei7x">
             <statement>
-                <p>
+                <p xml:id="auto_p6zj0dle">
                     A student at Khungu Senior Secondary School tosses a coin  once. Are the events "getting heads" and "getting tails" mutually exclusive?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_wxdxn7mo">
             <statement>
-                <p>
+                <p xml:id="auto_ghyp9z1h">
                     A person selects one piece of fruit from a bowl containing apples, bananas, and oranges.Is selecting an apple and selecting a banana mutually exclusive events?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_bdiud99q">
             <statement>
-                <p>
+                <p xml:id="auto_ywdu8nc9">
                     A student recorded their method of transport to school for 10 days. The methods used were:
                     <md>
                         <mrow> \textbf{Walk, Bus, Bus, Walk, Bike, Walk, Bus, Bike, Walk, Bus} </mrow>
                     </md>
                     Let Event A = "The student walked to school" and Event B = "The student took the bus to school"
-                    <ol marker="(a).">
-                        <li>
-                            <p>
+                    <ol xml:id="auto_n50tiq9k" marker="(a).">
+                        <li xml:id="auto_foxcoqid">
+                            <p xml:id="auto_blx6oqm1">
                                 Are events A and B mutually exclusive? Explain your answer.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_2r7s591m">
+                            <p xml:id="auto_rrqrr4cv">
                                 What is the probability that the student either walked or took the bus to school on a randomly chosen day?
                             </p>
                         </li>
@@ -264,18 +264,18 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_mfytuo97">
             <statement>
-                <p>
+                <p xml:id="auto_n0e56umi">
                     A card is drawn from a standard 52-card deck. 
-                    <ol marker="(a).">
-                        <li>
-                            <p>
+                    <ol xml:id="auto_3t5bwldy" marker="(a).">
+                        <li xml:id="auto_c435yobd">
+                            <p xml:id="auto_a3aaehu1">
                                 Are the events "drawing a diamond" and "drawing a club" mutually exclusive?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_kefv1man">
+                            <p xml:id="auto_zv0ts7h7">
                                 What is the probability of drawing either a diamond or a club?
                             </p>
                         </li>
@@ -283,18 +283,18 @@
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_j9trvo45">
             <statement>
-                <p>
+                <p xml:id="auto_fn4511kl">
                     In a lottery competition, there are five cards labelled A, B, C, D, and F. A player must pick only one card to enter the competition.
-                    <ol marker="(a).">
-                        <li>
-                            <p>
+                    <ol xml:id="auto_bnysnu8x" marker="(a).">
+                        <li xml:id="auto_zmkaz8t0">
+                            <p xml:id="auto_v725s9hi">
                                 Are the events "picking card A" and "picking card F" mutually exclusive? 
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_e0zck4h7">
+                            <p xml:id="auto_702kzcnl">
                                 What is the probability of either picking card A or picking card F?
                             </p>
                         </li>

@@ -1,76 +1,76 @@
 <subsection xml:id="subsec-determining-trigonometric-ratios-using-calculator">
     <title>Determining Trigonometric Ratios Using a Calculator</title>
     
-    <activity>
-        <p>
+    <activity xml:id="auto_smxdwjqz">
+        <p xml:id="auto_qbaiq9aj">
             <m>\textbf{Work in pairs}</m>
         </p>
-        <p>
+        <p xml:id="auto_rkeoctdj">
             <term>What you require:</term>
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_tp6nkrss">
+            <ul xml:id="auto_sst1fy54">
+                <li xml:id="auto_q1pgzok4">
+                    <p xml:id="auto_9u8u88jx">
                         Scientific calculators or any other calculator having <m>sin</m>,<m>cos</m> and <m>tan</m> battons.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_i85gxzne">
+                    <p xml:id="auto_y01u3aav">
                         Protractor and ruler (for optional verification with a drawn triangle).
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_mkrn8phc">
+                    <p xml:id="auto_ypabxbxo">
                         Worksheet with a table.
                     </p>
                 </li>
             </ul>
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_zztk5xn8">
+            <ol xml:id="auto_kgnttpfb">
+                <li xml:id="auto_36ux83dx">
+                    <p xml:id="auto_wgtkxafg">
                         Turn on your scientific calculator.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_8r26rxkj">
+                    <p xml:id="auto_ojgackrb">
                         Ensure your calculator is set to degree mode (not radians).
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_wbquta6h">
+                    <p xml:id="auto_enkraa4k">
                         For each given angle (0°, 25°, 30°, etc.), do the following;
                     </p>
-                    <p>
-                        <ul>
-                            <li>
-                                <p>
+                    <p xml:id="auto_acwlkrgh">
+                        <ul xml:id="auto_r621ya2z">
+                            <li xml:id="auto_1jaco1tq">
+                                <p xml:id="auto_3aecw907">
                                     Press the sin button followed by the angle, then note the value.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_8wpaba0i">
+                                <p xml:id="auto_dcck4len">
                                     Press the cos button followed by the angle, then note the value.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_4vdqgb2b">
+                                <p xml:id="auto_ph398edg">
                                     Press the tan button followed by the angle, then note the value.
                                 </p>
                             </li>
                         </ul>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_wxpunz6a">
+                    <p xml:id="auto_trr62y3h">
                         Record all values in the table below.
                     </p>
-                    <p>
-                        <ul>
-                            <li>
-                                <p>
+                    <p xml:id="auto_q9std6de">
+                        <ul xml:id="auto_os0dmzoj">
+                            <li xml:id="auto_wr15edor">
+                                <p xml:id="auto_a447xmer">
                                     Use a calculator to find the sine, cosine, and tangent 
                                     of the given angles, and fill in the table.
                                 </p>
@@ -134,89 +134,89 @@
                     </p>
                     
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_mjw86j7l">
+                    <p xml:id="auto_jmktolra">
                         Observe and Answer
                     </p>
-                    <p>
-                        <ul>
-                            <li>
-                                <p>
+                    <p xml:id="auto_biuo6fj7">
+                        <ul xml:id="auto_v7xmt64l">
+                            <li xml:id="auto_txk4zume">
+                                <p xml:id="auto_vsngn2f1">
                                     Observe the values of sin in your table. Do they increase or decrease?
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_rqnu6a21">
+                                <p xml:id="auto_0hqjmd37">
                                     Compare the cosine values for different angles.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_8t5z71wy">
+                                <p xml:id="auto_cq6sn16s">
                                     Why does <m>tan\,90^\circ</m> display a syntax error?
                                 </p>
                             </li>
                         </ul>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_7dsf32g9">
+                    <p xml:id="auto_6vbzxi1n">
                         Discuss your work with other learners.
                     </p>
                 </li>
             </ol>
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_w4uy20o5">
         <m>\textbf{Key Takeaway}</m>
     </p>
 
 
-    <p>
+    <p xml:id="auto_6bi0r3l8">
         When given an acute angle, a calculator
         can be used to determine these ratios accurately.
         
     </p>
-    <p>
+    <p xml:id="auto_rdohl80y">
         <m>\textbf{How to determine trigonometric ratios using a calculator}</m>.
     </p>
     <image source="/Calculator.jpg" width="50%">
         <shortdescription>calculator</shortdescription>
     </image>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_wp95yylb">
+        <ol xml:id="auto_up8t1k7j">
+            <li xml:id="auto_25f81g08">
+                <p xml:id="auto_1gmj3xv7">
                     Ensure the calculator is in degree mode.
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_02p7yeoc">
+                    <ul xml:id="auto_56t5tx6q">
+                        <li xml:id="auto_4qus8ey9">
+                            <p xml:id="auto_mktc6did">
                                 Press the "<c>MODE</c>" button and select "<c>DEG</c>" (if using a scientific calculator).
                             </p>
                         </li>
                     </ul>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_9zjjmu9e">
+                <p xml:id="auto_ctx4hivd">
                     Enter the angle value.
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_iyld6yx2">
+                    <ul xml:id="auto_hbvb9nlw">
+                        <li xml:id="auto_s8rg4h6f">
+                            <p xml:id="auto_b3an74v1">
                                 For example, to find <m>sin\,30^\circ</m>, type:
                             </p>
-                            <p>
-                                <ul>
-                                    <li>
-                                        <p>
+                            <p xml:id="auto_3z0osvcn">
+                                <ul xml:id="auto_8r1ur4p9">
+                                    <li xml:id="auto_m45srrez">
+                                        <p xml:id="auto_m98bwbkx">
                                             Press <c>sin</c> <m>\to</m> Press <c>30</c> <m>\to</m> Press <c>=</c>
                                         </p>
                                     </li>
-                                    <li>
-                                        <p>
+                                    <li xml:id="auto_tmcq664z">
+                                        <p xml:id="auto_plz8ok1k">
                                             The calculator should display <m>0.5</m> or some calculator will display <m>\frac{1}{2}</m>.
                                         </p>
                                     </li>
@@ -226,31 +226,31 @@
                     </ul>
                 </p>
             </li>
-            <!-- <li>
-                <p>
+            <!-- <li xml:id="auto_2s1aifq1">
+                <p xml:id="auto_7dlpnajm">
                     Repeat for cosine and tangent.
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_4zujibas">
+                    <ul xml:id="auto_59b5q38o">
+                        <li xml:id="auto_weqif51y">
+                            <p xml:id="auto_irup0hj1">
                                 <m>cos\,30^\circ</m>
                             </p>
-                            <p>
+                            <p xml:id="auto_2yva1crg">
                                 Press <c>cos</c> <m>\to</m> Press <c>30</c> <m>\to</m> Press <c>=</c>
                             </p>
-                            <p>
+                            <p xml:id="auto_qa6erixr">
                                 The calculator should display <m>0.8660...</m> or some calculator will display <m>\frac{\sqrt{3}}{2}</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_n3bzl68q">
+                            <p xml:id="auto_my7xo3pa">
                                 <m>tan\,30^\circ</m>
                             </p>
-                            <p>
+                            <p xml:id="auto_1j0imekf">
                                 Press <c>tan</c> <m>\to</m> Press <c>30</c> <m>\to</m> Press <c>=</c>
                             </p>
-                            <p>
+                            <p xml:id="auto_3riy3p7y">
                                 The calculator should display <m>0.57735...</m> or some calculator will display <m>\frac{1}{\sqrt{3}}</m>.
                             </p>
                         </li>
@@ -259,63 +259,63 @@
             </li> -->
         </ol>
     </p>
-    <!-- <p>
+    <!-- <p xml:id="auto_8cgbxkyu">
         <term>These values correspond to the exact values
         found using the unit circle or a right-angled triangle.</term>
     </p>
-    <p>
+    <p xml:id="auto_1ls1aabb">
         <term>For any acute angle the calculator can be used to find the corresponding values of the trigonometry.</term>
     </p> -->
 
 
 
 
-    <example>
+    <example xml:id="auto_a5yjk44n">
         <statement>
-            <p>
+            <p xml:id="auto_lpx95gny">
                 Use calculator to find the following;(write your answer to <m>\textbf{4 decimal places}</m>).
             </p>
-            <p>
+            <p xml:id="auto_m18nnwgn">
                 <m>sin\,40^\circ \quad cos\, 40^\circ \quad tan\,40^\circ</m>
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_9euspjf5">
                 Ensure the calculator is in degree mode
             </p>
-            <p>
-                <ol>
-                    <li>
-                        <p>
+            <p xml:id="auto_pdwsrowv">
+                <ol xml:id="auto_x6gmp8ql">
+                    <li xml:id="auto_qfvoqq2p">
+                        <p xml:id="auto_d3n3tdh3">
                             <m>sin\,40^\circ</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_zkwzfwzf">
                             Press <c>sin</c> <m>\to</m> Press <c>40</c> <m>\to</m> Press <c>=</c>
                         </p>
-                        <p>
+                        <p xml:id="auto_9tawy5ne">
                             <m>sin\,40^\circ=0.6428</m>
                         </p>
 
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ssbp8jhy">
+                        <p xml:id="auto_w26eiffj">
                             <m>cos\,40^\circ</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_fewx33zn">
                             Press <c>cos</c> <m>\to</m> Press <c>40</c> <m>\to</m> Press <c>=</c>
                         </p>
-                        <p>
+                        <p xml:id="auto_ebwhv8n7">
                             <m>cos\,40^\circ=0.7660</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ckor759u">
+                        <p xml:id="auto_sgvyudew">
                             <m>tan\,40^\circ</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_a85rkq02">
                             Press <c>tan</c> <m>\to</m> Press <c>40</c> <m>\to</m> Press <c>=</c>
                         </p>
-                        <p>
+                        <p xml:id="auto_56qghfme">
                             <m>tan\,40^\circ=0.8391</m>
                         </p>
                     </li>
@@ -323,45 +323,45 @@
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_ksf05hxs">
         <statement>
-            <p>
+            <p xml:id="auto_js433ktd">
                 Find <m>sin\,25^\circ \quad cos\, 25^\circ \quad tan\,25^\circ</m> using calculator .
             </p>
         </statement>
         <solution>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_ixwogjoi">
+                <ul xml:id="auto_eetpfbxa">
+                    <li xml:id="auto_4tp88srn">
+                        <p xml:id="auto_vb6k0ixi">
                             <m>sin\,25^\circ</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_c4snm6os">
                             Press <c>sin</c> <m>\to</m> Press <c>25</c> <m>\to</m> Press <c>=</c>
                         </p>
-                        <p>
+                        <p xml:id="auto_3rkmht98">
                             <m>sin\,25^\circ=0.4226</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_d3se73nr">
+                        <p xml:id="auto_xgq7wfa7">
                             <m>cos\,25^\circ</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_apsloeh9">
                             Press <c>cos</c> <m>\to</m> Press <c>25</c> <m>\to</m> Press <c>=</c>
                         </p>
-                        <p>
+                        <p xml:id="auto_24klkuc7">
                             <m>cos\,25^\circ=0.9063</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_i6nqjsxi">
+                        <p xml:id="auto_hjevqfyv">
                             <m>tan\,25^\circ</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_b0i9uekr">
                             Press <c>tan</c> <m>\to</m> Press <c>25</c> <m>\to</m> Press <c>=</c>
                         </p>
-                        <p>
+                        <p xml:id="auto_k4xdf4n8">
                             <m>tan\,25^\circ=0.4663</m>
                         </p>
                     </li>
@@ -369,45 +369,45 @@
             </p>
         </solution>
     </example>
-    <!-- <example>
+    <!-- <example xml:id="auto_mk0l6ny4">
         <statement>
-            <p>
+            <p xml:id="auto_03wcnu8b">
                 What is the value of <m>sin\,65^\circ \quad cos\, 65^\circ \quad tan\,65^\circ</m> in your calculator?
             </p>
         </statement>
         <solution>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_h789mko0">
+                <ul xml:id="auto_q51e9ss9">
+                    <li xml:id="auto_ibtmf2cf">
+                        <p xml:id="auto_b29ks8tz">
                             <m>sin\,65^\circ</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_ju8urd5l">
                             Press <c>sin</c> <m>\to</m> Press <c>65</c> <m>\to</m> Press <c>=</c>
                         </p>
-                        <p>
+                        <p xml:id="auto_qfeytj85">
                             <m>sin\,65^\circ=0.9063</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_blgypium">
+                        <p xml:id="auto_i03k8rri">
                             <m>cos\,65^\circ</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_3fkiff13">
                             Press <c>cos</c> <m>\to</m> Press <c>65</c> <m>\to</m> Press <c>=</c>
                         </p>
-                        <p>
+                        <p xml:id="auto_304ttzup">
                             <m>cos\,65^\circ=0.4226</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_f7fjtmc1">
+                        <p xml:id="auto_jwmmzmra">
                             <m>tan\,65^\circ</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_yl6ni8yy">
                             Press <c>tan</c> <m>\to</m> Press <c>65</c> <m>\to</m> Press <c>=</c>
                         </p>
-                        <p>
+                        <p xml:id="auto_vqups235">
                             <m>tan\,65^\circ=2.1445</m>
                         </p>
                     </li>
@@ -415,31 +415,31 @@
             </p>
         </solution>
     </example> -->
-    <p>
+    <p xml:id="auto_z9j9urxo">
         <m>\textbf{Exercises}</m>
     </p>
-    <p>
+    <p xml:id="auto_nezhd92n">
         Use a calculator to determine the following trigonometric ratios:
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_mh4dqcno">
+        <ol xml:id="auto_obpli795">
+            <li xml:id="auto_ngfjg82c">
+                <p xml:id="auto_awyprque">
                     Find <m>sin\,35^\circ \quad cos\, 35^\circ \quad tan\,35^\circ</m>.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_pysq911o">
+                <p xml:id="auto_aihf2md4">
                     Find <m>sin\,50^\circ \quad cos\, 50^\circ \quad tan\,50^\circ</m>.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_grmtohjw">
+                <p xml:id="auto_v5b4tsej">
                     Find <m>sin\,15^\circ \quad cos\, 15^\circ \quad tan\,15^\circ</m>.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_1zvq4ryv">
+                <p xml:id="auto_zt8pc6fk">
                     Find <m>sin\,75^\circ \quad cos\, 75^\circ \quad tan\,75^\circ</m>.
                 </p>
             </li>

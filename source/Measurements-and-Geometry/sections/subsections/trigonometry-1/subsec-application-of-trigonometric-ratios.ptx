@@ -1,16 +1,16 @@
 <subsection xml:id="subsec-application-of-trigonometric-ratios">
     <title>Application of Trigonometric Ratios</title>
 
-    <introduction>
-        <!-- <p>
+    <introduction xml:id="auto_ywvq9trq">
+        <!-- <p xml:id="auto_3fyuh3jp">
             Trigonometric ratios are used to find unknown angles or side lengths in right-angled triangles. 
             These ratios have various real-life applications in different fields, helping solve problems related to measurement, 
             navigation, and engineering.
         </p>
-        <p>
+        <p xml:id="auto_ahrrxhk9">
             Trigonometry plays a crucial role in various careers and everyday problem-solving.
         </p> -->
-        <p>
+        <p xml:id="auto_aik4hlkn">
             In this section you will learn how trigonometry are used in real life situation and many more.
         </p>
     </introduction>
@@ -18,38 +18,38 @@
     <subsubsection xml:id="subsubsec-elevetion-and-dipression">
         <title>Trigonometric Ratios to Angles of Elevation and Depression</title>
         
-        <activity>
-            <p>
+        <activity xml:id="auto_tfia1gfk">
+            <p xml:id="auto_4p8wkjhq">
                 <m>\textbf{Work in groups}</m>
             </p>
-            <p>
+            <p xml:id="auto_589fpar8">
                 <term>What you require:</term>
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_2waqund6">
+                <ul xml:id="auto_oz2iqhgf">
+                    <li xml:id="auto_aawscawj">
+                        <p xml:id="auto_huw3kk5p">
                             Measuring tape or meter stick.
                         </p>
                     </li>
                     
-                    <li>
-                        <p>
+                    <li xml:id="auto_avbk330m">
+                        <p xml:id="auto_4bjcikyp">
                             Protractor or paper tube.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_6slbdzdy">
+                        <p xml:id="auto_41okgjvt">
                           Calculator (or table of trigonometric ratios).
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_zpgndx2h">
+                        <p xml:id="auto_j486k841">
                             Paper and pencil.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_s6k20m5s">
+                        <p xml:id="auto_csg0qh8r">
                            Use a clinometer, which is made from a string with
                            a weight or rock attached, like the one shown below.
                         </p>
@@ -61,46 +61,46 @@
                     
                 </ul>
             </p>
-            <p>
-                <ol>
-                    <li>
-                        <p>
+            <p xml:id="auto_jzgd915j">
+                <ol xml:id="auto_vaksm4va">
+                    <li xml:id="auto_2llmshh9">
+                        <p xml:id="auto_vrtarsda">
                             Find a tall object around your suraounding e.g tree, building, flagpole, etc.
 
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_kd8mw8x0">
+                        <p xml:id="auto_ipqsq7of">
                             Measure the distance from the base of the object to your position. Record this distance.
 
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_m21mpr8f">
+                        <p xml:id="auto_t3qxs46q">
                             Use your clinometer to measure the angle of elevation from 
                             your eye level to the top of the object. Record the angle.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_3k8r05t4">
+                        <p xml:id="auto_kj9y02a3">
                             Draw a right triangle representing the situation. Label the distance you measured, 
                             the angle of elevation, and the unknown height of the object.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_v2r2sd70">
+                        <p xml:id="auto_mfebp5sd">
                             Decide which trigonometric 
                             ratio (sine, cosine, or tangent) you need to use to find the height.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ss0rbxdj">
+                        <p xml:id="auto_dn0f6xel">
                             Use the appropriate trigonometric ratio and the measured distance and 
                             angle to calculate the height of the object. Show your work
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_azxuhvft">
+                        <p xml:id="auto_4ruwcxki">
                             Write down your calculated height. Compare your result with your
                              partner's or other groups' results. Discuss any differences.
                         </p>
@@ -144,59 +144,59 @@
             
             
         </activity>
-        <p>
+        <p xml:id="auto_jfuz2kj6">
                 <m>\textbf{Extended Activity }</m>
         </p>
-        <activity>
-            <p>
+        <activity xml:id="auto_dyl1t5jy">
+            <p xml:id="auto_n4mnbgpm">
                 <m>\textbf{Individual work}</m>
             </p>
-            <p>
+            <p xml:id="auto_cwy726zm">
                 <term>What you require:</term> Your homemade clinometer, a ruler or measuring tape, a notebook and pen and a friend (optional, but fun!)
             </p>
-            <p>
-                <ol>
-                    <li>
-                        <p>
+            <p xml:id="auto_wxkz8pge">
+                <ol xml:id="auto_14dfgkcl">
+                    <li xml:id="auto_45d1tsjp">
+                        <p xml:id="auto_06thuldl">
                             Climb up to a higher place like a step, a balcony, or a small hill
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_xwfi9dr8">
+                        <p xml:id="auto_eq78o64k">
                             Hold the clinometer at eye level, and look through it toward an object on the
                              ground (like a cone, stone, or your friend’s shoes).
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_05hsrj11">
+                        <p xml:id="auto_9pkpd3bp">
                             Watch the string and record the angle where it crosses the scale. That’s your angle of depression!
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_venda5gb">
+                        <p xml:id="auto_j0jli4zd">
                             Measure the height from your 
                             eyes to the ground (that’s your vertical distance).
                         </p>
-                        <p>
+                        <p xml:id="auto_o6syvwsd">
                             Calculate how far the object is from the base of your standing point.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_rj8skz6s">
+                        <p xml:id="auto_y3jts7n5">
                             Share and discuss your work with your classmates.
                         </p>
                     </li>
                 </ol>
             </p>
         </activity>
-        <p>
+        <p xml:id="auto_evpd00pj">
             <m>\textbf{Key Takeaway}</m>
         </p>
-        <p>
+        <p xml:id="auto_2jqeoa44">
             A <m>\textbf{clinometer}</m> (or inclinometer) is a tool used to measure the angle of elevation
             (looking up) and the angle of depression (looking down).
         </p>
-        <p>
+        <p xml:id="auto_l033v7i5">
             The figure below shows a person standing on the ground, looking at an object at the top. This forms an angle of elevation. 
             When looking down from a higher point, it forms an angle of depression.
         </p>
@@ -247,18 +247,18 @@
             
             
         </image>
-        <p>
+        <p xml:id="auto_zmh4ghr5">
             The dashed line is the horizontal line.
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_wig036eo">
+            <ul xml:id="auto_yq646lds">
+                <li xml:id="auto_a268rqcx">
+                    <p xml:id="auto_w40vtwgd">
                        <m>\textbf{Angle of Elevation:}</m>  The angle measured upward from a horizontal line to an object above.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_al2as3nl">
+                    <p xml:id="auto_rvzm56b0">
                         <m>\textbf{Angle of Depression:}</m> The angle measured downward from a horizontal line to an object below.
                     </p>
 
@@ -272,14 +272,14 @@
         
 
 
-        <example>
+        <example xml:id="auto_7kj7g6y1">
             <statement>
-                <p>
+                <p xml:id="auto_q249k5ds">
                     A person stands <m>20\,m</m> away from a tree. The angle of elevation from their eyes is (<m>1.6m</m> above the ground) to the top of the tree is <m>35^\circ</m>. Find the height of the tree.
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_n5o2ambq">
                     Look at the scetch below;
                 </p>
                 <image width="50%">
@@ -305,10 +305,10 @@
                     
                     
                 </image>
-                <p>
+                <p xml:id="auto_j0bprjf7">
                     Use <m>tan\,\theta</m>
                 </p>
-                <p>
+                <p xml:id="auto_x6vblb2a">
                     <md>
                         <mrow> tan\,35^\circ=\amp \frac{\text{Tree height}-1.6 \,m}{20\,m} </mrow>
                         <mrow> \text{Tree height}=\amp (20 \times tan\,35^\circ)+1.6 </mrow>
@@ -319,15 +319,15 @@
                 </p>
             </solution>
         </example>
-        <example>
+        <example xml:id="auto_agoh9guj">
             <statement>
-                <p>
+                <p xml:id="auto_s555qrwa">
                    A lighthouse is <m>50\,m </m> tall. A sailor spots the top of the lighthouse at an angle of elevation of <m>^\circ</m>.
                    How far is the ship from the base of the lighthouse? 
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_jjxw2g59">
                     Look at the scetch below;
                 </p>
                 <image width="50%">
@@ -351,10 +351,10 @@
                 </latex-image>
                     
                 </image>
-                <p>
+                <p xml:id="auto_dyw1ubxs">
                     Use <m>tan</m>
                 </p>
-                <p>
+                <p xml:id="auto_n2ah5szr">
                     <md>
                         <mrow> tan\,25^\circ=\amp \frac{50\,m}{\text{Base}} </mrow>
                         <mrow> \text{Base}=\amp \frac{50}{tan\,25^\circ} </mrow>
@@ -364,9 +364,9 @@
                 </p>
             </solution>
         </example>
-        <example>
+        <example xml:id="auto_3o7soa2z">
             <statement>
-                <p>
+                <p xml:id="auto_nc7zgmze">
                     A hiker stands on top of a hill that is <m>120\,cm</m> high 
                     and looks down at a cabin in a valley. The angle of
                     depression to the cabin is <m>40^\circ</m>. 
@@ -375,7 +375,7 @@
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_ne6nvb4o">
                     See the figure below;
                 </p>
                 <image width="50%">
@@ -399,10 +399,10 @@
                 </latex-image>
                    
                 </image>
-                <p>
+                <p xml:id="auto_2wdvn6yn">
                     Use <m>tan</m>:
                 </p>
-                <p>
+                <p xml:id="auto_8af8vrja">
                     <md>
                         <mrow> tan\,40^\circ=\amp \frac{120\,cm}{\text{Cabin distance}} </mrow>
                         <mrow> \text{Cabin distance}=\amp \frac{120}{tan\,40^\circ} </mrow>
@@ -413,44 +413,44 @@
                 </p>
             </solution>
         </example>
-        <p>
+        <p xml:id="auto_cv9t3o7q">
             <m>\textbf{Exercises}</m>
         </p>
        
-        <p>
+        <p xml:id="auto_usqzvo8w">
             
-            <ol>
-                <li>
-                    <p>
+            <ol xml:id="auto_82q7ccep">
+                <li xml:id="auto_snekcq1t">
+                    <p xml:id="auto_yvmg4slq">
                         A ladder is leaning against a wall, forming an angle of <m>60^\circ</m> with the ground.
                         If the ladder is <m>10\,</m> meters long, how high does it reach on the wall? Draw a
                         right-angled triangle to represent the situation
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_js6iehdg">
+                    <p xml:id="auto_1daruydh">
                         If the angle of elevation is <m>30^\circ</m> and the distance to the object is <m>50\,m</m>,
                         then the height  above eye level is:
                    </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_ati65dog">
+                    <p xml:id="auto_lj4sgnqu">
                         A drone flies to a height of <m>80</m> meters above the ground. The angle of
                         depression from the drone to a person standing on the ground is <m>30^\circ</m>. Find
                         the horizontal distance between the person and the drone’s projection on the
                         ground. Sketch the problem.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_5b4gh0le">
+                    <p xml:id="auto_rz05acqh">
                         A surveyor is standing <m>50</m> meters away from the base of a mountain. The
                         angle of elevation to the peak of the mountain is <m>30^\circ</m>. Calculate the height of
                         the mountain above the surveyor’s eye level.
                     </p>
                 </li>
-                <li>
+                <li xml:id="auto_d3fiwaox">
                     
-                    <p>
+                    <p xml:id="auto_9vp6zh7l">
                        If the angle of depression is <m>40^\circ</m> and the horizontal distance to the object is <m>20\,m</m>,
                         the vertical top is:
                     </p>
@@ -458,47 +458,47 @@
                 </li>
             </ol>
         </p>
-        <p>
+        <p xml:id="auto_omfmalsc">
             <m>\textbf{Technology Integration: Exploring Trigonometric Ratios}</m>
         </p>
-        <p>
+        <p xml:id="auto_i7klcoz6">
             To learn more on trigonometric ratios, find these interactive and insightful resources:
         </p>
-        <p>
-            <ol>
-                <li>
-                    <p>
+        <p xml:id="auto_0i42jt2p">
+            <ol xml:id="auto_evodr2i6">
+                <li xml:id="auto_ihz5eb90">
+                    <p xml:id="auto_03o1mp7t">
                         Khan Academy – Interactive Learning
                     </p>
-                    <p>
+                    <p xml:id="auto_ooruc6rp">
                         Learn trigonometric ratios in right triangles through step-by-step 
                         tutorials and hands-on exercises.
                     </p>
-                    <p>
+                    <p xml:id="auto_e86xjmxg">
                         <url href="https://www.khanacademy.org/math/geometry/hs-geo-trig/hs-geo-trig-ratios-intro/a/finding-trig-ratios-in-right-triangles" />
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_9r3526c5">
+                    <p xml:id="auto_gnvdgekt">
                         Trigonometry Short Course Guide
                     </p>
-                    <p>
+                    <p xml:id="auto_2ejxpmhn">
                         A well-structured PDF with in-depth explanations and examples to
                          strengthen your grasp of trigonometry.
                     </p>
-                    <p>
+                    <p xml:id="auto_x2guam2x">
                         <url href="https://www.govst.edu/uploadedFiles/Academics/Colleges_and_Programs/CAS/Trigonometry_Short_Course_Tutorial_Lauren_Johnson.pdf" />
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_f84j4hid">
+                    <p xml:id="auto_35kbc8o0">
                         YouTube Video – Visual Explanation
                     </p>
-                    <p>
+                    <p xml:id="auto_zx581ued">
                         Gain a clear and concise understanding of trigonometric ratios 
                         with this engaging video tutorial.
                     </p>
-                    <p>
+                    <p xml:id="auto_acloaqw1">
                         <url href="https://youtu.be/uyKvSe6Ltgs" />
                     </p>
                 </li>

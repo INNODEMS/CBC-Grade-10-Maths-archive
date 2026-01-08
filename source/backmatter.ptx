@@ -17,56 +17,56 @@
   <!-- <index> <title>Index</title> <index-list/> </index> -->
 
   <colophon>
-    <p> 
+    <p xml:id="auto_35lulrla"> 
         This book was authored in <pretext />. By the following contibutiong team;
-        <ol marker="1." cols="2">
-          <li>
-            <p>
+        <ol xml:id="auto_0l1uspnb" marker="1." cols="2">
+          <li xml:id="auto_wficerhs">
+            <p xml:id="auto_46udrrm1">
               Sheila Cherotich
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_h37wydqo">
+            <p xml:id="auto_3f0vaf31">
               Rodgers Maragia
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_8jej1lgw">
+            <p xml:id="auto_ta0s3xpn">
               Purity Ekadeli
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_rmfy9c1i">
+            <p xml:id="auto_bjo7t10j">
               Michael Onyimbo
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_22t2h9ws">
+            <p xml:id="auto_sos3eea7">
               Joseph Baya
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_8swsrgiz">
+            <p xml:id="auto_eznab4gd">
               Isdora Akinyi
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_gj0z57vp">
+            <p xml:id="auto_02rdljqr">
               Henry Onyango
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_7lqeowl6">
+            <p xml:id="auto_mih118ik">
               Hariet Moraa
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_xh6enx9m">
+            <p xml:id="auto_kdq23s69">
               Eric Morara
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_6aeij1ay">
+            <p xml:id="auto_rx6emodw">
               Daniel Murunga
             </p>
           </li>

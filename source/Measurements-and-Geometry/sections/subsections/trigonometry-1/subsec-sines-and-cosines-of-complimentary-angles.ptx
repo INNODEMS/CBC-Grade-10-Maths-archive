@@ -1,40 +1,40 @@
 <subsection xml:id="subsec-sines-and-cosines-of-complimentary-angles" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sines and Cosines of Complimentary Angles</title> 
     
-    <activity>
-        <p>
+    <activity xml:id="auto_ffexwmv2">
+        <p xml:id="auto_5d23jvn7">
             <m>\textbf{Work in pairs}</m>
         </p>
-        <p>
+        <p xml:id="auto_w3bcsgb9">
             <term>What you require:</term> A pencil, a ruler, a sciantific calculator (<m>\textbf{for verification}</m>), working material and a printed sine and cosine table.
         </p>
-        <p>
-            <ol>
-                <li>
+        <p xml:id="auto_uinx05m9">
+            <ol xml:id="auto_8o17w9s2">
+                <li xml:id="auto_3zf9hboh">
                     
-                    <p>
+                    <p xml:id="auto_pvgioxau">
                         Read from the tables the values of the
                         following pairs of angles.
                     </p>
-                    <p>
-                        <ol marker="a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_lc6mpw72">
+                        <ol xml:id="auto_mw2r0d2q" marker="a)">
+                            <li xml:id="auto_1lla9zr8">
+                                <p xml:id="auto_gcbp44ub">
                                     <m>sin\,40^\circ \quad cos\,50^\circ</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_h5pt8sp0">
+                                <p xml:id="auto_qtok7qqb">
                                     <m>cos\,30^\circ \quad sin\,60^\circ</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_st83mstr">
+                                <p xml:id="auto_iqvv8eu7">
                                     <m>sin\,70^\circ \quad cos\,20^\circ</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_z8fvcxfx">
+                                <p xml:id="auto_ssx35kmr">
                                     <m>sin\,80^\circ \quad cos\,90^\circ</m>
                                 </p>
                                 
@@ -43,13 +43,13 @@
                     </p>
                     
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_gcbrosz2">
+                    <p xml:id="auto_z1r2bro8">
                         What do you notice on the results obtained in "1"?
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_he4k0ivx">
+                    <p xml:id="auto_yaaozgr8">
                         Discuss your work with other learners in your class.
                     </p>
                 </li>
@@ -59,55 +59,55 @@
         
     </activity>
          
-    <p>
+    <p xml:id="auto_0mbwqrpo">
         <m>\textbf{Complementary angles}</m> are two angles whose sum is <m>90^\circ</m> (or <m>\frac{\pi}{2}</m>radians). 
         The sine and cosine functions of complementary angles have a special relationship:
     </p>
-    <p>
+    <p xml:id="auto_n4brzlyt">
         <md>
             <mrow> sin(90^\circ-\theta)=\amp cos \, \theta </mrow>
 
             <mrow> cos(90^\circ-\theta)=\amp  sin\, \theta</mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_mez02z8j">
         For example, if <m>y</m> is one angle and <m>x</m> is the other angle, then:
     </p>
     
-    <p>
+    <p xml:id="auto_3dbtajpx">
         <md>
             <mrow>y+x =\amp 90^\circ </mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_6odiaous">
         Generally,For any two complementary angles <m>x </m> and <m>y</m>, the following relationships hold:
     </p>
 
-    <p>
+    <p xml:id="auto_5uo3hb3t">
         <m>sin\,x=cos\,y</m> and <m>cos\,x=sin\,y</m>.
     </p>
-    <p>
+    <p xml:id="auto_c65shybe">
         This means that the sine of one angle is equal to the cosine of the other and vice versa.
     </p>
-    <example>
+    <example xml:id="auto_d2qqo1wr">
         <statement>
-            <p>
+            <p xml:id="auto_tfgkvl8z">
                 Find acute angles <m>\theta</m> and <m>\beta</m> if:
             </p>
-            <p>
-                <ol marker="(a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_caga3pd9">
+                <ol xml:id="auto_zeo0f7y3" marker="(a)">
+                    <li xml:id="auto_zyln100i">
+                        <p xml:id="auto_w3n7obs6">
                             <m>cos\,45^\circ=sin\,\alpha</m>.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_dsjxb2if">
+                        <p xml:id="auto_n066z3vm">
                             <m>cos\,\beta=sin\,5\beta</m>.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_exyohwfn">
+                        <p xml:id="auto_o08wpd6g">
                             <m>sin\,2\alpha=cos\,30^\circ</m>.
                         </p>
                     </li>
@@ -115,13 +115,13 @@
             </p>
         </statement>
         <solution>
-            <p>
-                <ol marker="(a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_yxcwkqhz">
+                <ol xml:id="auto_pjo795qm" marker="(a)">
+                    <li xml:id="auto_4jpyk6l1">
+                        <p xml:id="auto_icgb6z0e">
                             <m>cos\,45^\circ=sin\,\alpha</m>.
                         </p>
-                        <p>
+                        <p xml:id="auto_3larshpb">
                             Implies that, <md>
                                 <mrow> 45^\circ+\alpha=\amp 90^\circ </mrow>
                                 <mrow> =\amp  90^\circ -45^\circ</mrow>
@@ -129,11 +129,11 @@
                             </md>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_0bh9aqcq">
+                        <p xml:id="auto_q8upx4hg">
                             <m>cos\,\beta=sin\,5\beta</m>.
                         </p>
-                        <p>
+                        <p xml:id="auto_o3nzdfac">
                             Implies that, <md>
                                 <mrow> \beta+5\beta=\amp 90^\circ </mrow>
                                 <mrow> 6\beta=\amp 90^\circ </mrow>
@@ -142,11 +142,11 @@
                             </md>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ow0nt2j8">
+                        <p xml:id="auto_ecpiyxrx">
                             <m>sin\,2\alpha=cos\,30^\circ</m>.
                         </p>
-                        <p>
+                        <p xml:id="auto_nsukiezq">
                             Implies that, <md>
                                 <mrow> 2\alpha+30^\circ=\amp 90^\circ </mrow>
                                 <mrow> 2\alpha=\amp 90^\circ-30^\circ </mrow>
@@ -160,20 +160,20 @@
         </solution>
         
     </example>
-    <example>
+    <example xml:id="auto_rq2yos75">
         <statement>
-            <p>
+            <p xml:id="auto_3k5i5fca">
                 <m>A</m> and <m>B</m> are complementary angles.If <m>A=\frac{1}{2}B</m>, find:
             </p>
-            <p>
-                <ol marker="(A)">
-                    <li>
-                        <p>
+            <p xml:id="auto_2temua6q">
+                <ol xml:id="auto_koqn8dfv" marker="(A)">
+                    <li xml:id="auto_fgjjymto">
+                        <p xml:id="auto_hnuo0lca">
                             <m>sin\,A</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_vye95t8z">
+                        <p xml:id="auto_r931xwrm">
                             <m>cos\,A</m>
                         </p>
                     </li>
@@ -182,25 +182,25 @@
             
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_ettnhiyx">
                 When we say <m>A \,\text{and} \,B</m> are complimentary it implies that, <m>A+B=90^\circ</m>
             </p>
-            <p>
+            <p xml:id="auto_kpy8if91">
                 Also we have, <m>A=\frac{1}{2}B</m>
             </p>
-            <p>
+            <p xml:id="auto_le5fae8q">
                 First, Write <m>A</m> interms of  <m>A</m> that is,
             </p>
-            <p>
+            <p xml:id="auto_3k5hfr93">
                 <md>
                     <mrow>A= \amp \frac{1}{2}B</mrow>
                     <mrow>B= \amp 2A </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_s7i25pkq">
                 Since, <m>A+B=90^\circ</m>, subtitute <m>B=2A</m>
             </p>
-            <p>
+            <p xml:id="auto_brc78w97">
                 <md>
                     <mrow> A+2A=\amp  90^\circ</mrow>
                     <mrow> 3A=\amp  90^\circ</mrow>
@@ -208,40 +208,40 @@
                     <mrow> =\amp 30^\circ </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_qcjzm9mm">
                 Therefore,
             </p>
-            <p>
-                <ol marker="(a)">
-                    <li>
-                        <p>
+            <p xml:id="auto_494zg0i1">
+                <ol xml:id="auto_pjwxo5sj" marker="(a)">
+                    <li xml:id="auto_8ymne0kt">
+                        <p xml:id="auto_63abwn7c">
                             <md>
                                 <mrow>sin\,A=\amp sin\,30^\circ </mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_5mms9dy9">
                             Use tables of sine to find <m>sin\,30^\circ</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_7zvq4w63">
                             <m>sin\,30^\circ=0.5000</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_e25xtra4">
                             Therefore, <m>sin\,A=0.5000</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ws7p6pxw">
+                        <p xml:id="auto_3xm9usd2">
                             <md>
                                 <mrow>cos\,A=\amp cos\,30^\circ </mrow>
                             </md>
                         </p>
-                        <p>
+                        <p xml:id="auto_ukw3npb8">
                             Use tables of cosine to find <m>cos\,30^\circ</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_ii7wfzv5">
                             <m>cos \,30^\circ=0.8660</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_09wbg395">
                             Therefore, <m>cos\,A=0.8660</m>
                         </p>
                     </li>
@@ -252,38 +252,38 @@
     </example>
     
     <!-- STACK Questions -->
-    <exercise>
+    <exercise xml:id="auto_mnc1e5vg">
         <title>Finding Complementary Angles and Trigonometric Ratios</title>
 
-        <introduction>
-            <p>Load the question by clicking the button below.</p>
+        <introduction xml:id="auto_ytr9w0mr">
+            <p xml:id="auto_k0wqidar">Load the question by clicking the button below.</p>
         </introduction>
 
         <stack label="complementary-angles-trig-ratios" source="stack/2-0-Measurement-Geometry/2-4-Trigonometry-1/2-4-2-Sines-and-Cosines-of-Complimentary-Angles/Finding-Complementary-Angles-and-Trigonometric-Ratios.xml"/>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_oxaa8wyc">
         <title>Finding Sines and Cosines of Complementary Angles</title>
 
-        <introduction>
-            <p>Load the question by clicking the button below.</p>
+        <introduction xml:id="auto_wcscdorh">
+            <p xml:id="auto_na6vzlmn">Load the question by clicking the button below.</p>
         </introduction>
 
         <stack label="sines-cosines-complementary" source="stack/2-0-Measurement-Geometry/2-4-Trigonometry-1/2-4-2-Sines-and-Cosines-of-Complimentary-Angles/Finding-Sines-and-Cosines-of-Complementary-Angles.xml"/>
     </exercise>
 
-    <p>
+    <p xml:id="auto_im1w39bx">
         <m>\textbf{Exercises}</m>
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_ul8n6rr7">
+        <ol xml:id="auto_pa35fbgj">
+            <li xml:id="auto_b8ugr5na">
+                <p xml:id="auto_bq39w949">
                     If <m>\theta</m> is an acute angle such that <m>sin\,(\theta)=\frac{3}{5}</m>, find <m>cos(90^\circ-\theta)</m>.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_f2j98tdl">
+                <p xml:id="auto_ypug2dwa">
                     In the right-angled triangle below, 
                     find <m>sin\, \theta </m> and <m>cos \,\theta</m>, then verify that <m>sin \,\theta= cos\, \theta</m>.
                 </p>
@@ -316,14 +316,14 @@
 
             </li>
 
-            <li>
-                <p>
+            <li xml:id="auto_4ent35j5">
+                <p xml:id="auto_4ooatzx9">
                     Given that <m>cos(32^\circ) = 0.848</m>, 
                     find the value of <m>sin(58^\circ)</m> without using a calculator.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_547tr995">
+                <p xml:id="auto_o2voel2a">
                     A ladder leans against a wall, making a <m>65^\circ</m> 
                     angle with the ground. Find the height at which 
                     the ladder touches the wall if the ladder is <m>10\,m</m> long.

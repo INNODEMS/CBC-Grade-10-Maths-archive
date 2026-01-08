@@ -1,86 +1,86 @@
 <subsection xml:id="subsec-applying-quadratic-identities-in-numerical-cases" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Quadratic Identities.</title>
 
-    <introduction>
-        <activity>
-            <p>
+    <introduction xml:id="auto_4h920nmq">
+        <activity xml:id="auto_48aeyqrg">
+            <p xml:id="auto_w3ut1nw2">
                 <em><term>Work in Groups.</term></em>
             </p>
-            <p>
+            <p xml:id="auto_n0pdfhqr">
                 Form a group of atleast <m>4.</m> individuals.
                 Define, discuss and work on the following:
-                <ol>
-                    <li>
-                        <p>
+                <ol xml:id="auto_mm9bbj2i">
+                    <li xml:id="auto_kw9lvcbe">
+                        <p xml:id="auto_s4xo3krp">
                             Quadratic identities.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_zz6hr124">
+                        <p xml:id="auto_w5icpr94">
                             Difference of squares.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_kec3g3ml">
+                        <p xml:id="auto_qxivuzbx">
                             Perfect squares.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_3e0zc4qn">
+                        <p xml:id="auto_hfrvgwil">
                             Factorization of quadratic expressions.
                         </p>
                     </li>
                 </ol>
             </p>
-            <p>
+            <p xml:id="auto_ejdz2m8h">
                 Copy the following expressions and identies, observe and discuss:
-                <ol marker="(i).">
-                    <li>
-                        <p>
+                <ol xml:id="auto_51o9qzin" marker="(i).">
+                    <li xml:id="auto_97k0zyxv">
+                        <p xml:id="auto_tmm9kthh">
                             <m>(a + b)^2 = a^2 + 2ab + b^2</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_yda4yzwj">
+                        <p xml:id="auto_qxdzi7m2">
                             <m>(a - b)^2 = a^2 - 2ab + b^2 </m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ica8bgau">
+                        <p xml:id="auto_hbbqeiq5">
                             <m>(a - b)(a + b) = a^2 - b^2</m> (Difference of squares)
                         </p>
                     </li>
                 </ol>
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_93yg1k60">
+                <ul xml:id="auto_vw1vwrf2">
+                    <li xml:id="auto_ikglajhb">
+                        <p xml:id="auto_zyoq47tr">
                             Compare the different approaches groups used to solve similar problems.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_2cj0i0qy">
+                        <p xml:id="auto_f30qhtp9">
                             Discuss how quadratic identities can make simplification and factoring easier.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_13y9al8n">
+                        <p xml:id="auto_hc60wf0d">
                             Explore how these identities are useful in different contexts (e.g., solving quadratic equations, simplifying expressions in algebra).
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_q1bdimmy">
+                        <p xml:id="auto_rg8tjgax">
                             How do the identities help us solve quadratic expressions faster?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_jjowfz7u">
+                        <p xml:id="auto_krfn2jo8">
                             What happens if we don't recognize the identity right away—how might that slow us down?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_junwq6qy">
+                        <p xml:id="auto_km2ofzl8">
                             Can you think of any real-world applications where you might use quadratic identities?s
                         </p>
                     </li>
@@ -88,49 +88,49 @@
             </p>
         </activity>
 
-        <p>
+        <p xml:id="auto_adwhmbje">
             Suppose we have a equation <m>P</m> and <m>Q.</m>
         </p>
-        <p>
+        <p xml:id="auto_xpkrjbjz">
             In mathematics, an equation <m>P = Q</m> is called an <em><term>identity</term></em> if the following conditions are satisfied:
-            <ol>
-                <li>
-                    <p>
+            <ol xml:id="auto_jziokjob">
+                <li xml:id="auto_yftf6t6d">
+                    <p xml:id="auto_qlmaa03i">
                         Both sides of the equality relation contain some variables.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_vppl0yko">
+                    <p xml:id="auto_dxrc8kbg">
                         Both the sides give the same value when the variable is substituted with a particular constant.
                     </p>
                 </li>
             </ol>
         </p>
 
-        <note>
-        <p>
+        <note xml:id="auto_hz9nmq1y">
+        <p xml:id="auto_mxp9xqmu">
             
         </p>
-            <p>
+            <p xml:id="auto_3uxk7kno">
                 If an equation satisfies the two conditions mentioned above, it is known as an identity. 
                 There are many mathematical relations that can be classified as identities, but it's not necessary to memorize all of them. 
                 However, certain key identities in algebra are essential, as they simplify calculations.
             </p>
         </note>
 
-        <p>
+        <p xml:id="auto_4lqdmfoy">
             <em><term>Quadratic identities</term></em> are special rules or formulas that help us work with <em><term>quadratic equations</term></em>.
         </p>
-        <p>
+        <p xml:id="auto_ffxnhar5">
             Common quadratic identities are:
-            <ul>
-                <li>
-                    <p>
+            <ul xml:id="auto_qpzg9nup">
+                <li xml:id="auto_v5oa0owx">
+                    <p xml:id="auto_gi577w5w">
                         Difference of squares.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_cbhxdy4m">
+                    <p xml:id="auto_xd8mst2j">
                         Perfect squares.
                     </p>
                 </li>
@@ -141,61 +141,61 @@
     <subsubsection xml:id="subsubsec-Difference-of-squares">
         <title>Difference of Squares.</title>
 
-        <activity>
-            <p>
+        <activity xml:id="auto_n92c8lr7">
+            <p xml:id="auto_shicxx74">
                 <em><term>Work in Groups.</term></em>
             </p>
-            <p> 
+            <p xml:id="auto_0vwrepx4"> 
                 Define, discuss, and work on the following:
-                <ol>
-                    <li>
-                        <p>Difference of squares.</p>
+                <ol xml:id="auto_ib1mksk6">
+                    <li xml:id="auto_uddj2qkl">
+                        <p xml:id="auto_0oiqa9c0">Difference of squares.</p>
                     </li>
-                    <li>
-                        <p>Identifying difference of squares in algebraic expressions.</p>
+                    <li xml:id="auto_pbjnedxr">
+                        <p xml:id="auto_kabvmkm0">Identifying difference of squares in algebraic expressions.</p>
                     </li>
-                    <li>
-                        <p>Factoring using the difference of squares formula.</p>
+                    <li xml:id="auto_qx2cdvj7">
+                        <p xml:id="auto_dshoygd5">Factoring using the difference of squares formula.</p>
                     </li>
-                    <li>
-                        <p>Recognizing patterns when applying the difference of squares.</p>
+                    <li xml:id="auto_eriduc3x">
+                        <p xml:id="auto_6e5xsmbv">Recognizing patterns when applying the difference of squares.</p>
                     </li>
                 </ol>
             </p>
-            <p>
+            <p xml:id="auto_rvvic8aj">
                 Copy the following expressions and identities, observe and discuss:
-                <ol marker="(i).">
-                    <li>
-                        <p><m>a^2 - b^2 = (a + b)(a - b)</m> (Difference of squares)</p>
+                <ol xml:id="auto_g1am370d" marker="(i).">
+                    <li xml:id="auto_b8wqrpfi">
+                        <p xml:id="auto_paq48u3w"><m>a^2 - b^2 = (a + b)(a - b)</m> (Difference of squares)</p>
                     </li>
                 </ol>
                 Recognize how the difference of squares applies to algebraic expressions.
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>Compare the different approaches groups used to solve similar problems.</p>
+            <p xml:id="auto_d69nh0oo">
+                <ul xml:id="auto_hosvve2c">
+                    <li xml:id="auto_r93tloof">
+                        <p xml:id="auto_iuxeexfv">Compare the different approaches groups used to solve similar problems.</p>
                     </li>
-                    <li>
-                        <p>Discuss how the difference of squares formula makes factoring easier.</p>
+                    <li xml:id="auto_d1w0i1d2">
+                        <p xml:id="auto_t3awp0g8">Discuss how the difference of squares formula makes factoring easier.</p>
                     </li>
-                    <li>
-                        <p>Explore how this identity is useful in different contexts (e.g., simplifying expressions, solving equations).</p>
+                    <li xml:id="auto_nl16z9zq">
+                        <p xml:id="auto_ym94j8il">Explore how this identity is useful in different contexts (e.g., simplifying expressions, solving equations).</p>
                     </li>
-                    <li>
-                        <p>How does recognizing the difference of squares help in solving quadratic equations?</p>
+                    <li xml:id="auto_x3ngnc7r">
+                        <p xml:id="auto_kf90qr9k">How does recognizing the difference of squares help in solving quadratic equations?</p>
                     </li>
-                    <li>
-                        <p>What happens if we don't recognize the difference of squares—how might that affect solving the problem?</p>
+                    <li xml:id="auto_c0jts7ss">
+                        <p xml:id="auto_v6e5dov0">What happens if we don't recognize the difference of squares—how might that affect solving the problem?</p>
                     </li>
-                    <li>
-                        <p>Can you think of any real-world applications where the difference of squares might be used?</p>
+                    <li xml:id="auto_06tbs9pv">
+                        <p xml:id="auto_by3pc9ct">Can you think of any real-world applications where the difference of squares might be used?</p>
                     </li>
                 </ul>
             </p>
         </activity>
 
-        <p>
+        <p xml:id="auto_6io5fc7j">
             The <em><term>Difference of Squares</term></em> is an identity that applies when you have two terms that are perfect squares and are being subtracted from each other. 
             The identity states:
             <md>
@@ -205,18 +205,18 @@
             one where the terms are subtracted and one where the terms are added.
         </p>
 
-        <p>
+        <p xml:id="auto_zt64le0r">
             In the expression <m>a^2 - b^2</m>, <m>a</m> and <m>b</m> represent the square roots of the two terms. 
             When you subtract two perfect squares, you can factor the expression as the product of two binomials: 
             <m>(a - b)</m> and <m>(a + b)</m>.
         </p>
 
-        <example>
+        <example xml:id="auto_mn30quuc">
             <statement>
-                <p>
+                <p xml:id="auto_2cx864j7">
                     
                 </p>
-                <p>
+                <p xml:id="auto_38x7l346">
                     Consider the quadratic, solve:
                     <md>
                         <mrow> \amp x^2 - 16</mrow>
@@ -224,13 +224,13 @@
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_68ybum65">
                     The expression <m>x^2 - 16</m> is in the form of a difference of squares, which follows the identity:
                     <md>
                         <mrow>a^2 - b^2 \amp = (a -b)(a + b) </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_x3bs0qo1">
                     In this case, <m>a^2 = x^2</m> and <m>b^2 = 16.</m> The square roots of <m>x^2</m> and <m>16</m> are <m>x</m> and <m>4,</m>
                     respectively.
                     We can rewrite the expression as:
@@ -249,97 +249,97 @@
 
     <subsubsection xml:id="subsubsec-Perfect-squares">
         <title>Perfect Squares.</title>
-        <activity>
-            <p>
+        <activity xml:id="auto_74ku4skj">
+            <p xml:id="auto_6noznayl">
                 <em><term>Work in Groups.</term></em>
             </p>
-            <p> 
+            <p xml:id="auto_syj4tt0i"> 
                 Define, discuss, and work on the following:
-                <ol>
-                    <li>
-                        <p>Perfect square identities.</p>
+                <ol xml:id="auto_3148ued9">
+                    <li xml:id="auto_wsudy8rp">
+                        <p xml:id="auto_vlvoxnvs">Perfect square identities.</p>
                     </li>
-                    <li>
-                        <p>Expanding perfect squares.</p>
+                    <li xml:id="auto_ey07mc6d">
+                        <p xml:id="auto_te3t9hls">Expanding perfect squares.</p>
                     </li>
-                    <li>
-                        <p>Recognizing perfect square trinomials.</p>
+                    <li xml:id="auto_adwuml0y">
+                        <p xml:id="auto_53ds0cpx">Recognizing perfect square trinomials.</p>
                     </li>
-                    <li>
-                        <p>Factoring perfect square trinomials.</p>
+                    <li xml:id="auto_c1xaqxqy">
+                        <p xml:id="auto_l7jq3r68">Factoring perfect square trinomials.</p>
                     </li>
                 </ol>
             </p>
-            <p>
+            <p xml:id="auto_n88vtyug">
                 Copy the following expressions and identities, observe and discuss:
-                <ol marker="(i).">
-                    <li>
-                        <p><m>(a + b)^2 = a^2 + 2ab + b^2</m></p>
+                <ol xml:id="auto_7358sl2i" marker="(i).">
+                    <li xml:id="auto_78ftm4rs">
+                        <p xml:id="auto_mrru4jd1"><m>(a + b)^2 = a^2 + 2ab + b^2</m></p>
                     </li>
-                    <li>
-                        <p><m>(a - b)^2 = a^2 - 2ab + b^2</m></p>
+                    <li xml:id="auto_yqpqqrh1">
+                        <p xml:id="auto_yswccb1u"><m>(a - b)^2 = a^2 - 2ab + b^2</m></p>
                     </li>  
                 </ol>
                 Recognize the middle term is twice the product of the two terms.
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>Compare the different approaches groups used to solve similar problems.</p>
+            <p xml:id="auto_cw0bm48f">
+                <ul xml:id="auto_8t1wkkkc">
+                    <li xml:id="auto_7yftgznn">
+                        <p xml:id="auto_rhge83a5">Compare the different approaches groups used to solve similar problems.</p>
                     </li>
-                    <li>
-                        <p>Discuss how perfect square identities can make simplification and factoring easier.</p>
+                    <li xml:id="auto_qk3bivoz">
+                        <p xml:id="auto_6dizxfpf">Discuss how perfect square identities can make simplification and factoring easier.</p>
                     </li>
-                    <li>
-                        <p>Explore how these identities are useful in different contexts (e.g., solving quadratic equations, simplifying expressions in algebra).</p>
+                    <li xml:id="auto_2bw1e7xu">
+                        <p xml:id="auto_0995et3v">Explore how these identities are useful in different contexts (e.g., solving quadratic equations, simplifying expressions in algebra).</p>
                     </li>
-                    <li>
-                        <p>How do perfect square identities help us solve quadratic expressions faster?</p>
+                    <li xml:id="auto_j078nsc3">
+                        <p xml:id="auto_q80110rz">How do perfect square identities help us solve quadratic expressions faster?</p>
                     </li>
-                    <li>
-                        <p>What happens if we don't recognize the identity right away—how might that slow us down?</p>
+                    <li xml:id="auto_i9ba9spg">
+                        <p xml:id="auto_8mv24udt">What happens if we don't recognize the identity right away—how might that slow us down?</p>
                     </li>
-                    <li>
-                        <p>Can you think of any real-world applications where you might use perfect square identities?</p>
+                    <li xml:id="auto_ungiyv7g">
+                        <p xml:id="auto_b1si2l1z">Can you think of any real-world applications where you might use perfect square identities?</p>
                     </li>
                 </ul>
             </p>
         </activity>
 
-        <p>
+        <p xml:id="auto_5urcatj0">
             A <em><term>Perfect Square</term></em> is a special kind of trinomial that can be factored into the square of a binomial. 
             There are two forms of perfect square identities:
         </p>
         <sidebyside>
-            <p>
+            <p xml:id="auto_uru5ib7u">
                 <md>
                     <mrow>a^2 + 2ab +b^2 \amp = (a + b)^2 </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_421uc2sg">
                 <me>
                     and
                 </me>                
             </p>
-            <p>
+            <p xml:id="auto_zjl3y5xv">
                 <md>
                     <mrow>a^2 - 2ab + b^2 \amp = (a - b)^2</mrow>
                 </md>
             </p>
         </sidebyside>
-        <p>
+        <p xml:id="auto_pko9eplu">
             In these identities, the expression on the left is a perfect square, which means it can be written as the square of a binomial (a two-term expression). 
             The first identity is used when the middle term is positive, and the second identity is used when the middle term is negative.
         </p>
 
-        <example>
+        <example xml:id="auto_lghfp9uf">
         <title>(Using the first identity)</title>
             
             <statement>
-                <p>
+                <p xml:id="auto_337ziu2l">
                     
                 </p>
-                <p>
+                <p xml:id="auto_x51vq7pa">
                     Consider the quadratic below:
                     <me>
                         x^2 + 6x + 9
@@ -348,32 +348,32 @@
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_fufdksm2">
                     The expression <m>x^2 + 6x + 9</m> is perfefect square. A perfect square follows the pattern:
                     <md>
                         <mrow> (a + b)^2 \amp = a^2 + 2ab + b^2 </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_kdvrndd2">
                     Here, <m>a^2 = x^2, 2ab = 6x</m> and <m>b^2 = 9.</m> The square roots of <m>x^2</m> and <m>9</m> are <m>x</m> and <m>3,</m>
                     respectively.
                 </p>
-                <p>
+                <p xml:id="auto_zscewmpu">
                     In this case, the expression <m>x^2 + 6x + 9</m> matches the form <m>a^2 + 2ab + b^2,</m> where:
-                    <ul>
-                        <li>
-                            <p>
+                    <ul xml:id="auto_ff2rrgsq">
+                        <li xml:id="auto_311rgz3s">
+                            <p xml:id="auto_zrc2ix8o">
                                 <m>a = x,</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_dadl25m1">
+                            <p xml:id="auto_p64owyh8">
                                 <m>b = 3.</m>
                             </p>
                         </li>
                     </ul>
                 </p>
-                <p>
+                <p xml:id="auto_5ppnzclr">
                     The middle term <m>2ab</m> is <m>6x,</m> which fits the formula for a perfect square with a negative middle term. 
                     Applying the identity:
                     <md>
@@ -385,14 +385,14 @@
 
         </example>
 
-        <example>
+        <example xml:id="auto_k7l8ya7y">
         <title>(Using the second identity)</title>
 
             <statement>
-                <p>
+                <p xml:id="auto_g30c3yuh">
                     
                 </p>
-                <p>
+                <p xml:id="auto_sim21xel">
                     Using the quadratic below:
                     <me>
                         x^2 - 10x + 25
@@ -401,27 +401,27 @@
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_mlh0k3g0">
                     The expression <m>x^2 - 10x + 25</m> matches the form <m>a^2 - 2ab + b^2</m> where:
-                    <ul>
-                        <li>
-                            <p>
+                    <ul xml:id="auto_efc9ekuh">
+                        <li xml:id="auto_xgwt06xm">
+                            <p xml:id="auto_izloefdf">
                                 <m>a = x,</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_mr2cnp4e">
+                            <p xml:id="auto_5vhaxlz4">
                                 <m>b = 5.</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_gbasduwa">
+                            <p xml:id="auto_f684qa91">
                                 The middle term <m>2ab = -10x,</m> and the constant term <m>b^2 = 25.</m>
                             </p>
                         </li>
                     </ul>
                 </p>
-                <p>
+                <p xml:id="auto_bg4q1g2g">
                     So, this is a perfect square, and we can factor it as:
                     <md>
                         <mrow>x^2 - 10x + 25 \amp = (x - 5)^2 </mrow>
@@ -435,83 +435,83 @@
 
     <subsubsection xml:id="subsubsec-Factoring-quadratic">
         <title>Factoring Quadratic.</title>
-        <activity>
-            <p>
+        <activity xml:id="auto_8d7c7xfv">
+            <p xml:id="auto_vcs75nxs">
                 <em><term>Work in Groups.</term></em>
             </p>
-            <p>
+            <p xml:id="auto_nrzmbhv4">
                 Define, discuss, and work on the following:
-                <ol>
-                    <li>
-                        <p>Factorization of quadratic expressions.</p>
+                <ol xml:id="auto_cy0oysag">
+                    <li xml:id="auto_8415glv9">
+                        <p xml:id="auto_jri2ymkk">Factorization of quadratic expressions.</p>
                     </li>
-                    <li>
-                        <p>Identifying common factors in expressions.</p>
+                    <li xml:id="auto_t5t5vpxs">
+                        <p xml:id="auto_nqlpbx5r">Identifying common factors in expressions.</p>
                     </li>
-                    <li>
-                        <p>Factorizing using the method of splitting the middle term.</p>
+                    <li xml:id="auto_r7xk38g6">
+                        <p xml:id="auto_e5im5z5o">Factorizing using the method of splitting the middle term.</p>
                     </li>
-                    <li>
-                        <p>Recognizing the difference between factoring by grouping and simple factoring.</p>
+                    <li xml:id="auto_okgo1mjh">
+                        <p xml:id="auto_jd1u0ixc">Recognizing the difference between factoring by grouping and simple factoring.</p>
                     </li>
                 </ol>
             </p>
-            <p>
+            <p xml:id="auto_3xgqjox2">
                 Copy the following expressions, observe and discuss:
-                <ol marker="(i).">
-                    <li>
-                        <p>Factorize: <m>x² + 5x + 6</m></p>
+                <ol xml:id="auto_lyecuju3" marker="(i).">
+                    <li xml:id="auto_hv6jo5ok">
+                        <p xml:id="auto_5sn5kmjf">Factorize: <m>x² + 5x + 6</m></p>
                     </li>
-                    <li>
-                        <p>Factorize: <m>x² - 7x + 12</m></p>
+                    <li xml:id="auto_5sbejp29">
+                        <p xml:id="auto_ujmcqvbq">Factorize: <m>x² - 7x + 12</m></p>
                     </li>
-                    <li>
-                        <p>Factorize: <m>3x² - 15x</m></p>
+                    <li xml:id="auto_ep8and5u">
+                        <p xml:id="auto_uvcenxw1">Factorize: <m>3x² - 15x</m></p>
                     </li>
-                    <li>
-                        <p>Factorize by grouping: <m>x² + 4x + 3x + 12</m></p>
+                    <li xml:id="auto_7phcd8lz">
+                        <p xml:id="auto_f6pjjo0o">Factorize by grouping: <m>x² + 4x + 3x + 12</m></p>
                     </li>
                 </ol>
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>Compare the different approaches groups used to factor similar expressions.</p>
+            <p xml:id="auto_ddl606s6">
+                <ul xml:id="auto_jm003vhd">
+                    <li xml:id="auto_9psv10lk">
+                        <p xml:id="auto_tixw8yew">Compare the different approaches groups used to factor similar expressions.</p>
                     </li>
-                    <li>
-                        <p>Discuss how factoring helps in solving quadratic equations.</p>
+                    <li xml:id="auto_71ptwipn">
+                        <p xml:id="auto_qnyu2q8m">Discuss how factoring helps in solving quadratic equations.</p>
                     </li>
-                    <li>
-                        <p>Explore how recognizing common factors and patterns makes factoring easier.</p>
+                    <li xml:id="auto_i6sgli1d">
+                        <p xml:id="auto_cf9r66d3">Explore how recognizing common factors and patterns makes factoring easier.</p>
                     </li>
-                    <li>
-                        <p>How does factoring help us simplify algebraic expressions faster?</p>
+                    <li xml:id="auto_kcizaqqf">
+                        <p xml:id="auto_7ni4r255">How does factoring help us simplify algebraic expressions faster?</p>
                     </li>
-                    <li>
-                        <p>What challenges do you face when factoring complex expressions?</p>
+                    <li xml:id="auto_cr5dlxck">
+                        <p xml:id="auto_ji8nedih">What challenges do you face when factoring complex expressions?</p>
                     </li>
-                    <li>
-                        <p>Can you think of any real-world scenarios where factoring is useful (e.g., optimizing areas, engineering problems)?</p>
+                    <li xml:id="auto_ut2bf53g">
+                        <p xml:id="auto_dcc87j61">Can you think of any real-world scenarios where factoring is useful (e.g., optimizing areas, engineering problems)?</p>
                     </li>
                 </ul>
             </p>
         </activity>
 
-        <p>
+        <p xml:id="auto_069yhpzx">
             Factoring quadratic expressions involves expressing a quadratic equation in the form of two binomials. 
             A general quadratic equation looks like:
             <me>
                 (ax + m)(bx + n)
             </me>
             To factor a quadratic, we find two numbers <m>m</m> and <m>n</m> such that:
-            <ol marker="i." cols="2">
-                <li>
-                    <p>
+            <ol xml:id="auto_k4hivwrm" marker="i." cols="2">
+                <li xml:id="auto_s147czw9">
+                    <p xml:id="auto_5kxp88ye">
                         <m>m \times n = ac</m> (the product of <m>a</m> and <m>c</m>),
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_vem1eg94">
+                    <p xml:id="auto_btc6nekl">
                         <m>m + n = b</m> (the coefficient of <m>x</m>)
                     </p>
                 </li>
@@ -519,12 +519,12 @@
             Once we find <m>m</m> and <m>n</m>, we break the middle term <m>bx</m> into two terms using <m>m</m> and <m>n</m>, then factor by grouping.
         </p>
 
-        <example>
+        <example xml:id="auto_75ne6071">
             <statement>
-                <p>
+                <p xml:id="auto_b4fgyw70">
                     
                 </p>
-                <p>
+                <p xml:id="auto_8y4h74xd">
                     Cosider:
                     <me>
                         x^2 + 5x + 6
@@ -533,7 +533,7 @@
             </statement>
             <solution>
 
-                <p>
+                <p xml:id="auto_wo8eabx5">
                     In this example <m>a = 1, b = 5</m> and <m>c = 6.</m> 
                     We need two numbers that when multiplied it gives <m>ac = 1 \times 6 = 6</m> 
                     and when the the two values are added up they give
@@ -541,24 +541,24 @@
                 </p>
 
                 <sidebyside>
-                    <p>
+                    <p xml:id="auto_3mgvxhfh">
                         <me>
                             2 \times 3 = 6
                         </me>                        
                     </p>
-                    <p>
+                    <p xml:id="auto_ndtj11kn">
                         <me>
                             \text{and}
                         </me>                        
                     </p>
-                    <p>
+                    <p xml:id="auto_lqkhqaf4">
                         <me>
                             2 + 3 = 5
                         </me>                        
                     </p>
                 </sidebyside>
 
-                <p>
+                <p xml:id="auto_j3e7a8ye">
                     Now, rewriting the middle term <m>5x</m> as <m>2x + 3x,</m> and then factor by grouping
                     <md>
                         <mrow>x^2 + 2x + 3x + 6 \amp </mrow>
@@ -583,53 +583,53 @@
     </subsubsection>
     
     <exercises xml:id="exercises-quadratic-identites">
-        <exercise>
+        <exercise xml:id="auto_mv6du2vz">
         <statement>
-            <p>
+            <p xml:id="auto_yz4bfzme">
                 Use the quadratic identities to write down the expansions of each of the following expressions:
-                <ol cols="2">
-                    <li>
-                        <p>
+                <ol xml:id="auto_uxl23bnn" cols="2">
+                    <li xml:id="auto_062kxagw">
+                        <p xml:id="auto_nexallf7">
                             <m>(4x + 5)^2</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_916c58wd">
+                        <p xml:id="auto_t8vejrz2">
                             <m>\left( \frac{1}{x} + \frac{1}{y} \right) \left( \frac{1}{x} - \frac{1}{y} \right)</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_vrhae2d1">
+                        <p xml:id="auto_06xfsr7n">
                             <m>(8 - x)^2</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_2vhimk8d">
+                        <p xml:id="auto_wq9r29ra">
                             <m>(x - 7)^2</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_hcml6w8v">
+                        <p xml:id="auto_yr71k5zf">
                             <m>\left( x + \frac{1}{2} \right)^2</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_h49d657i">
+                        <p xml:id="auto_91011ico">
                             <m>\left( \frac{1}{4} - \frac{3}{4}b \right)^2</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_4iavu8es">
+                        <p xml:id="auto_zr41bq5s">
                             <m>(x + 2)^2</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_gl6rq8yk">
+                        <p xml:id="auto_mbqxzkhm">
                             <m>(x + 5)^2</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_hjbti4p1">
+                        <p xml:id="auto_hkw8bmi5">
                             <m>(x + 2)(x + 3)</m>
                         </p>
                     </li>

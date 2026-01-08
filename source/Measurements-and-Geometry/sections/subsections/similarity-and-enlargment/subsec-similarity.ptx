@@ -1,17 +1,17 @@
 <subsection xml:id="subsec-similarity" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Similarity</title>
-    <activity>
-        <introduction>
-            <p>
+    <activity xml:id="auto_0176ggeo">
+        <introduction xml:id="auto_gny52g0m">
+            <p xml:id="auto_3qtyvl6x">
                 <alert>Work in pairs</alert>
             </p>
         </introduction>
-        <task>
+        <task xml:id="auto_ieyc3wr3">
             <statement>
-                <p>
+                <p xml:id="auto_ts8yloqb">
                     Draw triangle <m>ABC</m> with the following side lengths as shown in the figure below:
                 </p>
-                <p>
+                <p xml:id="auto_6x5phhm7">
                     <m>AB = 7</m> cm, <m>AC = 6</m>cm, and <m>BC = 5</m>cm.
                 </p>
                 <image width="50%">
@@ -40,12 +40,12 @@
                 </image>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_m4ve5ow5">
             <statement>
-                <p>
+                <p xml:id="auto_hzsou63u">
                     Label the angles in triangle <m>ABC</m> as follows:
                 </p>
-                <p>
+                <p xml:id="auto_3z1ta2tx">
                     <m>\angle ABC = 50^\circ</m>, <m>\angle BAC = 60^\circ</m> ,<m>\angle BCA = 70^\circ</m>
                 </p>
                 <image width="50%">
@@ -85,12 +85,12 @@
                 </image>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_p8v4sgvd">
             <statement>
-                <p>
+                <p xml:id="auto_g3wkyoqy">
                     Draw triangle <m>PQR</m> with the following side lengths as shown in the figure below:
                 </p>
-                <p>
+                <p xml:id="auto_80h5kdqi">
                     <m>PQ = 21</m> cm, <m>PR = 18</m>cm, and <m>QR = 15</m>cm.
                 </p>
                 <image width="50%">
@@ -122,12 +122,12 @@
                 </image>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_eodx2xfg">
             <statement>
-                <p>
+                <p xml:id="auto_ausiu7hk">
                     Label the angles in triangle <m>PQR</m> as follows:
                 </p>
-                <p>
+                <p xml:id="auto_12qi81u8">
                     <m>\angle PQR = 50^\circ</m>, <m>\angle QRP = 70^\circ</m> ,<m>\angle QPR = 60^\circ</m>
                 </p>
                 <image width="50%">
@@ -168,25 +168,25 @@
                 </image>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_8j7s1a2c">
             <statement>
-                <p>
+                <p xml:id="auto_arqqzxg9">
                     Find the ratio of corresponding sides:
                 </p>
-                <p>
-                    <ul>
-                        <li>
-                            <p>
+                <p xml:id="auto_wqhjpb9z">
+                    <ul xml:id="auto_cejbg2es">
+                        <li xml:id="auto_nqs28v42">
+                            <p xml:id="auto_6itocv57">
                                <m>QR</m> to <m>BC</m>  <m>(QR/BC)</m>. 
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_07pxc7py">
+                            <p xml:id="auto_iqqo0jje">
                               <m>PQ</m> to <m>AB</m>  <m>(PQ/AB)</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_qcjnpm4e">
+                            <p xml:id="auto_k8xu02bf">
                                <m>PR</m> to <m>AC</m> <m>(PR/AC)</m>. 
                             </p>
                         </li>
@@ -194,70 +194,70 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_u9x1czqr">
             <statement>
-                <p>
+                <p xml:id="auto_ca62x55v">
                     What do you notice about the ratios of corresponding sides above?
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_rxszkwtc">
             <statement>
-                <p>
+                <p xml:id="auto_ocl1103m">
                     What do you observe between <m>\angle ABC </m> and <m>\angle PQR </m>, 
                     <m>\angle BCA </m> and <m>\angle QRP </m> ,<m>\angle BAC </m> and <m>\angle QPR </m>
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_so771vsl">
             <statement>
-                <p>
+                <p xml:id="auto_d23o81gc">
                     What do you observe about the two triangles based on their corresponding sides and angles?
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_qna7k8g7">
             <statement>
-                <p>
+                <p xml:id="auto_8f6n2nkh">
                     What is the relationship between triangle <m>ABC</m> and triangle <m>PQR</m>?
                 </p>
             </statement>
         </task>
-        <task>
+        <task xml:id="auto_5kn5o33v">
             <statement>
-                <p>
+                <p xml:id="auto_xboeo1gw">
                     Discuss your findings and share your conclusions with the class.
                 </p>
             </statement>
         </task>
     </activity>
 
-    <p>
+    <p xml:id="auto_bq7rlgyc">
         <m>\textbf{Key Takeaway }</m>
     </p>
 
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_ewg8d74q">
+        <ul xml:id="auto_bi54ra89">
+            <li xml:id="auto_azyy9u23">
+                <p xml:id="auto_r26bpz51">
                     Two triangles are similar if their corresponding angles are equal and their corresponding sides are in the same ratio.
                 </p>
             </li>
 
-            <li>
-                <p>
+            <li xml:id="auto_ma5lyin9">
+                <p xml:id="auto_pqx4393b">
                      Similarity refers to a relationship between two shapes or figures where one can be transformed into the other through scaling (enlargement or reduction), without changing its shape. 
                    The two shapes are similar if they have the same shape but may differ in size.
                 </p>
             </li>
         </ul>
     </p>
-    <example>
+    <example xml:id="auto_js3ey4x5">
         <statement>
-            <p>
+            <p xml:id="auto_2r6ccufh">
                 
             </p>
-            <p>
+            <p xml:id="auto_afiyqnad">
                 In the figure below, the triangles <m>PQR</m> and <m>ABC</m> are similar. Calculate the lengths marked with letters <m>x</m> and <m>y</m>.
             </p>
 
@@ -311,11 +311,11 @@
         </statement>
 
         <solution>
-            <p>
+            <p xml:id="auto_v5idftr2">
                 <m>AB</m> corresponds to <m>PQ</m>, <m>BC</m> corresponds to <m>QR</m>, and <m>AC</m> corresponds to <m>PR</m>.
             </p>
 
-            <p>
+            <p xml:id="auto_e689n8qj">
                 <md>
                     <mrow>\text{Therefore,} \amp \frac{AB}{PQ}= \frac{AC}{PR}= \frac {BC}{QR} </mrow>
                     <mrow> =\amp \frac{6\, cm}{y}= \frac{9\, cm}{12\, cm}= \frac {x}{14\, cm} </mrow>
@@ -334,12 +334,12 @@
         </solution>
     </example>
 
-    <example>
+    <example xml:id="auto_jr7ph4oe">
         <statement>
-            <p>
+            <p xml:id="auto_s7257h6q">
                 
             </p>
-            <p>
+            <p xml:id="auto_iaydpvwi">
                 Given that triangles <m>XYZ</m> and <m>PQR</m> in  figure 2.1.3 are similar, Find the size of <m>\angle\, QPR</m>, <m>\angle\, PQR</m> and the length of line <m>PR</m>
             </p>
 
@@ -387,39 +387,39 @@
         </statement>
 
         <solution>
-            <p>
+            <p xml:id="auto_zqw1pubh">
                 Since the two triangles are equal, then their corresponding angles must be equal 
             </p>
 
-            <p>
+            <p xml:id="auto_c0emutdb">
                 <m>\angle\, ZYX</m> corresponds to <m>\angle\, QPR</m>
             </p>
             
-            <p>
+            <p xml:id="auto_02kywd6x">
                 Since <m>\angle\, ZYX=72^\circ</m>, then 
             </p>
 
-            <p>
+            <p xml:id="auto_5n291w9m">
                 <m>\angle\, QPR= 72^\circ </m>
             </p>
 
-            <p>
+            <p xml:id="auto_7ltbnz3x">
                  <m>\angle\, YZX</m> corresponds to <m>\angle\, PQR</m>
             </p>
 
-            <p>
+            <p xml:id="auto_t0rxl48c">
                 Since <m>\angle\, YZX=61^\circ</m>, then 
             </p>
 
-            <p>
+            <p xml:id="auto_tb1fxbwc">
                 <m>\angle\, PQR= 61^\circ </m>
             </p>
 
-            <p>
+            <p xml:id="auto_9d3j1n44">
                 Now to find the length of <m>PQ</m>, We use the concept of similarity
             </p>
 
-            <p>
+            <p xml:id="auto_9s8hr0jf">
                 <md>
                     <mrow>\frac{YZ}{PQ} =\amp\frac{XY}{PR} </mrow>
                     <mrow>\frac{16}{40}= \amp \frac{12}{PR}</mrow>
@@ -432,21 +432,21 @@
     </example>
     
     <!-- STACK Questions -->
-    <exercise>
+    <exercise xml:id="auto_s9raw463">
         <title>Using Similar Triangles to Find Unknown Side Lengths</title>
 
-        <introduction>
-            <p>Load the question by clicking the button below.</p>
+        <introduction xml:id="auto_ce7dpv4y">
+            <p xml:id="auto_2otlufxy">Load the question by clicking the button below.</p>
         </introduction>
 
         <stack label="similar-triangles-unknown-sides" source="stack/2-0-Measurement-Geometry/2-1-Similarity-and-Enlargement/2-1-1-Similarity/Using-Similar-Triangles-to-Find-Unknown-Side-Lengths.xml"/>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_le678ifu">
         <title>Using Similarity to Determine Unknown Lengths and Scale Factor</title>
 
-        <introduction>
-            <p>Load the question by clicking the button below.</p>
+        <introduction xml:id="auto_l98m1lfr">
+            <p xml:id="auto_4rmep16l">Load the question by clicking the button below.</p>
         </introduction>
 
         <stack label="similarity-unknown-lengths-scale" source="stack/2-0-Measurement-Geometry/2-1-Similarity-and-Enlargement/2-1-1-Similarity/Using-Similarity-to-Determine-Unknown-Lengths-and-Scale-Factor.xml"/>
@@ -454,9 +454,9 @@
     
     <exercises xml:id="exercises-similarity">
      
-     <exercise>
+     <exercise xml:id="auto_xkgtd5th">
         <statement>
-            <p>
+            <p xml:id="auto_ogo3djbs">
               In the triangles below, Determine which triangles are similar by comparing their corresponding sides:
             </p>  
             <sidebyside>
@@ -526,9 +526,9 @@
        </statement>   
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_b9uhbe1y">
         <statement>
-            <p>
+            <p xml:id="auto_ui3v9ym2">
                 Given that triangle <m>ABC</m> is similar to triangle <m>DEF</m>, as shown in the diagram below, 
             </p>
 
@@ -574,19 +574,19 @@
 
           </figure>
 
-            <p>
+            <p xml:id="auto_6g8naymg">
                 (a). Determine the measure of angle <m>\theta</m>
             </p>
 
-            <p>
+            <p xml:id="auto_ddt2629j">
                 (b). Calculate the value of <m>x</m>
             </p>
         </statement>
      </exercise>
 
-     <exercise>
+     <exercise xml:id="auto_5t8wah4v">
         <statement>
-            <p>
+            <p xml:id="auto_rl8tswna">
                 Find the value of x.
             </p>
                 
@@ -629,9 +629,9 @@
         </statement>
      </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_6t8u2nej">
         <statement>
-            <p>
+            <p xml:id="auto_1oxwd3ls">
                Triangle <m>ABE</m> is similar to triangle <m>ACD</m>, as shown in the figure below, Given that <m>DC=24\, cm</m> , <m>AE=6\, cm</m><m>ED=12\, cm</m>, determine the length of  <m>BE</m>.
             </p>
 

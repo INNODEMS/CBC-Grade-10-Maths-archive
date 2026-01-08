@@ -1,19 +1,19 @@
 <subsection xml:id="subsec-Properties-of-rotation">
     <title>Properties of Rotation</title>
-    <introduction>
-         <activity>
-            <introduction>
-                <p>
+    <introduction xml:id="auto_ug58f8t1">
+         <activity xml:id="auto_yd2qev01">
+            <introduction xml:id="auto_mvcyr8mx">
+                <p xml:id="auto_x403slos">
                     <alert>Work in pairs</alert>
                 </p>
 
-                <p>
+                <p xml:id="auto_2rw21nhl">
                      <m>\textbf{What you need:}</m> Graph paper, a ruler, a protractor and a pencil.
                 </p>
             </introduction>
-            <task>
+            <task xml:id="auto_fy4f88u1">
                 <statement>
-                    <p>
+                    <p xml:id="auto_tspibdgr">
                        On a graph paper, draw triangle <m>ABC</m> and its image, triangle <m>A'B'C'</m> as shown in the figure below.
                     </p>
                     <image source="/rotation-properties.png">
@@ -21,9 +21,9 @@
                     </image>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_ljbbxty3">
                 <statement>
-                    <p>
+                    <p xml:id="auto_x44488jd">
                         Pick a point on the graph to act as the centre of rotation. Mark this point <m>O</m>
                     </p>
                     <image source="/rotation-properties1.png">
@@ -31,9 +31,9 @@
                     </image>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_myvwrrn3">
                 <statement>
-                    <p>
+                    <p xml:id="auto_q80bty5h">
                         Using a ruler, draw a straight line from point <m>A</m> to <m>O</m> and also from point <m>A'</m> to <m>O</m> as shown below. 
                         Measure the distance <m>OA</m> and <m>OA'</m> and record your results. What do you notice?
                     </p>
@@ -42,9 +42,9 @@
                     </image>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_jks624vw">
                 <statement>
-                    <p>
+                    <p xml:id="auto_x2tv3x5x">
                         Similarly, draw a straight line from point <m>B</m> to <m>O</m> and also from point <m>B'</m> to <m>O</m>. Measure the distance <m>OB</m> and <m>OB'</m> and record your results. What do you notice?
                     </p>
                     <image source="/rotation-properties3.png">
@@ -52,9 +52,9 @@
                     </image>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_jfbgy7p6">
                 <statement>
-                    <p>
+                    <p xml:id="auto_j6yiiyog">
                         Finally, draw a straight line from point <m>C</m> to <m>O</m> and also from point <m>C'</m> to <m>O</m>. Measure the distance <m>OC</m> and <m>OC'</m> and record your results. What do you notice?
                     </p>
                     <image source="/rotation-properties4.png">
@@ -62,70 +62,70 @@
                     </image>
                 </statement>
             </task>
-            <task>
+            <task xml:id="auto_cjrgwkg8">
                 <statement>
-                    <p>
+                    <p xml:id="auto_ammpf9u5">
                         Now using a protractor, measure <m>\angle\, AOA'</m>, <m>\angle\, BOB'</m> and <m>\angle\, COC'</m> and record your results. What do you notice?
                     </p>
                 </statement>
             </task>
          </activity>
 
-        <p>
+        <p xml:id="auto_w7xwl3n5">
              <m>\textbf{Key Takeaway}</m>
         </p>
 
-         <p>
+         <p xml:id="auto_7f0tekhu">
             The distance <m>AO=A'O</m>, <m>BO=B'O</m> and <m>CO=C'O</m>
          </p>
 
-         <p>
+         <p xml:id="auto_rlmn784i">
             The distance from a point to the centre of rotation is the same as the distance from the image of that point to the centre of rotation.
          </p>
 
-         <p>
+         <p xml:id="auto_12ycley3">
             <m>\angle\, AOA'=</m> <m>\angle\, BOB'=</m>  <m>\angle\, COC'=90^\circ</m>
          </p>
 
-         <p>
+         <p xml:id="auto_02x78vv9">
             The angle of rotation is the same for all points in the shape.
          </p>
 
-         <p>
+         <p xml:id="auto_a8waxprx">
             In this case, Point <m>O</m> is the centre of rotation and angle <m>90^\circ</m> is the angle of rotation.
          </p>
        
-        <p>
+        <p xml:id="auto_ns6k94qg">
             <m>\textbf{Note:}</m>
         </p>
 
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_6n7ias13">
+            <ul xml:id="auto_1lo2rkj0">
+                <li xml:id="auto_7j1cwiba">
+                    <p xml:id="auto_4umpanu0">
                         A rotation in the anticlockwise direction is taken to be positive  i.e a rotation of <m>45^\circ</m> anticlockwise is <m>+45^\circ</m>
                     </p>
                 </li>
 
-                <li>
-                    <p>
+                <li xml:id="auto_x3y5ra26">
+                    <p xml:id="auto_3fhhzxba">
                         A rotation in the clockwise direction is taken to be negative  i.e a rotation of <m>45^\circ</m> clockwise is <m>-45^\circ</m>
                     </p>
                 </li>
 
-                <li>
-                    <p>
+                <li xml:id="auto_44822q8o">
+                    <p xml:id="auto_7fzxti0a">
                         In general, for a rotation to be completely defined, the centre and angle of rotation must be stated.
                     </p>
                 </li>
             </ul>
         </p>
-        <example>
+        <example xml:id="auto_9oei3r6r">
             <statement>
-                <p>
+                <p xml:id="auto_n1is4wtl">
                     
                 </p>
-                <p> 
+                <p xml:id="auto_x5j1d9qj"> 
                     The coordinates of the vertices for triangle <m>PQR</m> that can be graphed in the coordinate plane are <m>(-8,-6)</m>, <m>(-2,-6)</m> and <m>(-5,-3)</m>  as shown below. The triangle is rotated through <m>90^\circ</m> in a clockwise direction about the origin to produce triangle <m>P'Q'R'</m>.Copy the figure and draw triangle <m>P'Q'R'</m> 
                 </p>
 
@@ -138,7 +138,7 @@
             </statement>
 
             <solution>
-                <p>
+                <p xml:id="auto_e04urk1s">
                     
                 </p>
 
@@ -154,20 +154,20 @@
     <subsubsection xml:id="subsubsec-centre-and-angle-of-rotation">
         <title>Centre and Angle of Rotation</title>
 
-        <activity>
+        <activity xml:id="auto_1ypfbis0">
             <statement>
-                <p>
+                <p xml:id="auto_nmwm8h7i">
                    <m>\textbf{ Work in pairs.}</m>
                 </p>
 
-                <p>
+                <p xml:id="auto_yfu92ctk">
                     <m>\textbf{What you need:}</m> Graph paper, a ruler, a protractor and a pencil
                 </p>
 
-                <p>
-                    <ol>
-                        <li>
-                            <p>
+                <p xml:id="auto_iu63xygx">
+                    <ol xml:id="auto_h6duilki">
+                        <li xml:id="auto_u5lce1ua">
+                            <p xml:id="auto_18byfvk5">
                                 On a piece of graph paper draw triangle <m>ABC</m> and its image <m>A'B'C'</m> as shown in the figure below.
                             </p>
 
@@ -176,8 +176,8 @@
                             </image>
                         </li>
 
-                        <li>
-                            <p>
+                        <li xml:id="auto_8jlb4oyl">
+                            <p xml:id="auto_l9sw7vb5">
                                 Join point <m>A</m> to <m>A'</m> and construct a perpendicular bisector to <m>AA'</m> as shown below;
                             </p>
 
@@ -186,8 +186,8 @@
                             </image>
                         </li>
 
-                        <li>
-                            <p>
+                        <li xml:id="auto_8dqkgku5">
+                            <p xml:id="auto_0ivirbgw">
                                 Similary Join point <m>B</m> to <m>B'</m> and <m>C</m>  to <m>C'</m> and construct a perpendicular bisector to <m>BB'</m> and <m>CC'</m> as shown below;
                             </p>
 
@@ -196,14 +196,14 @@
                             </image>
                         </li>
 
-                        <li>
-                            <p>
+                        <li xml:id="auto_vpdx4zt0">
+                            <p xml:id="auto_b00vfuew">
                                 Now join point <m>O</m> to <m>C'</m> and <m>C</m> and measusure <m>\angle\, COC'</m>
                             </p>
                         </li>
 
-                        <li>
-                            <p>
+                        <li xml:id="auto_7p7ah1ir">
+                            <p xml:id="auto_fwen772k">
                                 Similary join point <m>O</m> to <m>B'</m> and <m>B</m> and  <m>O</m> to <m>A'</m> and <m>A</m>and measusure <m>\angle\, BOB'</m> and <m>\angle\,AOA'</m>. What do you notice?
                             </p>
 
@@ -212,8 +212,8 @@
                             </image>
                         </li>
 
-                        <li>
-                            <p>
+                        <li xml:id="auto_h7ftvbfv">
+                            <p xml:id="auto_ovjqylam">
                                 Share your work with other leaners in class
                             </p>
                         </li>
@@ -221,32 +221,32 @@
                 </p>
 
                
-                <p>
+                <p xml:id="auto_8gf8dlhv">
                       <m>\textbf{Key Takeaway}</m>
                 </p>
 
-                <p>
+                <p xml:id="auto_hgazgs57">
                     Triangle <m>A'B'C'</m> is the image of triangle <m>ABC</m> after a rotation.The centre and angle of rotation can be found by drawing the perpendicular bisectors of the lines between two sets of points, <m>C</m> and <m>C'</m> and <m>B</m> and <m>B'</m> or <m>A</m> and <m>A'</m>
                 </p>
 
-                    <p>
+                    <p xml:id="auto_7o017epv">
                       The point where two perpendicular bisectors intersect is called <m>\textbf{the centre of rotation.}</m> 
                       To find <m>\textbf{ the angle of rotation}</m>, join <m>C'</m> and <m>C</m> to the centre of rotation and measure the angle between these lines.
                 </p>
 
-                <p>
+                <p xml:id="auto_yvbzmamw">
                     <m>\angle\, COC'=</m><m>\angle\, BOB'=</m><m>\angle\, AOA'</m>
                 </p>
 
              </statement>
         </activity>
 
-        <example>
+        <example xml:id="auto_jpl8lh86">
             <statement>
-                <p>
+                <p xml:id="auto_uy8h6my8">
                     
                 </p>
-                <p>
+                <p xml:id="auto_l79imqti">
                     In the figures below, the triangle <m>X'Y'Z'</m> is the image of triangle <m>XYZ</m> after rotation. Find the centre and angle of rotation
                 </p>
 
@@ -256,14 +256,14 @@
             </statement>
 
             <solution> 
-                <p>
+                <p xml:id="auto_eeytdf1n">
                     In order to determine the centre and angle of rotation we have to follow the following steps:
                 </p>
 
-                <p>
-                    <ol>
-                        <li>
-                            <p>
+                <p xml:id="auto_qiwyctup">
+                    <ol xml:id="auto_a3nmqzhn">
+                        <li xml:id="auto_wh0wngze">
+                            <p xml:id="auto_4lklgr42">
                                 Join point <m>Z</m> to <m>Z'</m> and construct a perpendicular bisector to <m>ZZ''</m> as shown below
                             </p>
 
@@ -272,8 +272,8 @@
                             </image>
                         </li>
 
-                        <li>
-                            <p>
+                        <li xml:id="auto_cfeojeuv">
+                            <p xml:id="auto_posd01wd">
                                 Also join point <m>Y</m> to <m>Y'</m> and construct a perpendicular bisector to <m>YY'</m> as shown below. Mark the point of intersection of perpendicular bisectors <m>O</m>
                             </p>
 
@@ -282,22 +282,22 @@
                             </image>
                         </li>
 
-                        <li>
-                            <p>
+                        <li xml:id="auto_l4w501cd">
+                            <p xml:id="auto_plrj564n">
                                 Similary you can join <m>X</m> to <m>X'</m> and construct a perpendicular bisector to <m>XX'</m>
                             </p>
 
-                            <p>
+                            <p xml:id="auto_vblx9y8c">
                                 <m>\textbf{Note}</m> You can use only two points.
                             </p>
 
-                            <p>
+                            <p xml:id="auto_lqgdneur">
                                The point where perpendicular bisectors intersect is the centre of rotation.
                             </p>
                         </li>
 
-                        <li>
-                            <p>
+                        <li xml:id="auto_6bojryfl">
+                            <p xml:id="auto_vd3tztam">
                                 Now join <m>Z</m> and <m>Z'</m> to the centre of rotation <m>O</m>. Measure <m>\angle, ZOZ'</m> using a protractor. 
                             </p>
 
@@ -308,11 +308,11 @@
                     </ol>
                 </p>
 
-                <p>
+                <p xml:id="auto_20ynq4oj">
                     Centre of rotation <m>=(-1,1)</m>
                 </p>
 
-                <p>
+                <p xml:id="auto_y0gmiilr">
                     Angle of rotation <m>=-160^\circ</m> since rotation is done in a clockwise direction
                 </p>
 
@@ -321,9 +321,9 @@
 
         <exercises xml:id="exercises-centre-and-angle-of-rotation">
 
-        <exercise>
+        <exercise xml:id="auto_yvozsk8h">
             <statement>
-                <p>
+                <p xml:id="auto_fr84pd0t">
                     In the figure below, rectangle <m>A'B'C'D'</m> is the image of rectangle <m>ABCD</m> under a rotation, centre <m>O</m>
                 </p>
 
@@ -331,11 +331,11 @@
                     <shortdescription></shortdescription>
                 </image>
 
-                <p>
+                <p xml:id="auto_3vmpaxk9">
                    (a). By construction,find and label the centre <m>O</m> of roration.
                 </p>
 
-                <p>
+                <p xml:id="auto_mqr6gtln">
                     (b) Determine the angle of rotation.
                 </p>
             </statement>

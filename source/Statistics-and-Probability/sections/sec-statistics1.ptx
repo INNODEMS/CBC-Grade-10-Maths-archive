@@ -1,15 +1,15 @@
 <section xml:id="sec-statistics1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Statistics 1</title>
 
-    <introduction>
-        <p>
+    <introduction xml:id="auto_ef0pnq6e">
+        <p xml:id="auto_53b5xg2d">
             Statistics is the branch of mathematics that deals with collecting, organizing, analyzing
             and interpreting data in order to make decisions or draw conclusions.
         </p>
-        <p>
+        <p xml:id="auto_0i0ywsah">
             In our daily lives, we are constantly surrounded by data  from school exam results, sports scores, population figures, business sales, weather reports, to health records.
         </p>
-        <p>
+        <p xml:id="auto_0gy30874">
             Understanding statistics helps us make sense of this information and use it to solve real life problems.
         </p>
     </introduction>

@@ -1,11 +1,11 @@
 <subsection xml:id="subsec-identifying-lines-of-symmetry-given-an-object">
     <title>Identifying Lines of Symmetry Given an Object</title>
-      <p>
+      <p xml:id="auto_y40nceyx">
         <term>Work in groups</term>
       </p>
-    <activity>
+    <activity xml:id="auto_td79pzdn">
       
-      <p>
+      <p xml:id="auto_h0abquas">
         From a piece of paper, cut out a square shape and label it as shown below.
       </p>
 
@@ -23,11 +23,11 @@
         </latex-image>
       </image>
 
-      <p>
+      <p xml:id="auto_uu9iwq63">
         Fold the square in half from left to right such that the corner <m>A</m> aligns with corner <m>B</m> and
          corner <m>D</m> aligns with corner <m>C.</m> This will create a rectangle.
       </p>
-      <p>
+      <p xml:id="auto_q3ankio7">
         Unfold the paper and make a dotted line across the fold line and label it as <m>XY</m> as shown. 
       </p>
 
@@ -48,14 +48,14 @@
         </latex-image>
       </image>
 
-      <p>
+      <p xml:id="auto_x22sgjig">
         Notice that the left side of the line <m>XY</m> and the right side are exacly the same/ identical.
       </p>
-      <p>
+      <p xml:id="auto_vrpjd8hu">
         Now, fold the square in half from the top to the bottom such that the corner <m>D</m> aligns with corner <m>A</m> and
          corner <m>C</m> aligns with corner <m>B.</m> This will create another rectangle.
       </p>
-      <p>
+      <p xml:id="auto_chz0yg1d">
         Unfold the paper and make a dotted line across the second fold line and label it as <m>RS</m> as shown. 
       </p>
 
@@ -79,14 +79,14 @@
         </latex-image>
       </image>
 
-      <p>
+      <p xml:id="auto_yctvatuu">
         Again, you notice that the upper side of the line <m>RS</m> and the lower side are exacly the same/ identical.
       </p>
-      <p>
+      <p xml:id="auto_4ssrqtnf">
         Next, fold the paper in half from the bottom left corner <m>A</m> to the top right corner <m>C.</m>
         This creates a triangle.
       </p>
-      <p>
+      <p xml:id="auto_tqwxwnkv">
         Unfold the paper, you will notice that a fold line appears along <m>BD.</m> Trace a dotted line along 
         the fold line as showm.
       </p>
@@ -112,11 +112,11 @@
         </latex-image>
       </image>
 
-      <p>
+      <p xml:id="auto_76hcve3q">
         Finally, fold the paper in half from the top left corner <m>D</m> to the bottom right corner <m>B.</m>
         This creates another triangle.
       </p>
-      <p>
+      <p xml:id="auto_xgltn5bt">
         Now, unfold the paper, you will notice that a fold line appears along <m>AC.</m> Trace a dotted line along 
         the fold line as showm.
       </p>
@@ -143,30 +143,30 @@
         </latex-image>
       </image>
 
-      <p>
+      <p xml:id="auto_9v5dom9k">
         <term>Key Takeaway</term>
       </p>
 
-      <p>
+      <p xml:id="auto_z4vrjdin">
         There are four dotted lines <m>XY, RS, AC \text { and } BD.</m> Both sides of each line are exactly the same.
       </p>
 
-      <p>
+      <p xml:id="auto_zf8ph3o5">
         Therefore <term>symmetry</term> is when an object/shape looks exactly similar or identical on one side and the other side 
         when the object is folded/flipped, rotated or reflected. 
       </p>
-      <p>
+      <p xml:id="auto_lo2uppus">
         The four dotted lines <m>XY, RS, AC \text { and } BD</m> are known are the <term>lines of symmetry.</term> Therefore,
          a square has <m>4</m> lines of symmetry.
       </p>
-      <p>
+      <p xml:id="auto_6lwvv6m6">
         A line of symmetry divides an object or shape into similar/ identical parts, that is, one half is the mirror image of the other half. 
       </p>
     </activity>
 
-    <example>
+    <example xml:id="auto_upp1sa1k">
       <statement>
-        <p>
+        <p xml:id="auto_mcn792os">
           Find the number of lines of symmetry in the equialteral triangle below.
         </p>
 
@@ -182,7 +182,7 @@
 
       </statement>
       <solution>
-        <p>
+        <p xml:id="auto_n1fiiys6">
           An equilateral triangle has <m>3</m> lines of symmetry each one from the vertex to the midpoint of the opposite side as shown. 
         </p>
         <image width="50%">
@@ -202,9 +202,9 @@
 
     <exercises xml:id="exercises-identifying-lines-of-symmetry-given-an-object">
 
-      <exercise>
+      <exercise xml:id="auto_mac5h0ia">
       <statement>
-        <p>
+        <p xml:id="auto_re4ox7ah">
           Cut out the following shapes from a paper and find the number of lines of symmetry in each.
         </p>
         <sidebyside widths="20% 20% 20% 20%">
@@ -290,8 +290,8 @@
         </sidebyside>
       </statement>
       </exercise>
-      <exercise>
-      <p>
+      <exercise xml:id="auto_qkafemra">
+      <p xml:id="auto_mqgw21xx">
         Identify lines of symmetry in the alphabetical letters below
       </p>
       
@@ -324,9 +324,9 @@
       
       </exercise>
 
-      <exercise>
+      <exercise xml:id="auto_w5lkctr9">
         <statement>
-          <p>
+          <p xml:id="auto_ix3te792">
             Identify lines of symmetry on the different objects in your classroom and at home.
           </p>
         </statement>

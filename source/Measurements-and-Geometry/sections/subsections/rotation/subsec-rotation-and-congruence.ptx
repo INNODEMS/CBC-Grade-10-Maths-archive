@@ -1,14 +1,14 @@
 <subsection xml:id="subsec-rotation-and-congruence">
     <title>Rotation and Congruence</title>
-    <activity>
+    <activity xml:id="auto_peobzqxj">
       <statement>
-        <p>
+        <p xml:id="auto_4aoegmbx">
         <term>Work in groups</term>
       </p>
-        <p>
+        <p xml:id="auto_ia2v47ef">
           Copy the trangle <m>ABC</m>  and the point <m>D</m> on a graph paper. Using a ruler and a protractor, rotate the triangle <m>-90^\circ</m> about point <m>D.</m>
         </p>
-        <p>
+        <p xml:id="auto_2ubeivad">
           Draw a dotted line to connect vertex <m>A</m> to point <m>D</m>
         </p>
         <image>
@@ -31,7 +31,7 @@
             \end{tikzpicture}
           </latex-image>
         </image>
-        <p>
+        <p xml:id="auto_1k6xv8kp">
           Place a protractor at the line <m>AD</m> with the centre of the protractor at <m>D</m>  and measure <m>90^\circ.</m> 
            Using a ruler draw <m>DA'</m> such that <m>AD\,=\,DA'.</m>
         </p>
@@ -61,7 +61,7 @@
             \end{tikzpicture}
           </latex-image>
         </image>
-        <p>
+        <p xml:id="auto_ijeuxz5l">
           Repeat the step above for for vertices <m>B \text{ and} C.</m>
         </p>
         <image>
@@ -100,23 +100,23 @@
         </image>
       </statement>
     </activity>
-    <p>
+    <p xml:id="auto_fflaypmk">
       <term>Key Takeaway</term>
     </p>
-    <p>
+    <p xml:id="auto_8ru7y808">
       Congruence refers to a relationship between two figures or objects, whereby, they are identical in size and shape.
     </p>
-    <p>
+    <p xml:id="auto_mvxmkfgu">
       Rotation is a type of transformation that repositions an object but preserves the shape and size of the object.
        Thus, rotation produces congruent figures.
     </p>
-    <p>
+    <p xml:id="auto_6hus0hot">
       <m>\Delta ABC </m> and <m>\Delta A'B'C' </m> are similar in size and shape. Therefore, they are said to be directly congruent.
     </p>
 
-    <example>
+    <example xml:id="auto_2ctjk2qx">
       <statement>
-        <p>
+        <p xml:id="auto_7tvrxhkp">
           Triangle <m>ABC</m> is mapped onto <m>A'B'C'</m> after a rotation of <m>-45^\circ</m> and centre of rotation <m>D.</m>
         </p>
 
@@ -165,56 +165,56 @@
             \end{tikzpicture}
           </latex-image>  
         </image>
-        <p>
-          <ul>
-            <li>
-              <p>
+        <p xml:id="auto_7f4ei86m">
+          <ul xml:id="auto_dytpjrqf">
+            <li xml:id="auto_h3jzcbf8">
+              <p xml:id="auto_9cmgs94f">
                 <m>\Delta ABC \text{ and } \Delta A'B'C'</m> have the same shape and size.
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_29m78x0h">
+              <p xml:id="auto_br8kfsya">
                 The length of the corresponding sides of <m>\Delta ABC \text{ and } \Delta A'B'C'</m> are the same.
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_pckihe5v">
+              <p xml:id="auto_ldhi1awm">
                 Every corresponding internal angle for the triangles remain the same.
               </p>
             </li>
           </ul>
         </p>
-        <p>
+        <p xml:id="auto_pr5hllvg">
           Therefore, <m>\Delta ABC \text{ and } \Delta A'B'C'</m> are said to be <term>directly congruent.</term> 
         </p>
       </statement>
     </example>
 
     <exercises xml:id="exercises-identifying-congruence-in-rotation-using-objects-and-images">
-      <exercise>
+      <exercise xml:id="auto_f4hx9pmw">
         <statement>
-          <p>
+          <p xml:id="auto_6kch1zvv">
             Identify the axes of rotational symmetry and their respective order in the following:
           </p>
-          <p>
-            <ul>
-              <li>
-                <p>
+          <p xml:id="auto_1l7n5s52">
+            <ul xml:id="auto_kd9wwxms">
+              <li xml:id="auto_hyyq7rcc">
+                <p xml:id="auto_al3aphtq">
                   Cylinder
                 </p>
               </li>
-              <li>
-                <p>
+              <li xml:id="auto_ckvgocu6">
+                <p xml:id="auto_bidgvx3x">
                   Rectangular pyramid
                 </p>
               </li>
-              <li>
-                <p>
+              <li xml:id="auto_fe9h96hg">
+                <p xml:id="auto_npmopv8p">
                   Sphere
                 </p>
               </li>
-              <li>
-                <p>
+              <li xml:id="auto_5few95dp">
+                <p xml:id="auto_bfnnyu2o">
                   Cube
                 </p>
               </li>
@@ -223,9 +223,9 @@
         </statement>
       </exercise>
 
-      <exercise>
+      <exercise xml:id="auto_efkalx70">
         <statement>
-          <p>
+          <p xml:id="auto_31dnhmb3">
             Identify the axes of rotational symmetry and their respective order for the following figures:
           </p>
           <sidebyside>

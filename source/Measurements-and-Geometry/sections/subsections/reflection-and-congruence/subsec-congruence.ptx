@@ -1,10 +1,10 @@
 <subsection xml:id="subsec-congruence">
     <title>Congruence</title>
-    <activity>
-      <p>
+    <activity xml:id="auto_ucfhgshm">
+      <p xml:id="auto_q7t61gls">
         <term>Work in groups</term>
       </p>
-      <p>
+      <p xml:id="auto_lncdp06z">
         Trace and cut out the following shapes on a piece of paper.
       </p>
 
@@ -68,76 +68,76 @@
         </latex-image>
       </image>
 
-      <p>
+      <p xml:id="auto_lshpyeqj">
         Match two shapes by aligning them directly on top of each other. Discuss how the sides and angles perfectly overlap.
       </p>
-      <p>
+      <p xml:id="auto_rfvfjelj">
         Flip one shape (like turning it over) and try to align it with another shape. Discuss how the shapes still match in size and angles, even though one is flipped.
       </p>
 
-      <p>
-        <ul>
-          <li>
-            <p>
+      <p xml:id="auto_07669qyv">
+        <ul xml:id="auto_j1f2hjn2">
+          <li xml:id="auto_5rj31ssb">
+            <p xml:id="auto_bqimef3n">
               Identify the figures with the same shape.
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_jvaiahqe">
+            <p xml:id="auto_yfi9gc0a">
               Identify the figures with the same size.
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_69kiexg4">
+            <p xml:id="auto_5xi5x8rz">
               Identify figure with same size and shape.
             </p>
           </li>
         </ul>  
       </p>
-      <p>
+      <p xml:id="auto_wm3y62z2">
         <term>Key Takeaway</term>
       </p>
-      <p>
-        <ul>
-          <li>
-            <p>
+      <p xml:id="auto_evtl8dc8">
+        <ul xml:id="auto_axh2hstv">
+          <li xml:id="auto_02f0e8ne">
+            <p xml:id="auto_2hlw7jry">
               Figure with the same size and shape are said to be <term>congruent.</term>   
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_h62c4k3f">
+            <p xml:id="auto_uczi3iul">
               The symbol for congruence is <m>\cong.</m>
                For example, in your activity, <m>B \cong I.</m>
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_4a8ubl0p">
+            <p xml:id="auto_e1ps7aq6">
                Also, <m>B</m> fits directly on <m>I</m> without flipping, thus <m>B \text{ and } I</m>
                 are said to be <term>directly congruent.</term> Identify other figures that are directly congruent.
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_c9qtnp9l">
+            <p xml:id="auto_6tvzbzpm">
               <m>E \text{ and } L</m> do  not fit directly but when you flip <term>(lateral inversion)</term> figure <m>L</m> and fit it on <m>E,</m> they align. 
               This is called <term>opposite congruence.</term> Identify other figure that have opposite congruence from your activity. 
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_ku54ld3u">
+            <p xml:id="auto_rpjbwmg2">
               Figures with the same shape but different size are said to be <term>similar.</term>
             </p>
           </li>
-          <li>
-            <p>
+          <li xml:id="auto_ck2ca700">
+            <p xml:id="auto_udti77qs">
               Congruence can also be applied to line segments and angles. 
             </p>
           </li>
         </ul>
       </p>
     </activity>
-    <example>
+    <example xml:id="auto_1x1uz1mo">
       <statement>
-        <p>
+        <p xml:id="auto_mzcu4ilb">
           Here is an example of congruent polygons.
         </p>
         <image width="50%">
@@ -171,25 +171,25 @@
     </example>
 
     <exercises xml:id="exercises-congruence">
-      <exercise>
+      <exercise xml:id="auto_dshu9u91">
       <statement>
-        <p>
+        <p xml:id="auto_imoaz8ny">
           Identify figures that are:
         </p>
-        <p>
-          <ul>
-            <li>
-              <p>
+        <p xml:id="auto_0exmbgjf">
+          <ul xml:id="auto_8kooyyzp">
+            <li xml:id="auto_l42rhp87">
+              <p xml:id="auto_puxsv447">
                  Directly congruent.
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_tz8h1if3">
+              <p xml:id="auto_nkjaobd0">
                 Oppositely congruent.
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_8ohc9zn8">
+              <p xml:id="auto_ph1bb3v0">
                 Similar.
               </p>
             </li>
@@ -241,9 +241,9 @@
       </statement>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_iwcxwd4z">
       <statement>
-        <p>
+        <p xml:id="auto_raysmimz">
           Identify object around your school that have axis of symmetry and state the order of rotational symmetry.
         </p>
       </statement>

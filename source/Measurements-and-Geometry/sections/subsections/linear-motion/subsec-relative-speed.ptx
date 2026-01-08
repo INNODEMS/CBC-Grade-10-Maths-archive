@@ -1,8 +1,8 @@
 <subsection xml:id="subsec-relative-speed">
     <title>Relative Speed</title>
-    <introduction>
+    <introduction xml:id="auto_fkd2zx97">
 
-        <p>
+        <p xml:id="auto_yvj3s4ue">
             <em><term>Relative speed</term></em> is a simple concept that helps us 
             understand how fast one object is moving compared to another object. 
             It's important because sometimes objects are moving at different speeds, 
@@ -10,12 +10,12 @@
             them or moving away from each other.
         </p>
 
-        <p>
+        <p xml:id="auto_dw2avjid">
             Consider a case where two bodies moving in the same direction at different speeds. 
             Their <m>\underline{relative \, speed}</m> is the difference between the individual speeds.
         </p>
 
-        <p>
+        <p xml:id="auto_nu2mqgel">
             But if they are moving toward each other, their relative speed is the sum of their speeds.
         </p>
 
@@ -24,76 +24,76 @@
     <subsubsection xml:id="subsubsec-when-objects-are-moving-in-the-same-direction">
         <title>When Objects Move in the Same Direction</title>
 
-        <activity>
-            <p>
+        <activity xml:id="auto_mqyfftuw">
+            <p xml:id="auto_mkwyl1d6">
                 <em><term>Work in Groups.</term></em>
             </p>
         
-            <p>
+            <p xml:id="auto_rsn2m4mk">
                 In this activity you are required to follow each step as listed.
             </p>
-            <p>
+            <p xml:id="auto_lbwqsgpe">
                 <term>Requirements:</term>
-                <ul cols="2">
-                    <li>
-                        <p>
+                <ul xml:id="auto_i2jfrnx4" cols="2">
+                    <li xml:id="auto_i9rrdbi8">
+                        <p xml:id="auto_7p8zphi0">
                             Toy car (that can be pulled by a string).
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_9fyyd5gx">
+                        <p xml:id="auto_2iwvtm7b">
                             String (long enough for the car to travel a sufficient distance).
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_cua9hz1z">
+                        <p xml:id="auto_cnc3fi4i">
                             Stopwatch or timer
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_nepsy4t0">
+                        <p xml:id="auto_q0qyk600">
                             Measuring tape or marked distance on the ground (e.g., 10 meters)
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_pfkpg547">
+                        <p xml:id="auto_yijlc7br">
                             Pen and paper (for recording results)
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_w0t5vvrf">
+                        <p xml:id="auto_unacrx4a">
                             Observers (to track the race and help evaluate results)
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_pqfqm7rn">
+                        <p xml:id="auto_4vs1wtp3">
                             Calculator (optional, for calculations)
                         </p>
                     </li>
                 </ul>
                 <term>Steps:</term>
-                <ol marker="(i)">
-                    <li>
-                        <p>
+                <ol xml:id="auto_yaoz60gp" marker="(i)">
+                    <li xml:id="auto_258078ut">
+                        <p xml:id="auto_6a6z1i93">
                             Find a straight line or pathway that is clear and suitable for the race (
                                 a hallway, classroom floor, long corridor or outside on a field).
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_35f342wg">
+                        <p xml:id="auto_lahjkbog">
                             Measure out a distance for the race, such as 10 meters. 
                             You can use a measuring tape or use a marked area to set the starting and 
                             finishing points.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_mhc8tgzn">
+                        <p xml:id="auto_oo0hauby">
                             Mark the starting line and the finish line clearly, 
                             so both the toy car and the student know where to start and end.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_sb58i02x">
+                        <p xml:id="auto_yr0bhapa">
                             Attach one end of the string securely to the toy car.
                             The other end of the string should be held by a participant or fixed to 
                             an anchor (like a pole or sturdy object) so that when the student pulls the string, 
@@ -101,27 +101,27 @@
                             easily along the straight path when the string is pulled.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_6d538zn5">
+                        <p xml:id="auto_f64vfxmh">
                             You will have two participants: one student (who will walk) and one toy car 
                             (which will be pulled by the string).
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_xf59b9du">
+                        <p xml:id="auto_mis5cmdm">
                             Assign at least one observer to track the race. The observer(s) will help measure 
                             the time it takes for each participant (the student and the toy car) to reach the 
                             finish line.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_y8wqr723">
+                        <p xml:id="auto_e77qu9qb">
                             Place the student and the toy at the starting line. The student should be 
                             ready to walk at a constant speed.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_dvt3de0b">
+                        <p xml:id="auto_8seodvpg">
                             On the count of "Go!", the student starts walking in a straight line towards 
                             the finish line. 
                             At the same time, the person holding the string should start pulling the toy 
@@ -130,31 +130,31 @@
                             not too fast or too slow.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_fhafrvqo">
+                        <p xml:id="auto_3uqic4kp">
                             The observers should start the stopwatch as soon as both participants begin 
                             moving and stop it when either the student or the toy car reaches the finish line.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_bda5krk7">
+                        <p xml:id="auto_azvw1r5v">
                             Record the time taken by both the student and the toy car to reach the finish line. 
                             If you have more than one observer, make sure they agree on the recorded times.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_2pe0qoxk">
+                        <p xml:id="auto_f71z54eq">
                             After the race, you need to calculate the relative speed between the student 
                             and the toy car.
-                            <ul>
-                                <li>
-                                    <p>
+                            <ul xml:id="auto_nk4o04v0">
+                                <li xml:id="auto_2chnvb17">
+                                    <p xml:id="auto_xz5oilk1">
                                        Let's say the student took <m>T1</m> seconds to cover the distance 
                                        (<m>10</m> meters), and the toy took <m>T2</m> seconds to cover same distance
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_rmrs1050">
+                                    <p xml:id="auto_em2n98l2">
                                         The speed of the student is:
                                         <md>
                                             <mrow>\frac{Distance}{Time} \amp = \frac{10}{T1 \, seconds}  </mrow>
@@ -165,8 +165,8 @@
                                         </md>
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_x5s8id2u">
+                                    <p xml:id="auto_cbe5y7of">
                                         If the student and the toy car are moving in the same direction, 
                                         the relative speed can be given as:
                                         <md>
@@ -177,29 +177,29 @@
                             </ul>
                         </p>
                     </li>
-                     <li>
-                        <p>
+                     <li xml:id="auto_jw2e93jt">
+                        <p xml:id="auto_5sjmu5wf">
                             Compare and share your fndings with other groups  of both the student and the toy car.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_2lzvzoou">
+                        <p xml:id="auto_5iei1qpv">
                             Discuss;
-                            <ol marker="(a).">
-                                <li>
-                                    <p>
+                            <ol xml:id="auto_fiqp7qpr" marker="(a).">
+                                <li xml:id="auto_zp898m09">
+                                    <p xml:id="auto_wualply6">
                                         Who moved faster? Was the student walking faster or slower than the toy car?
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_zvts8p8r">
+                                    <p xml:id="auto_b1p47oxk">
                                         Why one object might have moved faster than the other. 
                                         Did the toy car move faster because it was pulled, or was the student 
                                         faster in their walking?
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_1fitvmvy">
+                                    <p xml:id="auto_pi472qcz">
                                         The relative speed: 
                                         How does the speed of each participant relate to the other? 
                                         Did they move away from each other, or did they move closer together?
@@ -208,23 +208,23 @@
                             </ol>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_6eqr2gcm">
+                        <p xml:id="auto_3k7b26st">
                             Now try the activity in different conditions or compare vraious 
                             speed by repeating the race multiple times.
-                            <ul>
-                                <li>
-                                    <p>
+                            <ul xml:id="auto_ry3lbl79">
+                                <li xml:id="auto_5b9pvl89">
+                                    <p xml:id="auto_9pc105at">
                                         Have the student walk faster or slower.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_ud0i33u7">
+                                    <p xml:id="auto_l4enzsgx">
                                         Change the length of the race to see how it affects the results.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_cieyck3p">
+                                    <p xml:id="auto_rypcifbj">
                                         Adjust how fast the toy car is pulled.
                                     </p>
                                 </li>
@@ -236,12 +236,12 @@
 
         </activity>
 
-        <example>
+        <example xml:id="auto_gxjfv0i2">
             <statement>
-                <p>
+                <p xml:id="auto_ef8e0ayo">
                     
                 </p>
-                <p>
+                <p xml:id="auto_wedhifbs">
                     A cyclist is riding at a speed of <m>12</m> <em>km/h</em>, 
                     and a motorcycle is moving at a speed of <m>20</m> <em>km/h</em> 
                     on the same road in the same direction. 
@@ -250,24 +250,24 @@
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_fo5lhcf3">
                     Since the objects are moving in the same direction, 
                     we calculate the relative speed by subtracting the cyclist's speed from the motorcycle's speed:
                      <md>
                         <mrow> Relative  Speed \amp = Speed  of   Motorcycle \, - \, Speed  of  Cyclist  </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_l99ht2lx">
                     <md>
                         <mrow> \amp = 20 \, km/h \, - \, 12 \, km/h </mrow>
                     </md>
                 </p>   
-                <p>
+                <p xml:id="auto_rcj1gft3">
                     <md>
                         <mrow> \amp = 8 \, km/h </mrow>
                     </md>
                 </p>
-                <p>           
+                <p xml:id="auto_nstwu1sd">           
                     
                     Now let's convert relative speed to meters per second, 
                     so that we can work with the distance in meters, 
@@ -276,7 +276,7 @@
                         <mrow>Relative \, speed \amp = 8 \, km/h \times \frac{1000}{3600} </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_h56z7k8h">
                     <md>
                         <mrow> \amp = 2.22 \, m/s </mrow>
                     </md>
@@ -286,12 +286,12 @@
                         <mrow>Time \amp = \frac{Distance}{Relative \, Speed} </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_v3197u8r">
                     <md>
                         <mrow> \amp = \frac{100 \, m}{2.22 \, m/s} </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_008bauin">
                     <md>
                         <mrow> \amp \approx 45 \, seconds </mrow>
                     </md>
@@ -299,9 +299,9 @@
             </solution>
         </example>
 
-        <example>
+        <example xml:id="auto_6qehyjx1">
             <statement>
-                <p>
+                <p xml:id="auto_56sc1iq4">
                     A car travels at <m>60</m> <em>km/h</em>, and a truck travels at 
                     <m>45</m> <em>km/h</em> in the same direction on a straight road. 
                     If the car starts <m>150</m> meters behind the truck, 
@@ -309,29 +309,29 @@
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_wvla2oeq">
                     The relative speed between the car and the truck is:
                     <md>
                         <mrow>\text{Relative Speed} \amp = \text{Speed of Car} - \text{Speed of Truck} </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_43p7qsbr">
                     <md>
                         <mrow> \amp =60 \, km/h - 45 \, km/h </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_i3bg6c69">
                     <md>
                         <mrow> \amp = 15 \, km/h </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_qymhzw02">
                     Convert Relative Speed to Meters per Second: Convert 15 km/h to m/s:
                     <md>
                         <mrow> \amp = 15 \, km/h \times \frac{1000}{3600} </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_fl768uif">
                     <md>
                         <mrow> \amp = 4.17 \, m/s </mrow>
                     </md>
@@ -341,12 +341,12 @@
                         <mrow>\text{Times} \amp = \frac{Distance}{Relative \, Speed} </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_oyty8avh">
                     <md>
                         <mrow> \amp = \frac{150 m}{4.17 \, m/s} </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_n222p5q8">
                     <md>
                         <mrow> \amp \approx 36 \, seconds </mrow>
                     </md>
@@ -355,9 +355,9 @@
         </example>
 
         <exercises xml:id="exercises-moving-same-direction">
-            <exercise>
+            <exercise xml:id="auto_6xua3tw2">
                 <statement>
-                    <p>
+                    <p xml:id="auto_np0hpiic">
                         A cyclist is riding at a speed of <m>18</m> <em>km/h</em>, 
                         and a motorcycle is traveling at <m>30</m> <em>km/h</em> on the same road. 
                         If the cyclist starts <m>200</m> meters ahead of the motorcycle, 
@@ -366,9 +366,9 @@
                 </statement>
             </exercise>
 
-            <exercise>
+            <exercise xml:id="auto_vsxzca1s">
                 <statement>
-                    <p>
+                    <p xml:id="auto_nx8hh7pr">
                         A toy car is being pulled along a straight path at a speed of <m>5</m> <em>m/s</em>, 
                         while a person walks at <m>2</m> <em>m/s</em> along the same path. 
                         If the toy car starts <m>15</m> meters ahead of the person, 
@@ -377,9 +377,9 @@
                 </statement>
             </exercise>
 
-            <exercise>
+            <exercise xml:id="auto_98qmfkn5">
                 <statement>
-                    <p>
+                    <p xml:id="auto_ytk9ut8u">
                         Two cyclists are riding along the same road. 
                         Cyclist <m>A</m> is traveling at <m>12</m> <em>km/h</em> and Cyclist 
                         <m>B</m> is traveling at <m>15</m> <em>km/h</em>. 
@@ -389,9 +389,9 @@
                 </statement>
             </exercise>
 
-            <exercise>
+            <exercise xml:id="auto_vnsbjaw3">
                 <statement>
-                    <p>
+                    <p xml:id="auto_n2bdbmcc">
                         A person walks at a speed of <m>1.5</m> <em>m/s</em>, 
                         and a dog runs at a speed of <m>3</m> <em>m/s</em>. 
                         If the dog starts <m>10</m> meters behind the person, 
@@ -400,9 +400,9 @@
                 </statement>
             </exercise>
 
-            <exercise>
+            <exercise xml:id="auto_34h9j2vf">
                 <statement>
-                    <p>
+                    <p xml:id="auto_hkgog8d7">
                         Two buses are traveling on the same road in the same direction. 
                         Bus <m>A</m> moves at <m>55</m> <em>km/h</em>, 
                         and Bus <m>B</m> moves at <m>45</m> <em>km/h</em>. 
@@ -417,22 +417,22 @@
 
     <subsubsection xml:id="subsubsec-when-objects-are-moving-towards-each-other">
         <title>When Objects Move Toward Each Other (Opposite Directions).</title>
-        <activity>
-            <p>
+        <activity xml:id="auto_lk7qnz17">
+            <p xml:id="auto_d5xcggka">
                 Using <term>Activity 2.9.7.</term> above now try the race such t
                 he racers move towards each other such that.
-                <ol marker="(a).">
-                    <li>
-                        <p>
+                <ol xml:id="auto_234spc42" marker="(a).">
+                    <li xml:id="auto_qjkemwe8">
+                        <p xml:id="auto_yft2lmz9">
                             Using the starting and finishing point.
-                            <ul>
-                                <li>
-                                    <p>
+                            <ul xml:id="auto_5jyzzwpc">
+                                <li xml:id="auto_uplon8tb">
+                                    <p xml:id="auto_jtxdgf9w">
                                         Put the Student on the marked end, and
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_5o48el63">
+                                    <p xml:id="auto_teavcdla">
                                         The Toy car on the other end.
                                     </p>
                                 </li>
@@ -440,14 +440,14 @@
                         </p>
                     </li>
 
-                    <li>
-                        <p>
+                    <li xml:id="auto_kwnhuru1">
+                        <p xml:id="auto_4ihc7bdd">
                             Measure time, record and calculate the speeds.
                         </p>
                     </li>
 
-                    <li>
-                        <p>
+                    <li xml:id="auto_vkseeq5i">
+                        <p xml:id="auto_u6esu0sn">
                             If the student and the toy car are moving in the same direction, 
                             the reative speed is given as;
                             <md>
@@ -456,23 +456,23 @@
                         </p>
                     </li>
 
-                     <li>
-                        <p>
+                     <li xml:id="auto_5jzhg188">
+                        <p xml:id="auto_o1hsd189">
                             Discuss;
-                            <ol marker="(i).">
-                                <li>
-                                    <p>
+                            <ol xml:id="auto_k3lavsy1" marker="(i).">
+                                <li xml:id="auto_be0xqcia">
+                                    <p xml:id="auto_o78dtciw">
                                         Who moved faster? Was the student walking faster or slower than the toy car?
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_wzphc8af">
+                                    <p xml:id="auto_h8mrvz5a">
                                         Why one object might have moved faster than the other. 
                                         Did the toy car move faster because it was pulled, or was the student faster in their walking?
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_q2z7io75">
+                                    <p xml:id="auto_kd7h75z2">
                                         The relative speed: How does the speed of each participant relate to the other? 
                                         Did they move away from each other, or did they move closer together?
                                     </p>
@@ -481,22 +481,22 @@
                         </p>
                     </li>
 
-                    <li>
-                        <p>
+                    <li xml:id="auto_bn93846v">
+                        <p xml:id="auto_5klxb53a">
                             Now try the activity in different conditions or compare vraious speed by repeating the race multiple times.
-                            <ul>
-                                <li>
-                                    <p>
+                            <ul xml:id="auto_7sf0abft">
+                                <li xml:id="auto_wvv45nz8">
+                                    <p xml:id="auto_j4nam7ge">
                                         Have the student walk faster or slower.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_dyokzd6f">
+                                    <p xml:id="auto_xiva6na7">
                                         Change the length of the race to see how it affects the results.
                                     </p>
                                 </li>
-                                <li>
-                                    <p>
+                                <li xml:id="auto_5xjd6vvu">
+                                    <p xml:id="auto_pgmugrl1">
                                         Adjust how fast the toy car is pulled.
                                     </p>
                                 </li>
@@ -507,22 +507,22 @@
             </p>
         </activity>
 
-        <example>
+        <example xml:id="auto_mwxh7vrb">
             <statement>
-                <p>
+                <p xml:id="auto_3ousdq4g">
                     A train left town X at <m>10:00</m> <em>AM</em> and traveled towards town 
                     <m>Y</m> at a speed of <m>90</m> <em>km/h</em>. 
                     A second train left town <m>Y</m> at <m>11:00</m> <em>AM</em> and traveled towards town 
                     <m>X</m> at <m>120</m> <em>km/h</em>. 
                     The distance between town <m>X</m> and town <m>Y</m> is <m>360</m> <m>km</m>.
-                    <ol marker="(i).">
-                        <li>
-                            <p>
+                    <ol xml:id="auto_0zlyc4fb" marker="(i).">
+                        <li xml:id="auto_44b0jsly">
+                            <p xml:id="auto_93c0cnyn">
                                 At what time will the two trains meet?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_j9rce4os">
+                            <p xml:id="auto_8s5yjair">
                                 How far from town X will they meet?
                             </p>
                         </li>
@@ -530,18 +530,18 @@
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_p8aea8co">
                     The first train departs at <m>10:00</m> <em>AM</em>, 
                     and the second train departs at <m>11:00</m> <em>AM</em>. 
                     Therefore, the first train travels for <m>1</m> hour before the second train starts.
                 </p>
-                <p>
+                <p xml:id="auto_l3xnohqs">
                     The distance traveled by the first train in 1 hour:
                     <md>
                         <mrow>\text{Distance} \amp = 90 \, km/h \times \ \, hour </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_4cs7gzcx">
                     <md>
                         <mrow> \amp = 90 \, km </mrow>
                     </md>
@@ -554,31 +554,31 @@
                         <mrow>\text{Time} \amp = \frac{\text{Distnace}}{\text{Relative Speed}} </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_j46j1pu9">
                     <md>
                         <mrow> \amp = \frac{270\,km}{210\,km/h} </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_a6fw0v6t">
                     <md>
                         <mrow> \amp = 1.2857\,hours </mrow>
                     </md>
                     This is approximately <em>1 hr and 17 minutes.</em>
                 </p>
-                <p>
+                <p xml:id="auto_dj3ctdgh">
                     Therefore, the trains will meet at:
                     <md>
                         <mrow>11:00 \text{AM} + \text{1 hour and 17 minutes} \amp = 12:17 \text{PM} </mrow>
                     </md>
                     So the two trains meet at <m>12:17 \text{PM}</m>
                 </p>
-                <p>
+                <p xml:id="auto_5cydrsgw">
                     The distance traveled by the first train before the meeting is:
                     <md>
                         <mrow>\text{Distance} \amp = 90\,km/h \times 1.2857\, hours </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_jcdzc47h">
                     <md>
                         <mrow> \amp = 115.714 \, km </mrow>
                     </md>
@@ -587,20 +587,20 @@
             </solution>
         </example>
 
-        <example>
+        <example xml:id="auto_y6y1lkqg">
             <statement>
-                <p>
+                <p xml:id="auto_df5vxdsz">
                     Two cyclists start from the same point and travel in opposite directions. 
                     One cyclist rides at 20 km/h, and the other rides at 30 km/h. After 2 hours, 
                     they are 100 km apart.
-                    <ol marker="(a).">
-                        <li>
-                            <p>
+                    <ol xml:id="auto_gdzrmgph" marker="(a).">
+                        <li xml:id="auto_yu6skeq0">
+                            <p xml:id="auto_uvkytxl9">
                                 How long did it take for the cyclists to be 100 km apart?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_n50hazwy">
+                            <p xml:id="auto_3b5ffhhf">
                                 How far did each cyclist travel?
                             </p>
                         </li>
@@ -608,11 +608,11 @@
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_hjq15as8">
                     The cyclists are moving in opposite directions. 
                     The total distance between them after <m>2</m> hours is <m>100</m> <em>km</em>.
                 </p>
-                <p>
+                <p xml:id="auto_j6cr410u">
                     Since the cyclists are moving in opposite directions, 
                     their relative speed is the sum of their individual speeds:
                     <md>
@@ -623,19 +623,19 @@
                         <mrow>\text{Total distance} \amp = 50\,km/h \times 2\,hours </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_13utt293">
                     <md>
                         <mrow> \amp = 100\,km </mrow>
                     </md>
                     So, the cyclists will be 100 km apart after 2 hours. This confirms the given information.
                 </p>
-                <p>
+                <p xml:id="auto_7ojk8udx">
                     The first cyclist, riding at 20 km/h, travels:
                     <md>
                         <mrow>\text{Distance covered by first cyclist} \amp = 20\,km/h \times 2\,hours </mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_8538i3h7">
                     <md>
                         <mrow> \amp = 40\,km. </mrow>
                     </md>
@@ -648,21 +648,21 @@
         </example>
 
         <exercises xml:id="exercises-objects-moving-towards-same-directions">
-            <exercise>
+            <exercise xml:id="auto_o2xhmgve">
                 <statement>
-                    <p>
+                    <p xml:id="auto_pbeuh4px">
                         A motorist left Nakuru for Nairobi, a distance of <m>240</m> km, 
                         at 8.00 am. and travelled at an average speed of <m>90</m>
                         km/h. Another motorist left Nairobi for Nakuru at <m>8.30</m> <em>am</em>. 
                         and travelled at <m>100</m> <em>km/h</em>. Find:
-                        <ol marker="(i).">
-                            <li>
-                                <p>
+                        <ol xml:id="auto_n6bvxhqb" marker="(i).">
+                            <li xml:id="auto_j99ax78n">
+                                <p xml:id="auto_5uj14cir">
                                     The time they met.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_0ekn02l4">
+                                <p xml:id="auto_ue5icyp4">
                                      How far from Nairobi they met.
                                 </p>
                             </li>
@@ -671,9 +671,9 @@
                 </statement>
             </exercise>
 
-             <exercise>
+             <exercise xml:id="auto_6eteox8g">
                 <statement>
-                    <p>
+                    <p xml:id="auto_uaegyob4">
                         A train travels from Mombasa to Nairobi, a distance of <m>500</m> <em>km</em>, 
                         at a speed of <m>90</m> <em>km/h</em>. 
                         If a second train starts <m>1</m> hour later from Mombasa and travels at a 
@@ -683,22 +683,22 @@
                 </statement>
             </exercise>
 
-             <exercise>
+             <exercise xml:id="auto_4jbu8yo7">
                 <statement>
-                    <p>
+                    <p xml:id="auto_8yfd2rez">
                         A matatu left town <m>A</m> at <m>7</m> <em>am</em> and travelled towards a town 
                         <m>B</m> at an average speed of <m>60</m> <em>km/h</em>. 
                         A second matatu left town <m>B</m> at <m>8</m> <em>am</em> and travelled towards town 
                         <m>A</m> at <m>60</m> <em>km/h</em>. 
                         If the distance between the two towns is <m>400</m> <em>km</em>, find:
-                        <ol marker="a.">
-                            <li>
-                                <p>
+                        <ol xml:id="auto_a2aoaoa5" marker="a.">
+                            <li xml:id="auto_cu0l082v">
+                                <p xml:id="auto_4qy6ivz3">
                                     The time at which the two matatus met.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_2fp1ua55">
+                                <p xml:id="auto_4auhs5vq">
                                     The distance of the meeting point from town <m>A</m>.
                                 </p>
                             </li>
@@ -707,9 +707,9 @@
                 </statement>
             </exercise>
 
-            <exercise>
+            <exercise xml:id="auto_5w46yzov">
                 <statement>
-                    <p>
+                    <p xml:id="auto_wkq4g5wy">
                         A cyclist is riding towards a motorcyclist on a straight road. The cyclist travels at 
                         <m>15</m> <em>km/h</em> and the motorcyclist at <m>45</m> <em>km/h</em>. 
                         If they are initially <m>100</m> meters apart, how long will it take for the motorcyclist 
@@ -718,9 +718,9 @@
                 </statement>
             </exercise>
 
-            <exercise>
+            <exercise xml:id="auto_802zm228">
                 <statement>
-                    <p>
+                    <p xml:id="auto_vd8auqtz">
                         Two cars, <m>A</m> and <m>B</m>, are traveling on parallel roads. 
                         Car <m>A</m> moves at a speed of <m>50</m> <em>km/h</em> and car <m>B</m> 
                         moves at <m>70</m> <em>km/h</em>. 

@@ -1,44 +1,44 @@
 <subsection xml:id="subsec-subsec-introduction-to-probability">
     <title>Introduction to Probability</title>
-    <activity>
-        <p>
+    <activity xml:id="auto_lh2ebo7p">
+        <p xml:id="auto_klgamln8">
             <m>{\color{black} \textbf{Work in groups}}</m>
         </p>
-        <p>
+        <p xml:id="auto_jnv76ckx">
             Write down 3 events that could happen today (e.g., “It will rain” or “I will be late to school”)
         </p>
-        <p>
+        <p xml:id="auto_drktvxkg">
             Predict the probability of each event: <m>\textbf{Is it likely, unlikely, or certain}</m>?
         </p>
     </activity>
 
-    <p>
+    <p xml:id="auto_t60l8brh">
         <m>{\color{black} \textbf{Key Takeaway}}</m>
     </p>
-    <p>
+    <p xml:id="auto_6e937n7h">
         <m>\text{Probability}</m> is the measure of how likely an event is to occur. It is expressed as a number between 0 and 1, where:
-        <ul>
-            <li>
-                <p>
+        <ul xml:id="auto_636dttbx">
+            <li xml:id="auto_dihdh9id">
+                <p xml:id="auto_0nrsbivr">
                     <m>0</m> means the event is impossible.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_scx9ggv1">
+                <p xml:id="auto_ad9kp4qv">
                     <m>1</m> means the event is certain.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_lyuawk2m">
+                <p xml:id="auto_lp2m0031">
                     A probability closer to <m>1</m> indicates a higher likelihood of the event occurring.
                 </p>
             </li>
         </ul>
     </p>
-    <p>
+    <p xml:id="auto_5g04n7p5">
         Probability is always between 0 and 1
     </p>
-    <p>
+    <p xml:id="auto_k6dgp6ua">
         <m>\text{Probability Scale}</m>
     </p>
     <image width="60%">
@@ -88,65 +88,65 @@
             \end{tikzpicture}
         </latex-image>       
     </image>   
-    <p>
+    <p xml:id="auto_ez88ajbz">
         <m>{\color{black} \text{Key Terms in Probability}}</m>
     </p>
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_yv9s5pa1">
+        <ul xml:id="auto_6veyxrus">
+            <li xml:id="auto_6z294lgp">
+                <p xml:id="auto_ffh69b7s">
                     <m>\text{Experiment}</m> - A process that leads to a specific result.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_m3ys803f">
+                <p xml:id="auto_bbt6vnt0">
                     <m>\text{Outcome}</m> - A possible result of an experiment.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_w8zbc246">
+                <p xml:id="auto_db406b4k">
                     <m>\text{Event}</m> - A collection of one or more outcomes.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_idg189cc">
+                <p xml:id="auto_4c1vbph0">
                     <m>\text{Sample Space (S)}</m> - The set of all possible outcomes.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_cnqbv915">
+                <p xml:id="auto_8eecy3cz">
                     <m>\text{Probability (P)}</m> - A measure of how likely an event is to occur.
                 </p>
             </li>
         </ul>
     </p>
-    <p>
+    <p xml:id="auto_tthgzj6k">
         Probability is widely used in everyday life, including:
     </p>
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_qwuv5tpi">
+        <ul xml:id="auto_vggz2xt5">
+            <li xml:id="auto_8ibnbtvt">
+                <p xml:id="auto_14efpjxm">
                     <m>\text{Weather Forecasting}</m> - Meteorologists predict the likelihood of rain based on past data.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_a54s5byl">
+                <p xml:id="auto_4e4vwx6c">
                     <m>\text{Sports}</m> - Coaches analyze the probability of winning based on past performance.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_xcpkg27z">
+                <p xml:id="auto_fm6w6spc">
                     <m>\text{Medicine}</m> - Doctors assess the probability of a patient responding to treatment.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_cpdqiok7">
+                <p xml:id="auto_0tkcaeku">
                     <m>\text{Finance and Insurance}</m> - Insurance companies use probability to determine policy pricing.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_tfld5tr3">
+                <p xml:id="auto_yxmwq15w">
                     <m>\text{Games of Chance}</m> - Dice rolling and card games use probability.
                 </p>
             </li>

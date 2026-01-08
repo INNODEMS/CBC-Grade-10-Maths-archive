@@ -1,42 +1,42 @@
 <subsection xml:id="subsec-logarithms" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Logarithms</title>
-    <introduction>
+    <introduction xml:id="auto_r83onn81">
     <title>Why Logarithms?</title>
 
-        <p>
+        <p xml:id="auto_83o7gp62">
             In the previous section, indices allowed us to simplify very large or small numbers by expressing them in terms of powers. However, there are situations where we need to reverse this process, rather than finding the result of a power, we need to determine the exponent itself. This is where logarithms come into play.
         </p>
-        <p>
+        <p xml:id="auto_vx1lomzb">
             A <m>logarithm</m> is the inverse of an exponent (index). It tells us the power to which a specific base must be raised to produce a given number.
         </p>
-        <p>
+        <p xml:id="auto_nh73dzxs">
             For example:
         </p>
-        <p>
+        <p xml:id="auto_jvr1429v">
             Exponent Form: <m>2^3 = 8.</m>
         </p>
-        <p>
+        <p xml:id="auto_1uzrhw7y">
             Logarithm Form: <m>log_2 8 = 3.</m>
         </p>
         
-        <p>
+        <p xml:id="auto_9v49nkiq">
             In simpler terms, a <m>logarithm</m> answers the question: "To what power must the base be raised to produce a certain number?"
         </p>
-        <p>
+        <p xml:id="auto_q6txzm60">
             <term>Why Are Logarithms Important?</term>
         </p>
-        <p>
+        <p xml:id="auto_x6cx5tkk">
             Logarithms are crucial for solving equations involving exponents. They simplify computations and are widely used in fields like:
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_a3lsc0vv">
+            <ul xml:id="auto_13bp7ycf">
+                <li xml:id="auto_1skhwv4m">
+                    <p xml:id="auto_bkljai66">
                         <term>Finance:</term> calculating compound interest or investment growth.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_wdihx8k4">
+                    <p xml:id="auto_x85h2b80">
                         <term>Science and Engineering:</term> understanding radioactive decay, measuring sound intensity, or modeling population growth.
                     </p>
                 </li>
@@ -47,27 +47,27 @@
 
     <subsubsection xml:id="subsubsec-logarithms-notation">
         <title>Logarithms notation</title>
-        <activity>
+        <activity xml:id="auto_2b546qqj">
             <statement>
-                <p>
+                <p xml:id="auto_6wwnylm4">
                     <term>Work in groups:</term> Form groups of <m>2-3</m> students
                 </p>
-                <p>
+                <p xml:id="auto_r62ujxun">
                     <term>Materials:</term> A Paper/book and a pen
                 </p>
-                <p>
+                <p xml:id="auto_zhlg69fa">
                     <term>Instructions:</term>
                 </p>
-                <p>
+                <p xml:id="auto_45bga0e4">
                      Pick a number from the set: <m>81, 243, 512</m> or <m>1000</m>
                 </p>
-                <p>
+                <p xml:id="auto_bvtgvzzm">
                     Break down the chosen number into its prime factors.
                 </p>
-                <p>
+                <p xml:id="auto_m8agybc2">
                     Start by dividing the number by its smallest prime factor repeatedly until only prime factors remain.
                 </p>
-                <p>
+                <p xml:id="auto_x0hlefcx">
                     <term>e.g.</term> <m>8 = 2 \times 2 \times 2 = 2^3</m>
                 </p>
                     <image width="50%">
@@ -92,78 +92,78 @@
                             \end{tikzpicture}
                         </latex-image>
                     </image>
-                <p>
+                <p xml:id="auto_55t2yaex">
                     Express your final result in index form
                 </p>
-                <p>
+                <p xml:id="auto_bzdyeszg">
                     Reflect on how the indices relate to logarithms:
                 </p>
-                <p>
+                <p xml:id="auto_teo7zhip">
                     For example, <m>2^3 =8</m> translates to <m>\log_2 8 = 3.</m>
                 </p>
             </statement>
         </activity>
-        <p>
+        <p xml:id="auto_g9nbfmwb">
             <term>Key Takeaway:</term>
         </p>
-        <p>
+        <p xml:id="auto_yuxtznrp">
             Logarithms are simply another way of expressing indices. They bridge the gap between exponential and logarithmic notation:
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_bzwzyul6">
+            <ul xml:id="auto_0szu9gkv">
+                <li xml:id="auto_mu08g3k9">
+                    <p xml:id="auto_oga4rdwi">
                         Exponential Form: <m>a^b = c.</m>
                     </p>
-                    <p>
+                    <p xml:id="auto_kh0884po">
                         Logarithmic Form:<m>\log_a c = b.</m>
                     </p>
                 </li>
             </ul>
         </p>
-        <p>
+        <p xml:id="auto_i0hffvc7">
             <m>e.g</m>  <me>8 = 2 \times 2 \times 2 = 2^3</me>
         </p>
-        <p>
+        <p xml:id="auto_x63g0szw">
             <me>
                 4 = 2 \times 2 = 2^2
             </me>
         </p>
-        <p>
+        <p xml:id="auto_rvqlf20k">
             <me>
                 2 = 2^1
             </me>
         </p>
-        <p>
+        <p xml:id="auto_syvecha3">
             The powers/ indices <m>3, 2, 1</m> are the <m>logarithms</m>
         </p>
-        <p>
+        <p xml:id="auto_yj22il42">
             For <m>2^3 = 8</m> is written as <m>log_2 8 = 3</m>
         </p>
-        <p>
+        <p xml:id="auto_d4xmjkft">
             And is read as: logarithm of <m>8</m> to base <m>2</m> is equal to <m>3</m>
         </p>
-        <p>
+        <p xml:id="auto_vpjovajj">
             The general form is:
         </p>
-        <p>
+        <p xml:id="auto_crnowsrt">
             <me>
                  a^b = c  ⟺  log_a c = b
             </me>
         </p>
-        <p>
+        <p xml:id="auto_36xfmr1o">
             <m>a^b = c</m> represent the Index notation
         </p>
-        <p>
+        <p xml:id="auto_xxyiz3b2">
             <m>log_a c = b</m> represent the Logarithmic notation
         </p>
 
-        <example>
+        <example xml:id="auto_j760v5gl">
             <statement>
-                <p>
+                <p xml:id="auto_fhxawui1">
                     The table below contains numbers in <term>index form</term> and <term>logarithm form</term>. Fill and complete the table.
                 </p>
-                <table>
+                <table xml:id="auto_tieotiyp">
                     <title></title>
                     <tabular top="medium" bottom="medium" left="medium" right="medium">
                         <row>
@@ -198,34 +198,34 @@
                 </table>
             </statement>
         </example>
-        <example>
+        <example xml:id="auto_gnlymykm">
             <statement>
-                <p>
+                <p xml:id="auto_cj480s1r">
                     What is the logarithmic form of the following exponents:
                 </p>
-                <p>
-                    <ol marker = "a)">
-                        <li>
-                            <p>
+                <p xml:id="auto_5x052a50">
+                    <ol xml:id="auto_hzc2lo9y" marker = "a)">
+                        <li xml:id="auto_ka683h4s">
+                            <p xml:id="auto_pd0bsbov">
                                 <m>6^2 = 36</m>
                             </p>
-                            <p>
+                            <p xml:id="auto_zsbz62p7">
                                 When <m>6^2 = 36</m> then,<m>\log_6 36 = 2</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ywoscvtl">
+                            <p xml:id="auto_71zp2ohb">
                                 <m>9^3 = 729</m>
                             </p>
-                            <p>
+                            <p xml:id="auto_u0mana75">
                                 When <m>9^3 = 729</m> then,<m>\log_9 729 = 3</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_mx1lqrga">
+                            <p xml:id="auto_4blaeagw">
                                 <m>4^5 = 1024</m>
                             </p>
-                            <p>
+                            <p xml:id="auto_1gc0bm70">
                                 When <m>4^5 = 1024</m> then, <m>\log_4 1024 = 5</m>
                             </p>
                         </li>
@@ -234,61 +234,61 @@
             </statement>
         </example>
 
-        <exercise>
+        <exercise xml:id="auto_toq6pvss">
             <title>Compute Logs Base 10</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_w4pc0rxd">
+                <p xml:id="auto_xfuzbuos">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="compute-logs-base10" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Logarithms/Logarithms-notation/Compute-logs-base-10.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_5bjo6nib">
             <title>Expressing an Exponential Number in Logarithmic Form</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_ab24g96n">
+                <p xml:id="auto_dr48lpfg">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="exponential-to-log-form" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Logarithms/Logarithms-notation/Expressing-an-exponential-number-in-logarithmic-form.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_ql24i3u3">
             <title>Rewrite Complex Exponential Relationship into Logarithmic Form</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_50xegny3">
+                <p xml:id="auto_nvonprla">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="complex-exponential-to-log" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Logarithms/Logarithms-notation/Rewrite-a-complex-exponential-relationship-into-logarithmic-form.xml"/>
         </exercise>
 
         <exercises xml:id="exercises-Logarithms-notation">
-            <exercise>
+            <exercise xml:id="auto_hg390ge2">
                 <statement>
-                    <p>
+                    <p xml:id="auto_v84zo5j1">
                         What are the logarithmic form of:
                     </p>
-                    <p>
-                        <ol marker = "a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_jqqqltw9">
+                        <ol xml:id="auto_aestb8pq" marker = "a)">
+                            <li xml:id="auto_gu5b3b7x">
+                                <p xml:id="auto_bhheb402">
                                     <m>2^6 = 64 \qquad \qquad \qquad \qquad \text{e)}\,\,8^4 = 4096 </m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_s5fgonzx">
+                                <p xml:id="auto_8ufssyl7">
                                     <m>5^3 = 125 \qquad \qquad \qquad \qquad \text{f)}\,\, 6^y = 216</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_qfgn171b">
+                                <p xml:id="auto_2k5ooro5">
                                     <m>3^x = 81 \qquad \qquad \qquad \qquad \text{g)}\,\, 9^{\frac {1}{2}} = 3</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_ing1gsjo">
+                                <p xml:id="auto_k458q5q3">
                                     <m>8^{\frac {2}{3}} = 4 \qquad \qquad \qquad \qquad \text{h)}\,\, 4^{-2} = \frac {1}{16}</m>
                                 </p>
                             </li>
@@ -296,30 +296,30 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_tetzm3nb">
                 <statement>
-                    <p>
+                    <p xml:id="auto_3sbyi25h">
                         Express <m>10^4 = 10000</m> in logarithmic form.
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_a5f0h0kt">
                 <statement>
-                    <p>
+                    <p xml:id="auto_u69n4d63">
                         Find the value of <m>y</m> given that <m>\log_y 81 = 4</m>
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_0bs60t42">
                 <statement>
-                    <p>
+                    <p xml:id="auto_ohzjzn5z">
                         Solve for <m>x</m> if <m>\log_2 x = 5</m>
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_lfvzys1u">
                 <statement>
-                    <p>
+                    <p xml:id="auto_tf4p8tg0">
                         Convert <m>8^x = 512</m> to logarithmic form and solve for <m>x</m>.
                     </p>
                 </statement>
@@ -330,79 +330,79 @@
 
     <subsubsection xml:id="subsubsec-using-logarithms-with-standard-form">
         <title>Using Logarithms with Standard Form</title>
-            <p>
+            <p xml:id="auto_5km52khx">
                 Standard form is a way of writing very large or very small numbers in a more manageable format. It is expressed as:
             </p>
-            <p>
+            <p xml:id="auto_hx8czb2a">
                 <me>
                     B \times 10^x
                 </me>
             </p>
-            <p>
+            <p xml:id="auto_qdo3etmb">
                 Where:
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_tqf9se74">
+                <ul xml:id="auto_c2gr2djd">
+                    <li xml:id="auto_4o35mtnz">
+                        <p xml:id="auto_jrq7s4tu">
                             <m>B</m> is a number between <m>1</m> and <m>10</m> <m>(1 \leq B \lt 100)</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_kaf1ov38">
+                        <p xml:id="auto_j1rso7is">
                             <m>x</m> is an integer (positive for large numbers and negative for small numbers)
                         </p>
                     </li>
                 </ul>
             </p>
 
-            <activity>
+            <activity xml:id="auto_kp1wjbmi">
                 <statement>
-                    <p>
+                    <p xml:id="auto_ykdy99ki">
                     <term>Work in groups:</term> Form groups of <m>2-3</m> students
                         
                     </p>
-                    <p>
+                    <p xml:id="auto_0f7i0bqi">
                         <term>Instruction:</term>
                     </p>
-                    <p>
-                        <ol marker = "a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_oz0twk0s">
+                        <ol xml:id="auto_nm3uiedb" marker = "a)">
+                            <li xml:id="auto_zo7ge27b">
+                                <p xml:id="auto_071spf8d">
                                     Write any five digit number in your book
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_c360gow3">
+                                <p xml:id="auto_sfnot0du">
                                     Identify the first non-zero digit from the left.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_wdwspt6a">
+                                <p xml:id="auto_m02i7imq">
                                     Place a decimal point after this digit.
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_4yr85gpw">
+                                <p xml:id="auto_e430c2z2">
                                     Count how many places the decimal has moved;
                                 </p>
-                                <p>
-                                    <ul>
-                                        <li>
-                                            <p>
+                                <p xml:id="auto_rg4w1u4g">
+                                    <ul xml:id="auto_pjohr65a">
+                                        <li xml:id="auto_54bet489">
+                                            <p xml:id="auto_tw1dhrgf">
                                                 If moved left, the exponent is positive.
                                             </p>
                                         </li>
-                                        <li>
-                                            <p>
+                                        <li xml:id="auto_kdcddi7x">
+                                            <p xml:id="auto_xnut3pxm">
                                                 If moved right, the exponent is negative.
                                             </p>
                                         </li>
                                     </ul>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_660ozio8">
+                                <p xml:id="auto_72gk4ach">
                                     Express the number in the form <m>B \times 10^x</m>
                                 </p>
                             </li>
@@ -410,26 +410,26 @@
                     </p>
                 </statement>
             </activity>
-            <p>
+            <p xml:id="auto_erboz7pi">
                 <term>Examples:</term>
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_d5az72he">
+                <ul xml:id="auto_s3u9lsi8">
+                    <li xml:id="auto_1s4ax46a">
+                        <p xml:id="auto_19yt5yuo">
                             The distance from the Earth to the Sun is approximately <m>149,600,000 \, km. </m>
                         </p>
-                        <p>
+                        <p xml:id="auto_j3v785uk">
                             <me>
                                 149,600,000 = 1.496 \times 10^8 \, km
                             </me>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_kzb0ecz5">
+                        <p xml:id="auto_cq72khtk">
                             The size of a red blood cell is about <m>0.000007</m> m
                         </p>
-                        <p>
+                        <p xml:id="auto_ghvseykx">
                             <me>
                                 0.000007 = 7.0 \times 10^{-6} m 
                             </me>
@@ -437,94 +437,94 @@
                     </li>
                 </ul>
             </p>
-            <p>
+            <p xml:id="auto_xd5x4fra">
                 <term>Further Activity:</term>
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_taz6b8wy">
+                <ul xml:id="auto_vjaokfz1">
+                    <li xml:id="auto_kpc2l5ju">
+                        <p xml:id="auto_t0b0l8bz">
                             The population of Kenya is approximately <m>54,985,698</m>. Express this number in standard form.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_46wefmu1">
+                        <p xml:id="auto_mkiqif5k">
                             The size of a human hair is about <m>0.00008</m> metres. Express the length in standard form.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_xx9c95p1">
+                        <p xml:id="auto_6qpdrpel">
                             The charge of an electron is <m>0.00000000000000000016</m> coulombs. Convert this to standard form.
                         </p>
                     </li>
                 </ul>
             </p>
 
-            <p>
+            <p xml:id="auto_8si0nrzo">
                 <term>Finding Logarithms of Numbers in Standard Form:</term>
             </p>
-            <example>
+            <example xml:id="auto_pqr5x4gp">
                 <statement>
-                    <p>
+                    <p xml:id="auto_0t0ykzmy">
                         Find <m>\log (4.5 \times 10^5)</m>
                     </p>
                 </statement>
                 <solution>
-                    <p>
+                    <p xml:id="auto_4drla2bs">
                         <me>
                             \log (4.5 \times 10^5) = \log 4.5 \times 10^5
                         </me>
                     </p>
-                    <p>
+                    <p xml:id="auto_hw5m62pe">
                         <me>
                             \log 4.5 = 0.6535 
                         </me>
                     </p>
-                    <p>
+                    <p xml:id="auto_2e8kwlnw">
                         <me>
                             \therefore \log 450000 = 5.6535
                         </me>
                     </p>
                 </solution>
             </example>
-            <p>
+            <p xml:id="auto_1yuhqnuu">
                 In this case <m>5</m> is the <term>characteristic</term>. The characteristic is the whole number part of a logarithm. It tells us how large or small the number is based on powers of <m>10</m>.
             </p>
-            <p>
+            <p xml:id="auto_l5kpitna">
                 <m>0.6535</m> is the <term>mantissa</term>. The mantissa is the decimal part of the logarithm, found using logarithm tables. It depends on the significant digits of the number but is always positive.
             </p>
-            <p>
+            <p xml:id="auto_jyhgcw6x">
                 <term>Key Takeaway:</term>
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_w1b1nrpz">
+                <ul xml:id="auto_1p6xu6vy">
+                    <li xml:id="auto_08j8bq9k">
+                        <p xml:id="auto_h5n07vdg">
                             For numbers greater than <m>1</m>, the characteristic is one less than the number of digits before the decimal point.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ijpuzahj">
+                        <p xml:id="auto_ezk75do6">
                             For numbers less than <m>1</m>, the characteristic is negative, often written in bar notation (e.g <m>\overline{3}</m> instead of <m>-3</m>).
                         </p>
                     </li>
                 </ul>
             </p>
-        <exercise>
+        <exercise xml:id="auto_o08nxgpd">
             <title>Using Logarithms with Standard Form</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_toy798qu">
+                <p xml:id="auto_334qkzp1">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="logs-standard-form" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Logarithms/Using-Logarithms-with-Standard-Form/Using-logarithms-with-standard-form.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_auiv8ksr">
             <title>Using Logarithms to Find the Power Part of Standard Form</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_g3bcwo7y">
+                <p xml:id="auto_4qavw47a">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="logs-power-standard-form" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Logarithms/Using-Logarithms-with-Standard-Form/Using-logarithms-to-find-the-power-part-of-standard-form.xml"/>
@@ -533,54 +533,54 @@
 
     <subsubsection xml:id="subsubsec-Determining-common-logarithms-using-mathematical-tables-and-calculators">
         <title>Determining Common Logarithms Using Mathematical Tables and Calculators</title>
-        <p>
+        <p xml:id="auto_vk1u73nh">
             <term>Common Logarithms</term>
         </p>
-        <p>
+        <p xml:id="auto_p5kva996">
             Common logarithms, also known as logarithms to base <m>10</m>, are written as <m>\log x</m> instead of <m>\log_{10} x</m>.
         </p>
-        <p>When
+        <p xml:id="auto_ex0l77di">When
             <me>
                 10 x = y
             </me>
         </p>
-        <p>
+        <p xml:id="auto_2ajsr3qk">
             It means that <m>10</m> must be raised to the power of <m>y</m> to give <m>x</m>, that is:
         </p>
-        <p>
+        <p xml:id="auto_q6njtem2">
             <me>
                 10^y = x
             </me>
         </p>
-        <p>
+        <p xml:id="auto_0jtk8787">
             <term>For example:</term> <m>\log 100 = 2</m> because <m>10^2 = 100</m>
         </p>
-        <p>
+        <p xml:id="auto_uwce1idg">
             Common logarithms simplify complex multiplications, divisions, and exponentiation by converting them into easier operations using logarithmic laws.
         </p>
 
-        <p>
+        <p xml:id="auto_75hoqfqh">
             <term>Using Logarithm Tables</term>
         </p>
-        <p>
+        <p xml:id="auto_6uih96eo">
             In Grade <m>8</m>, you learned how to use mathematical tables to find squares, square roots, and reciprocals of numbers. Here we will use the knowledge to reading tables of logarithm to base <m>10</m>.
         </p>
-        <p>
+        <p xml:id="auto_13iixvhy">
             Here is an extract of a logarithm table to base <m>10</m>
         </p>
         <image source="mathstable.png">
             <shortdescription>Logarithm table to base 10</shortdescription>
         </image>
 
-        <p>
+        <p xml:id="auto_alsfagwv">
             <term>Positive Numbers greater than <m>1</m></term>
         </p>
-        <example>
+        <example xml:id="auto_wn7epq8t">
             <statement>
-                <p>
-                    <ol>
-                        <li>
-                            <p>
+                <p xml:id="auto_a92pr8vc">
+                    <ol xml:id="auto_9d3utfxt">
+                        <li xml:id="auto_jbwo94kw">
+                            <p xml:id="auto_wqdb8170">
                                 Find <m>\log (472.8)</m> using a logarithm table.
                             </p>
                         </li>
@@ -588,65 +588,65 @@
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_eeudse2h">
                     Using a logarithm table, follow these steps:
                 </p>
-                <p>
-                    <ol>
-                        <li>
-                            <p>
+                <p xml:id="auto_1zkx64ip">
+                    <ol xml:id="auto_couet0zv">
+                        <li xml:id="auto_0wvh8qmz">
+                            <p xml:id="auto_vtqq2hhj">
                                 Identify the characteristic:
                             </p>
-                            <p>
+                            <p xml:id="auto_0rzgvk9s">
                                 Write <m>472.8</m> in standard form
                             </p>
-                            <p>
+                            <p xml:id="auto_apfow258">
                                 <me>\log (472.8) = \log (4.728 \times 10^2)</me>
                             </p>
-                            <p>
+                            <p xml:id="auto_tsjtpgk5">
                                 The characteristic is <m>2</m> since <m>10^2 \leq 472.8 \lt 10^3</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_u64htcck">
+                            <p xml:id="auto_0neesr7l">
                                 Find the mantissa from the log table:
                             </p>
-                            <p>
+                            <p xml:id="auto_efm5t91f">
                                 Locate <m>47</m> in the first column and move to the column labeled <m>2</m>.
                             </p>
-                            <p>
+                            <p xml:id="auto_5pb81qol">
                                 Read the value: <m>0.6749</m>.
                             </p>
-                            <p>
+                            <p xml:id="auto_70nfyatv">
                                 <me>
                                     \log (472) = 0.6749
                                 </me>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_zszz5lw2">
+                            <p xml:id="auto_7y963jli">
                                 Apply the mean difference for <m>8</m>:
                             </p>
-                            <p>
+                            <p xml:id="auto_rv12yuzy">
                                 From the table, the mean difference for <m>8</m> is <m>0.0007</m>.
                             </p>
-                            <p>
+                            <p xml:id="auto_fn4xrqzc">
                                 Add this to the mantissa:
                             </p>
-                            <p>
+                            <p xml:id="auto_5bsl3znc">
                                 <me>
                                     0.6749 + 0.0007 = 0.6756
                                 </me>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_qvjpcolk">
+                            <p xml:id="auto_bp9if9w5">
                                 Combine with the characteristic
                             </p>
-                            <p>
+                            <p xml:id="auto_jcabnt29">
                                 Therefore;
                             </p>
-                            <p>
+                            <p xml:id="auto_n2jyleuw">
                                 <me>
                                     \log (472.8) = 2.6756
                                 </me>
@@ -654,98 +654,98 @@
                         </li>
                     </ol>
                 </p>
-                <p>
+                <p xml:id="auto_9bxm3paj">
                     Using a calculator, we can confirm that <m>\log (472.8) \approx 2.6756</m>, matching the value obtained from the logarithm table.
                 </p>
             </solution>
         </example>
 
-        <p>
+        <p xml:id="auto_3dbkpc67">
             <term>Positive Numbers less than <m>1</m></term>
         </p>
-        <example>
+        <example xml:id="auto_a3ct284v">
             <statement>
-                <p>
+                <p xml:id="auto_p4uv87xn">
                     Use logarithm tables to solve <m>\log 0.00534</m>
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_961eqm96">
                     Since <m>0.00534</m> cannot be read directly from the table, first we need to write it in standard form;
                 </p>
-                <p>Standard form of 
+                <p xml:id="auto_2w2ldvx7">Standard form of 
                     <me>
                         0.00534 = 5.34 \times 10^{-3}
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_5rfx7cqg">
                     Here, the characteristic is <m>-3</m> and the mantissa is the logarithm of <m>5.34</m>.
                 </p>
-                <p>
+                <p xml:id="auto_0mb47kiz">
                     Using the logarithm table:
                 </p>
-                <p>
-                    <ul>
-                        <li>
+                <p xml:id="auto_piw2so7z">
+                    <ul xml:id="auto_5xrax0f1">
+                        <li xml:id="auto_q3x5dmnu">
                             Locate <m>53</m> in the first column.
                         </li>
-                        <li>
+                        <li xml:id="auto_7y2o7irs">
                             Move to the column labeled <m>4</m>.
                         </li>
-                        <li>
+                        <li xml:id="auto_1udwsxoq">
                             Read the value: <m>\log(5.34) = 0.7272</m>.
                         </li>
                     </ul>
                 </p>
-                <p>
+                <p xml:id="auto_f1ap0733">
                     Now, apply the logarithm property:
                 </p>
-                <p>
+                <p xml:id="auto_mvwhxnyp">
                     <me>\log(0.00534) = \log(5.34) + \log(10^{-3})</me>
                 </p>
-                <p>
+                <p xml:id="auto_lm5jl3ek">
                     Since <m>\log(10^{-3}) = -3</m>, we substitute:
                 </p>
-                <p>
+                <p xml:id="auto_9rja0yfd">
                     <me>\log(0.00534) = 0.7272 - 3</me>
                 </p>
-                <p>
+                <p xml:id="auto_ivcxbz0f">
                     <me>= \bar{3}.7272</me>
                 </p>
-                <p>
+                <p xml:id="auto_8366gt1n">
                     The bar over <m>3</m> represents a negative characteristic.
                 </p>
-                <p>
+                <p xml:id="auto_xvsxhsr9">
                     <me>\therefore \log 0.00534 = \bar{3}.7272</me>
                 </p>
             </solution>
         </example>
 
         <exercises xml:id="exercises-Determining-common-logarithms-using-mathematical-tables-and-calculators">
-            <exercise>
+            <exercise xml:id="auto_eh5xwgrd">
                 <statement>
-                    <p>
+                    <p xml:id="auto_0bq2bvx1">
                         Express the following numbers in standard form.
                     </p>
-                    <p>
-                        <ol marker="a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_22djrqmk">
+                        <ol xml:id="auto_v5jy7ccq" marker="a)">
+                            <li xml:id="auto_thjv9yqc">
+                                <p xml:id="auto_odoorr95">
                                     <m>4820 \qquad \qquad \qquad \qquad \text{e)}\,\, 0.000485</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_gkinmcvn">
+                                <p xml:id="auto_wqgoglxv">
                                     <m>37.6 \qquad \qquad \qquad \qquad \text{f)}\,\, 91800</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_k5268ugq">
+                                <p xml:id="auto_o9ccut3d">
                                     <m>672000 \qquad \qquad \qquad \qquad \text{g)}\,\, 5.27 \times 10^5</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_aw189g4u">
+                                <p xml:id="auto_8g9g8f2x">
                                     <m>321000 \qquad \qquad \qquad \qquad \text{h)}\,\, 0.000672</m>
                                 </p>
                             </li>
@@ -753,30 +753,30 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_6jp2e68m">
                 <statement>
-                    <p>
+                    <p xml:id="auto_7c28wcl7">
                         Use a logarithm table to find the logarithm of the following numbers:
                     </p>
-                    <p>
-                        <ol marker="a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_78hshkq3">
+                        <ol xml:id="auto_ptq7ms6a" marker="a)">
+                            <li xml:id="auto_zf1xsj6n">
+                                <p xml:id="auto_r3w1z0p7">
                                     <m>0.00893 \qquad \qquad \qquad \qquad \text{e)}\,\, 0.000245</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_cuh3auvw">
+                                <p xml:id="auto_a532snl6">
                                     <m>3140 \qquad \qquad \qquad \qquad \text{f)}\,\, 6.42 \times 10^3</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_kr3u6hb2">
+                                <p xml:id="auto_crkdjcg8">
                                     <m>52.7 \qquad \qquad \qquad \qquad \text{g)}\,\, 78900</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_tnkv96o2">
+                                <p xml:id="auto_ezikr303">
                                     <m>0.000978</m>
                                 </p>
                             </li>
@@ -786,36 +786,36 @@
             </exercise>
         </exercises>
 
-        <activity>
+        <activity xml:id="auto_aiu2ed0q">
             <title>Exploring Logarithms in Real-Life Applications</title>
             <statement>
-                <p>
+                <p xml:id="auto_b6dztif8">
                     At individual level, go explore how logarithms are used in different fields such as engineering, finance, and science.
                 </p>
-                <p>
-                    <ol>
-                        <li>
-                            <p>
+                <p xml:id="auto_b8ppn454">
+                    <ol xml:id="auto_c8tqxly8">
+                        <li xml:id="auto_noig8c6t">
+                            <p xml:id="auto_82vts8tk">
                                 Research and describe two real-life applications of logarithms. Present your findings to the class.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_p3holpx7">
+                            <p xml:id="auto_dh26fi2m">
                                 The pH scale in chemistry is based on logarithms. Given that pH is defined as <m>\text{pH} = -\log[H^+]</m>, determine the pH of a solution where <m>[H^+] = 3.2 \times 10^{-4}</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_0bpit6oq">
+                            <p xml:id="auto_q5rpdw70">
                                 The Richter scale measures earthquake intensity using the formula <m>R = \log \left( \frac{I}{I_0} \right)</m>, where <m>I</m> is the intensity of the earthquake and <m>I_0</m> is the reference intensity. If an earthquake is 1000 times more intense than the reference, what is its magnitude on the Richter scale?
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_4zmhe103">
+                            <p xml:id="auto_bsslijav">
                                 Use logarithm tables to evaluate <m> \sqrt{ \frac{(6.28 \times 42.5)}{9.81} }</m>.
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_ghwfs07g">
+                            <p xml:id="auto_jlzo3kyi">
                                 A country's population grows exponentially according to the formula <m>P = P_0 e^{rt}</m>, where <m>P_0</m> is the initial population, <m>r</m> is the growth rate, and <m>t</m> is time in years. Solve for <m>t</m> if a population doubles in <m>10</m> years at a growth rate of <m>5\%</m> per year.
                             </p>
                         </li>
@@ -824,157 +824,157 @@
             </statement>
         </activity>
 
-        <p>
+        <p xml:id="auto_serosyuw">
             <term>Antilogarithms</term>
         </p>
-        <p>
+        <p xml:id="auto_flff0bfk">
             The antilogarithm (antilog) of a number is the inverse operation of taking a logarithm. If <m>\log x = y</m>, then <m>x</m> is the antilog of <m>y</m>. This means:
         </p>
-        <p>
+        <p xml:id="auto_dst690f1">
             <me>
                 x = 10^y
             </me>
         </p>
-        <p>
+        <p xml:id="auto_ngls1s63">
             To find the antilogarithm of a number, we use logarithm tables or a calculator.
         </p>
-        <p>
+        <p xml:id="auto_ks9mh98a">
             <term>Finding Antilogarithms Using Logarithm Tables</term>
         </p>
-        <p>
+        <p xml:id="auto_2udagnqt">
             To find the antilogarithm of a given logarithmic value using a logarithm table, follow these steps:
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_zm9g81vj">
+            <ul xml:id="auto_jndivngf">
+                <li xml:id="auto_p5a3eki9">
+                    <p xml:id="auto_ecyjvm73">
                         Separate the characteristic and mantissa.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_cci08cdc">
+                    <p xml:id="auto_5s8k6tn3">
                         Use the logarithm table to find the antilog of the mantissa.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_1i15r0tm">
+                    <p xml:id="auto_39awst8w">
                         Apply the characteristic as a power of 10.
                     </p>
                 </li>
             </ul>
         </p>
 
-        <example>
+        <example xml:id="auto_mzm6bzui">
             <statement>
-                <p>
+                <p xml:id="auto_okb0f1di">
                     Find the antilogarithm of <m>2.6756</m> using logarithm tables.
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_ov5w4s41">
                     Separate the characteristic and mantissa
                 </p>
-                <p>
+                <p xml:id="auto_wwnjsjk9">
                     <me>
                         2.6756 = 2 + 0.6756
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_hxcpfvkq">
                     Find the antilogarithm of <m>0.6756</m> using tables:
                 </p>
-                <p>
+                <p xml:id="auto_wvcxclxd">
                     <me>
                         \text{Antilog } (0.6756) = 4.735
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_ahm64nxk">
                     Apply the characteristic:
                 </p>
-                <p>
+                <p xml:id="auto_sfw0lxin">
                     <me>
                         10^2 \times 4.735 = 473.5
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_4jh4an3t">
                     Thus, the antilogarithm of <m>2.6756</m> is <m>473.5</m>.
                 </p>
             </solution>
         </example>
 
-        <p>
+        <p xml:id="auto_3841indg">
             <term>Finding Antilogarithms Using a Calculator</term>
         </p>
-        <p>
+        <p xml:id="auto_65xy0gbc">
             When using a calculator, simply input the given logarithm value and use the inverse logarithm function:
         </p>
-        <p>
+        <p xml:id="auto_hwt2w8m4">
             <me>
                 x = 10^y
             </me>
         </p>
-        <p>
+        <p xml:id="auto_9jy3mg85">
             <term>For example,</term> to find <m>\text{Antilog } (1.3562)</m> on a calculator:
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_cxicw50e">
+            <ul xml:id="auto_51y8anyl">
+                <li xml:id="auto_odddtkz2">
+                    <p xml:id="auto_grunba0h">
                         Press <kbd>10^x</kbd> or <kbd>INV</kbd> + <kbd>LOG</kbd> and enter <m>1.3562</m>.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_zchrsped">
+                    <p xml:id="auto_u9csrn5y">
                         Record the results
                     </p>
                 </li>
             </ul>
         </p>
 
-        <exercise>
+        <exercise xml:id="auto_lwu9qcd3">
             <title>Computing Simple Logarithms</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_mmtoy3cq">
+                <p xml:id="auto_zhxib6q2">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="computing-simple-logs" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Logarithms/Determining-Common-Logarithms-Using-Mathematical-Tables-and-Calc/Computing-simple-logarithms.xml"/>
         </exercise>
 
-        <exercise>
+        <exercise xml:id="auto_6endn5uf">
             <title>Determining Common Logarithms Using a Calculator</title>
 
-            <introduction>
-                <p>Load the question by clicking the button below.</p>
+            <introduction xml:id="auto_t7s4f3g2">
+                <p xml:id="auto_txyj66pw">Load the question by clicking the button below.</p>
             </introduction>
 
             <stack label="common-logs-calculator" source="stack/1-0-Numbers-Algebra/Indices-and-Logarithms/Logarithms/Determining-Common-Logarithms-Using-Mathematical-Tables-and-Calc/Determining-common-logarithms-using-a-calculator.xml"/>
         </exercise>
 
         <exercises xml:id="exercises-finding-antilogarithms-using-a-calculator">
-            <exercise>
+            <exercise xml:id="auto_vkm1ptur">
                 <statement>
-                    <p>
+                    <p xml:id="auto_q1v706qc">
                         Find the antilogarithms of the following logarithmic values using logarithm tables:
                     </p>
-                    <p>
-                        <ol marker = "i)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_r7x572tw">
+                        <ol xml:id="auto_5hgdbutq" marker = "i)">
+                            <li xml:id="auto_y853t2oh">
+                                <p xml:id="auto_ol60u879">
                                     <m>\log P = 1.3562</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_j62fn65r">
+                                <p xml:id="auto_mzf6yt5g">
                                     <m>\log Q = 3.4821</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_znfekec4">
+                                <p xml:id="auto_gtl2ajgb">
                                     <m>\log R = 0.7294</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_w340dyip">
+                                <p xml:id="auto_fq1duqv3">
                                     <m>\log S = 4.2187</m>
                                 </p>
                             </li>
@@ -982,30 +982,30 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_mm5cp1ae">
                 <statement>
-                    <p>
+                    <p xml:id="auto_8f8iww0y">
                         Solve the following logarithms using a calculator:
                     </p>
-                    <p>
-                        <ol marker="i)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_mlq5h1dj">
+                        <ol xml:id="auto_t0cfaz1v" marker="i)">
+                            <li xml:id="auto_72m6h88r">
+                                <p xml:id="auto_98ug9rf3">
                                     <m>\log a = 2.1457</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_okvqdc4y">
+                                <p xml:id="auto_5ywn123o">
                                     <m>\log b = 0.8743</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_6j9mhqso">
+                                <p xml:id="auto_8bpp835v">
                                     <m>\log c = 3.5961</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_3b6dxm3e">
+                                <p xml:id="auto_cixzoc7q">
                                     <m>\log d = 1.9999</m>
                                 </p>
                             </li>
@@ -1019,78 +1019,78 @@
 
     <subsubsection xml:id="subsubsec-multiplication-using-logarithm-tables">
         <title>Multiplying and Dividing Logarithms</title>
-        <p>
+        <p xml:id="auto_oxav4ny4">
             Logarithms simplify multiplication and division by converting them into addition and subtraction, respectively. This is particularly useful when dealing with large numbers.
         </p>
-        <example>
+        <example xml:id="auto_n4hgsixh">
             <statement>
-                <p>
+                <p xml:id="auto_pyh7go4e">
                     Find <m>236.5 \times 42.8</m> using logarithm table.
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_jzg9yjww">
                     Find the logarithm of each number from the logarithm table:
                 </p>
-                <p>
+                <p xml:id="auto_0oy1xciz">
                     <me>
                         \log 236.5 = 2.3741, \quad \log 42.8 = 1.6318
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_ztynev69">
                     Add the logarithms:
                 </p>
-                <p>
+                <p xml:id="auto_vwhcp7op">
                     <me>
                         2.3741 + 1.6318 = 4.0059
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_9e10mfdx">
                     Find the antilogarithm of <m>4.0059</m>:
                 </p>
-                <p>
+                <p xml:id="auto_jyamnw89">
                     <me>
                         \text{Antilog} (4.0059) \approx 10160
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_sxtryph3">
                     Thus, <m>236.5 \times 42.8 \approx 10160</m>.
                 </p>
             </solution>
         </example>
 
-        <example>
+        <example xml:id="auto_on30e5gr">
             <statement>
-                <p>
+                <p xml:id="auto_jq4tlblr">
                     Find <m>\frac{528.6}{24.7}</m> using logarithm tables.
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_zhxk63h0">
                     Find the logarithm of each number from the logarithm table:
                 </p>
-                <p>
+                <p xml:id="auto_i7jh8war">
                     <me>
                         \log 528.6 = 2.7233, \quad \log 24.7 = 1.3927
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_l66ajmx6">
                     Subtract the logarithms:
                 </p>
-                <p>
+                <p xml:id="auto_vwlbi2xy">
                     <me>
                         2.7233 - 1.3927 = 1.3306
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_ea0cb11x">
                     Find the antilogarithm of <m>1.3306</m>:
                 </p>
-                <p>
+                <p xml:id="auto_5hm0yy8t">
                     <me>
                         \text{Antilog} (1.3306) \approx 21.4
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_n1rt3m2r">
                     Thus, <m>\frac{528.6}{24.7} \approx 21.4</m>.
                 </p>
             </solution>
@@ -1099,168 +1099,168 @@
 
     <subsubsection xml:id="subsubsec-applying-logarithms-to-powers-and-roots">
         <title>Applying Logarithms to Powers and Roots</title>
-        <p>
+        <p xml:id="auto_n2z9gifr">
             Logarithms can be used to simplify calculations involving powers and roots by converting exponentiation into multiplication and roots into division.
         </p>
 
-        <activity>
+        <activity xml:id="auto_sf4j80a4">
             <statement>
-                <p>
+                <p xml:id="auto_27znrkxy">
                     <term>Material needed:</term> 
                 </p>
-                <p>
-                    <ul>
-                        <li><p>Pen and paper</p></li>
-                        <li><p>A scientific calculator</p></li>
+                <p xml:id="auto_x55z2fbc">
+                    <ul xml:id="auto_z5k0y91i">
+                        <li xml:id="auto_jyqsaf0p"><p xml:id="auto_jma1mwgc">Pen and paper</p></li>
+                        <li xml:id="auto_71hngtzi"><p xml:id="auto_v2d97l3b">A scientific calculator</p></li>
                     </ul>
                 </p>
-                <p>
+                <p xml:id="auto_96ih9rs7">
                     <term>Instructions:</term>
                 </p>
-                <p>
+                <p xml:id="auto_h4q1lygu">
                     Use your calculator and math reasoning to solve the following expressions involving logarithms:
                 </p>
-                <p>
+                <p xml:id="auto_djg20zkh">
                     <me>\log(10000)</me>
                 </p>
-                <p>
+                <p xml:id="auto_9lup3mrw">
                     Now rewrite <m>10000</m> as a power of <m>10</m>:
                 </p>
-                <p>
+                <p xml:id="auto_eyvqatug">
                     <me>\log(10000) = \log(10^4)</me>
                 </p>
-                <p>
+                <p xml:id="auto_5pskv3u5">
                     Apply the logarithmic law: <me>\log(a^b) = b \times \log(a)</me>
                 </p>
-                <p>
+                <p xml:id="auto_78z4k4h7">
                     <me>\log(10^4) = 4 \times \log(10)</me>
                 </p>
-                <p>
+                <p xml:id="auto_leximddv">
                     <me>= 4 \times 1 = 4</me>
                 </p>
-                <p>
+                <p xml:id="auto_66rz8dmz">
                     Try the following:
                 </p>
-                <p>
-                    <ul>
-                        <li><p><me>\log(100)</me></p></li>
-                        <li><p><me>\log(1000000)</me></p></li>
-                        <li><p><me>\log(\sqrt{100})</me></p></li>
-                        <li><p><me>\log(\sqrt[3]{1000})</me></p></li>
+                <p xml:id="auto_nohg28oe">
+                    <ul xml:id="auto_21t5jdhg">
+                        <li xml:id="auto_l5eaabdn"><p xml:id="auto_4ig265oo"><me>\log(100)</me></p></li>
+                        <li xml:id="auto_vqrjd3sc"><p xml:id="auto_6bzwhd70"><me>\log(1000000)</me></p></li>
+                        <li xml:id="auto_bse9j2sa"><p xml:id="auto_m4synjzz"><me>\log(\sqrt{100})</me></p></li>
+                        <li xml:id="auto_p0ehsfnb"><p xml:id="auto_xju3qobf"><me>\log(\sqrt[3]{1000})</me></p></li>
                     </ul>
                 </p>
-                <p>
-                    <ul>
-                        <li><p>What do you observe when applying logarithms to square and cube roots?</p></li>
-                        <li><p>Why does <me>\log(\sqrt{100})</me> give half of <me>\log(100)</me>?</p></li>
-                        <li><p>What general rule can you form for logarithms and powers?</p></li>
+                <p xml:id="auto_g4i8ukip">
+                    <ul xml:id="auto_cpgd9u8l">
+                        <li xml:id="auto_m2w18mg9"><p xml:id="auto_ywadl28q">What do you observe when applying logarithms to square and cube roots?</p></li>
+                        <li xml:id="auto_48ui9ubz"><p xml:id="auto_w2ypcsc9">Why does <me>\log(\sqrt{100})</me> give half of <me>\log(100)</me>?</p></li>
+                        <li xml:id="auto_9bz82mk8"><p xml:id="auto_ezh3202v">What general rule can you form for logarithms and powers?</p></li>
                     </ul>
                 </p>
-                <p>
+                <p xml:id="auto_ybjtmi0q">
                     <term>Key Takeaway:</term>
                 </p>
-                <p>
+                <p xml:id="auto_pk7tgcyz">
                     Logarithms help simplify calculations involving powers and roots.
                 </p>
-                <p>
+                <p xml:id="auto_4vasgbce">
                     For example: <m>\log(a^b) = b \times \log(a)</m>, and <m>\log(\sqrt{a}) = \frac{1}{2} \times \log(a)</m>.
                 </p>
             </statement>
         </activity>
-        <example>
+        <example xml:id="auto_prghdtgx">
             <statement>
-                <p>
+                <p xml:id="auto_m4aigjax">
                     Evaluate <m>(23.5)^4</m> using logarithm tables.
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_1d0pjmbg">
                     Find the logarithm of <m>23.5</m> from the logarithm table:
                 </p>
-                <p>
+                <p xml:id="auto_6cidtgia">
                     <me>
                         \log 23.5 = 1.3711
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_yzmetmk5">
                     Multiply by the exponent <m>4</m>:
                 </p>
-                <p>
+                <p xml:id="auto_pz5pc5kc">
                     <me>
                         1.3711 \times 4 = 5.4844
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_sr9rb3kt">
                     Find the antilogarithm of <m>5.4844</m>:
                 </p>
-                <p>
+                <p xml:id="auto_iajrhfzk">
                     <me>
                         \text{Antilog} (5.4844) \approx 304000
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_11c4ld7f">
                     Thus, <m>(23.5)^4 \approx 304000</m>.
                 </p>
             </solution>
         </example>
 
-        <example>
+        <example xml:id="auto_hp23q17z">
             <statement>
-                <p>
+                <p xml:id="auto_8346mahk">
                     Evaluate <m>\sqrt[3]{524.8}</m> using logarithm tables.
                 </p>
             </statement>
             <solution>
-                <p>
+                <p xml:id="auto_e5ij1s83">
                     Find the logarithm of <m>524.8</m> from the logarithm table:
                 </p>
-                <p>
+                <p xml:id="auto_on0jobm1">
                     <me>
                         \log 524.8 = 2.7200
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_c4nkpray">
                     Divide the logarithm by <m>3</m> (since it is a cube root):
                 </p>
-                <p>
+                <p xml:id="auto_0y9uumwj">
                     <me>
                         \frac{2.7200}{3} = 0.9067
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_uq8g1iwb">
                     Find the antilogarithm of <m>0.9067</m>:
                 </p>
-                <p>
+                <p xml:id="auto_05vvn9ed">
                     <me>
                         \text{Antilog} (0.9067) \approx 8.1
                     </me>
                 </p>
-                <p>
+                <p xml:id="auto_l3hpqiga">
                     Thus, <m>\sqrt[3]{524.8} \approx 8.1</m>.
                 </p>
             </solution>
         </example>
 
         <exercises xml:id="exercises-applying-logarithms-to-powers-and-roots">
-            <exercise>
+            <exercise xml:id="auto_9zg5cvdz">
                 <statement>
-                    <p>
+                    <p xml:id="auto_8b6mheqi">
                         Use logarithm tables to evaluate the following:
                     </p>
-                    <p>
-                        <ol marker="a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_qk8wwwtw">
+                        <ol xml:id="auto_wofjnejr" marker="a)">
+                            <li xml:id="auto_p32y60ax">
+                                <p xml:id="auto_t3ow9zwm">
                                     <m>345.6 \times 78.9</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_r67jql3q">
+                                <p xml:id="auto_zw38i4av">
                                     <m>6284 \times 92.5</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_d4gqdlbm">
+                                <p xml:id="auto_8lewfw1r">
                                     <m>0.0482 \times 53.7</m>
                                 </p>
                             </li>
@@ -1268,25 +1268,25 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_m4ur579v">
                 <statement>
-                    <p>
+                    <p xml:id="auto_osvedaty">
                         Use logarithms to calculate:
                     </p>
-                    <p>
-                        <ol marker="a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_o1e2d7it">
+                        <ol xml:id="auto_rydv9x70" marker="a)">
+                            <li xml:id="auto_zfrmtymt">
+                                <p xml:id="auto_9tunxtyu">
                                     <m>652.3 \div 12.7</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_epq369h8">
+                                <p xml:id="auto_w8o0z7yl">
                                     <m>0.0854 \div 3.42</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_v74znftr">
+                                <p xml:id="auto_dwylpyh9">
                                     <m>4312 \div 58.3</m>
                                 </p>
                             </li>
@@ -1294,25 +1294,25 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_c3yo23wh">
                 <statement>
-                    <p>
+                    <p xml:id="auto_9zsqzfxz">
                         Solve the following using logarithms:
                     </p>
-                    <p>
-                        <ol marker="a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_quyoutbq">
+                        <ol xml:id="auto_dpbl5n99" marker="a)">
+                            <li xml:id="auto_fbgdp2ow">
+                                <p xml:id="auto_j42dli2m">
                                     <m>(78.5)^3</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_9nf6rxe6">
+                                <p xml:id="auto_sk4iblck">
                                     <m>(254.6)^4</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_jylylnpw">
+                                <p xml:id="auto_bahg6f01">
                                     <m>(12.75)^{2.5}</m>
                                 </p>
                             </li>
@@ -1320,25 +1320,25 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_kw5bi259">
                 <statement>
-                    <p>
+                    <p xml:id="auto_sbgpxsls">
                         Compute the following roots using logarithms:
                     </p>
-                    <p>
-                        <ol marker="a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_ny8ilmvi">
+                        <ol xml:id="auto_jkizb13r" marker="a)">
+                            <li xml:id="auto_mt1xmg8e">
+                                <p xml:id="auto_trxmvy6v">
                                     <m>\sqrt[3]{658.4}</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_mst2qik7">
+                                <p xml:id="auto_v2p68ql3">
                                     <m>\sqrt{82.6}</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_ueze5yvk">
+                                <p xml:id="auto_nkchrwt9">
                                     <m>\sqrt[4]{3126}</m>
                                 </p>
                             </li>
@@ -1346,42 +1346,42 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_88nj0pob">
                 <statement>
-                    <p>
+                    <p xml:id="auto_vnr1whox">
                         A square field has an area of <m>18432</m> square metres. Use logarithms to determine the length of one side.
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_hp0brna3">
                 <statement>
-                    <p>
+                    <p xml:id="auto_rcfgojx6">
                         Use logarithm tables to evaluate:
                     </p>
-                    <p>
-                        <ol marker="a)">
-                            <li>
-                                <p>
+                    <p xml:id="auto_6zis7ntq">
+                        <ol xml:id="auto_dx1pvlqz" marker="a)">
+                            <li xml:id="auto_k1s5ko2s">
+                                <p xml:id="auto_ii21nhiz">
                                     <m>\sqrt{ \frac{(4.56 \times 12.3)}{24.7} }</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_t3stz5j1">
+                                <p xml:id="auto_xlll41n8">
                                     <m>\sqrt{ \frac{(2.718 \times 9.81)}{5.432 \times 3.14} }</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_8txgi9oc">
+                                <p xml:id="auto_dnr5cdku">
                                     <m>\frac{\sqrt{52.8 \times 24.6}}{\sqrt{31.5}}</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_ljwdlxa4">
+                                <p xml:id="auto_zbq5a5ou">
                                     <m>\sqrt[3]{\frac{(6.75 \times 432)}{0.89}}</m>
                                 </p>
                             </li>
-                            <li>
-                                <p>
+                            <li xml:id="auto_juoco2au">
+                                <p xml:id="auto_ux59xkcl">
                                     <m>\sqrt[4]{\frac{(8462 \times 23.7)}{673}}</m>
                                 </p>
                             </li>
@@ -1389,9 +1389,9 @@
                     </p>
                 </statement>
             </exercise>
-            <exercise>
+            <exercise xml:id="auto_hsxv0n6u">
                 <statement>
-                    <p>
+                    <p xml:id="auto_p3ubbbk0">
                         The volume of a cube is <m>79507</m> cubic centimetres. Use logarithms to find the length of one side.
                     </p>
                 </statement>

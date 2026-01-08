@@ -1,67 +1,67 @@
 <subsection xml:id="subsec-using-reciprocals-of-real-numbers-in-mathematical-computations" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Using reciprocals of real numbers in mathematical computations</title>
-    <p>
+    <p xml:id="auto_ngrrow69">
         This is application of the concept of reciprocals to perform different types of mathematical operations such as division, solving equations, proportions, rates, and real-life problem-solving.
     </p>
-    <activity>
+    <activity xml:id="auto_o9gjvwhm">
         <statement>
-            <p>
+            <p xml:id="auto_9ahmeskv">
                 
             </p>
-            <p>
+            <p xml:id="auto_svq374kz">
                 In groups, find an exercise book and a pen.
             </p>
-            <p>
+            <p xml:id="auto_5w8h5n30">
                1. Write different numbers (that is positive, negative, decimal numbers and fractions) on the exercise book.
             </p>
-            <p>
+            <p xml:id="auto_9tddwjox">
                 Example: <m>2, -4,0.25,\frac{5}{8}</m>
             </p>
-            <p>
+            <p xml:id="auto_4fz192mo">
                 2. Find the reciprocals of the numbers you have formed.
             </p>
-            <p>
+            <p xml:id="auto_avw53fgs">
                 Example: Number formed is <m>\frac{5}{8}</m> its reciprocal is given by <m>1 \div \frac{5}{8} = 1 \times \frac{8}{5} = \frac{8}{5}</m>
             </p>
-            <p>
+            <p xml:id="auto_s9enfuel">
                 3. Multiply the original number you formed by its corresponding reciprocal and observe the result.
             </p>
-            <p>
+            <p xml:id="auto_puc5lqzl">
                 Example: <m>\frac{5}{8} \times \frac{8}{5}</m>
             </p>
-            <p>
+            <p xml:id="auto_msmfua71">
                 4. Discuss cases where reciprocals do not exist.
             </p>
-            <p>
+            <p xml:id="auto_0hhr7hjd">
                 5. Identify a real world problem where reciprocals are useful.
             </p>
-            <p>
+            <p xml:id="auto_w4s65nwd">
                 6. Share your work with fellow learners.
             </p>
         </statement>
     </activity>
-    <p>
+    <p xml:id="auto_q7n59hgn">
         <m>\textbf{How reciprocals are used in mathematical computations:}</m>
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_517wqh21">
+        <ol xml:id="auto_q8dm7okv">
+            <li xml:id="auto_g4kyxc44">
+                <p xml:id="auto_a5hmmche">
                     Converting Division into Multiplication
                 </p>
-                <p>
+                <p xml:id="auto_mlkewocm">
                     Instead of dividing a number, we multiply by the reciprocal: <m>a \div b = a \times \frac{1}{b}</m>.
                 </p>
-                <p>
+                <p xml:id="auto_l0as85he">
                     Example with whole numbers: 
                 </p>
-                <p>
+                <p xml:id="auto_5rvmjh5g">
                    <m>8 \div 2 = 8 \times \frac{1}{2} = 4</m> 
                 </p>
-                <p>
+                <p xml:id="auto_zmr9kpjb">
                     Example with fractions: 
                 </p>
-                <p>
+                <p xml:id="auto_pd6xxnrj">
                     <md>
                         <mrow>\frac{5}{6} \div \frac{2}{3}=\amp \frac{5}{6} \times \frac{3}{2}</mrow>
                         <mrow> =\amp \frac{15}{12}</mrow>
@@ -69,34 +69,34 @@
                     </md>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_zvktgjst">
+                <p xml:id="auto_fhqcg54l">
                     Solving Equations
                 </p>
-                <p>
+                <p xml:id="auto_ywjqmp0n">
                    When solving equations where a variable is multiplied by a number, we use the reciprocal to isolate the variable.  
                 </p>
-                <p>
+                <p xml:id="auto_1zaji914">
                     Example: Solve for <m>x</m> in the equation <m>3x = 12</m>
                 </p>
-                <p>
+                <p xml:id="auto_zkj5zlv5">
                     To solve for <m>x</m>, multiply both sides by the reciprocal of <m>3</m>.
                 </p>
-                <p>
+                <p xml:id="auto_3h2mpo4u">
                     Therefore, <m>x = 12 \times \frac{1}{3} = 4</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_t00osjxy">
+                <p xml:id="auto_qjfz6v49">
                     Working with proportions and ratios while cooking.
                 </p>
-                <p>
+                <p xml:id="auto_nrbl4xdd">
                   Example:  If a recipe uses <m>\frac{2}{3}</m> of a cup of sugar per serving, how many servings can you make with <m>4</m> cups?
                 </p>
-                <p>
+                <p xml:id="auto_j06qhqjn">
                     To find the number of servings, compute: <m>4 \div \frac{2}{3}</m>
                 </p>
-                <p>
+                <p xml:id="auto_4jh373x9">
                     <md>
                         <mrow>=\amp 4 \times \frac{3}{2}</mrow>
                         <mrow> =\amp \frac{12}{2} </mrow>
@@ -104,83 +104,83 @@
                     </md>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_eozme3rs">
+                <p xml:id="auto_hzf8lobc">
                      Real-World applications like determining speed and time.
                 </p>
-                <p>
+                <p xml:id="auto_r4rzmob4">
                     Example: If a car moves at <m>60</m> km/h, to determine how long it takes to travel <m>1</m> km, we use reciprocal.
                 </p>
-                <p>
+                <p xml:id="auto_q27nucqv">
                     Therefore to travel <m>1</m> km we take the reciprocal of speed which is <m>\frac{1}{60}</m> hours per km.
                 </p>
             </li>
         </ol>
     </p>
     
-    <example>
+    <example xml:id="auto_syymm7u9">
         <statement>
-            <p>
+            <p xml:id="auto_9k79glic">
                 Kerich is a farmer and has <m>\frac{2}{3}</m> of an acre of land and wants to divide it into plots of <m>\frac{1}{6}</m> acre each. How many plots can Kerich make?
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_mmjehvoa">
               To find the number of plots that Kerich can make, we solve it as a division problem.
             </p>
-            <p>
+            <p xml:id="auto_peiiapbm">
                 Divide <m>\frac{2}{3}</m> by <m>\frac{1}{6}</m> and solve it by multiplying <m>\frac{2}{3}</m> by the reciprocal of <m>\frac{1}{6}</m> as below:
             </p>
-            <p>
+            <p xml:id="auto_yz2ritrx">
                 <md>
                     <mrow> \frac{2}{3} \div \frac{1}{6}=\amp \frac{2}{3} \times \frac{6}{1}</mrow>
                     <mrow> \frac{12}{3}=\amp 4 </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_fj0t865z">
                 Hence Kerich can make <m>4</m> plots.
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_4ne9medf">
         <statement>
-            <p>
+            <p xml:id="auto_vvua54co">
                 Njoki, a business woman invest ksh <m>5\,000</m> in a business that promises to double his investment every <m>1.5</m> years.
                 What fraction of her initial investment will she have after <m>4.5</m> years?
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_qjhvsmks">
                 If <m>1.5</m> years <m>= 2</m> times the initial investment, how about <m>4.5</m> years?
             </p>
-            <p>
+            <p xml:id="auto_1o7ix4le">
                 Computing the number of times her investment will yield after <m>4.5</m> years we have: <m>4.5 \div 1.5</m> 
             </p>
-            <p>
+            <p xml:id="auto_ctw92kym">
                 <md>
                     <mrow> = \amp 4.5 \times \frac{1}{1.5}</mrow>
                     <mrow> = \amp 3</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_w0xdjbo4">
               This means her investment will double <m>3</m> times.
             </p>
-            <p>
+            <p xml:id="auto_v6xuj1at">
               Therefore, after <m>4.5</m> years her investment will be <m>5000 \times 2\times2\times2</m>
             </p>
-            <p>
+            <p xml:id="auto_tqrjw9w9">
                 <md>
                     <mrow>= \amp 5000 \times 8</mrow>
                     <mrow> = \amp 40\,000 </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_09dxps4s">
                 <m>\textbf{Illustration} </m>
             </p>
-            <p>
+            <p xml:id="auto_ib0y4umh">
                Representing the number of years with their corresponding double investment in ksh makes it easier to understand the above computations.
             </p>
-            <p>
+            <p xml:id="auto_s85qumwq">
                 Remember at the start of a period we will represent it with a <m>0</m>.
             </p>
             <tabular>
@@ -205,94 +205,94 @@
                     <cell><m>40\,000</m></cell>
                 </row>
             </tabular>
-            <p>
+            <p xml:id="auto_axab3qif">
                 Hence Njoki will have ksh <m>40\,000</m> after <m>4.5</m> years.
             </p>
         </solution>
     </example>
-    <exercise>
+    <exercise xml:id="auto_s4ng3jcp">
         <title>Mathematical Computations Using Reciprocals</title>
 
-        <introduction>
-            <p>Load the question by clicking the button below.</p>
+        <introduction xml:id="auto_u7hz1mhy">
+            <p xml:id="auto_vd5tsh8u">Load the question by clicking the button below.</p>
         </introduction>
 
         <!-- EXCLUDED: boxWidth error from STACK API -->
         <!-- <stack label="computations-reciprocals" source="stack/1-0-Numbers-Algebra/Real-Numbers/Using-reciprocals-of-real-numbers-in-mathematical-computations/Mathematical-computations-using-reciprocals.xml"/> -->
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_c7wgokcu">
         <title>Application of Reciprocals - Pipes Problem</title>
 
-        <introduction>
-            <p>Load the question by clicking the button below.</p>
+        <introduction xml:id="auto_jcupqimc">
+            <p xml:id="auto_zr5ozzhx">Load the question by clicking the button below.</p>
         </introduction>
 
         <stack label="reciprocals-pipes-application" source="stack/1-0-Numbers-Algebra/Real-Numbers/Using-reciprocals-of-real-numbers-in-mathematical-computations/Application-of-reciprocals-given-the-number-of-hours-2-pipes-tak.xml"/>
     </exercise>
-    <p>
+    <p xml:id="auto_6j4gaxir">
         <m>\textbf{Exercise}</m>
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_sqoyowhm">
+        <ol xml:id="auto_21c3xgq0">
+            <li xml:id="auto_qkhw0x79">
+                <p xml:id="auto_ydlkmnsq">
                     Solve the following using reciprocals:
                 </p>
-                <p>
-                    <ol marker="a)" cols="2"> 
-                        <li>
-                            <p>
+                <p xml:id="auto_djr9ylwe">
+                    <ol xml:id="auto_iip577td" marker="a)" cols="2"> 
+                        <li xml:id="auto_5tpcc7z7">
+                            <p xml:id="auto_9lzngtdk">
                              <m>6 \div \frac{2}{3}</m>   
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_pomluymj">
+                            <p xml:id="auto_iupdaemt">
                                 <m>4x = 12</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_4491jv12">
+                            <p xml:id="auto_8rg1b4ee">
                                 <m>\frac{3}{5} \times x = 9</m>
                             </p>
                         </li>
-                        <li>
-                            <p>
+                        <li xml:id="auto_klkoj5p3">
+                            <p xml:id="auto_9n14sp7p">
                                 <m>0.2 \div 4.5</m>
                             </p>
                         </li>
                     </ol>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_kixvjkns">
+                <p xml:id="auto_khi97746">
                     Solve: <m>\left( \frac{4}{7} \div \frac{2}{5}\right)</m> <m>\times</m> <m>\left(\frac{3}{8} \div \frac{9}{16}\right)</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_76yn47x1">
+                <p xml:id="auto_z4qp2vb7">
                     If <m>x \times \frac{3}{8} = \frac{5}{12}</m>, find the value of <m>x</m> using reciprocals.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_wqednpfv">
+                <p xml:id="auto_aj9gl3rq">
                     The population of a town increases by <m>\frac{2}{5}</m> every year. How many years will it take for the population to triple?
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_40qpupkq">
+                <p xml:id="auto_bws65olh">
                     Kingvalley bank offers <m>\frac{1}{6}</m> interest rate per year. A customer earns ksh <m>12,000</m> interest in one year.
                      What was the original deposit? 
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_rziv2zw1">
+                <p xml:id="auto_c5ss06om">
                     A hiker is walking <m>24</m> km and takes breaks every <m>\frac{2}{3}</m> km.
                     How many breaks will he take by the end of the journey? If he changes his break interval to <m>1\frac{1}{3}</m> km, how does the number of breaks change?
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_tw9tkikm">
+                <p xml:id="auto_3b4nwtnw">
                     A road is <m>12.6</m> km long and is divided into equal segments of <m>0.35</m> km for maintenance.
                     How many segments are there?
                 </p>

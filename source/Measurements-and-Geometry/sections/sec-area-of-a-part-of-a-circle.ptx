@@ -2,35 +2,35 @@
 
 <section xml:id="sec-section-area-of-a-part-of-a-circle" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Area of a Part of a Circle</title>
-    <introduction>
-        <p>
+    <introduction xml:id="auto_eh25hpie">
+        <p xml:id="auto_a9nmrk6o">
             In Grade 8, you learned how to find the area and arc length of a sector.
         </p>
-        <p>
+        <p xml:id="auto_ncvtspay">
             Now, you’ll go a step further and discover how to find the area of different parts of a circle.
         </p>
-        <p>
+        <p xml:id="auto_n3dgpf33">
             This includes:
         </p>
-        <p>
-            <ul>
-                <li>
-                    <p>
+        <p xml:id="auto_erar7wga">
+            <ul xml:id="auto_9176xyst">
+                <li xml:id="auto_td51wcd4">
+                    <p xml:id="auto_rs0yiq5n">
                         the area of an annulus (a ring shape),
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_66bl9ej7">
+                    <p xml:id="auto_y4hmx4vg">
                         the area of a sector,
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_hmxcjn2i">
+                    <p xml:id="auto_b5bcoe09">
                         the area of an annular sector (a slice of a ring),
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_2ihmkemn">
+                    <p xml:id="auto_iicw4py9">
                         and the area where circles overlap.
                     </p>
                 </li>

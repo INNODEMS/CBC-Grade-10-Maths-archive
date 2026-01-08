@@ -1,11 +1,11 @@
 <subsection xml:id="subsec-plane-of-symmetry">
     <title>Plane of Symmetry</title>
 
-    <activity>
-      <p>
+    <activity xml:id="auto_b0u7hga3">
+      <p xml:id="auto_9xh1t6ho">
         <term>Work in groups</term>
       </p>
-      <p>
+      <p xml:id="auto_dpavjd7q">
        Consider the activity below illustrating plane of symmetry of a cube.
       </p>
 
@@ -216,23 +216,23 @@
       </image>
     </sidebyside>
 
-    <p>
+    <p xml:id="auto_4xi1rerq">
       There are <m>9</m> planes of symmetry in a cube as you can see in the images above.
     </p>
-    <p>
-      <ul>
-        <li>
-          <p>
+    <p xml:id="auto_yhte6jra">
+      <ul xml:id="auto_yo2zf1wt">
+        <li xml:id="auto_v7vhyy8z">
+          <p xml:id="auto_l85os160">
             <m>2</m> vertical planes of symmetry.
           </p>
         </li>
-        <li>
-          <p>
+        <li xml:id="auto_03vwpymu">
+          <p xml:id="auto_uvyzkw47">
             <m>1</m> horizontal plane of symmetry.
           </p>
         </li>
-        <li>
-          <p>
+        <li xml:id="auto_d3xbbsmt">
+          <p xml:id="auto_e1cpih17">
             <m>6</m> diagonal planes of symmetry.
           </p>
         </li>
@@ -240,21 +240,21 @@
     </p>
     </activity>
 
-    <p>
+    <p xml:id="auto_1yp4icse">
       <term>Key Takeaway</term>
     </p>
-    <p>
+    <p xml:id="auto_96xj572p">
       <term>Plane of symmetry</term> is an imaginary flat surface that divides an object into two equal halves,
        such that one half is the mirror image of the other half.
     </p>
-    <p>
+    <p xml:id="auto_svufxyyt">
       When you cut a banana vertically into two equal halves such that one half is the reflection of the other half, 
       you create a plane of symmetry of the banana. 
     </p>
 
-    <example>
+    <example xml:id="auto_ir6pyk0m">
       <statement>
-        <p>
+        <p xml:id="auto_hv8hh2cr">
           How many planes of symmetry does a square based pyramid have?
         </p>
         <image width="30%">
@@ -291,7 +291,7 @@
         </image>
       </statement>
       <solution>
-        <p>
+        <p xml:id="auto_9y4sg08b">
           A square based pyramid has <m>4</m> planes of symmetry as shown below.
         </p>
 
@@ -448,35 +448,35 @@
     </example>
 
     <exercises xml:id="exercises-plane-of-symmetry">
-      <exercise>
+      <exercise xml:id="auto_0zhoobwu">
       <statement>
-        <p>
+        <p xml:id="auto_2wlu7jzz">
           How many planes of symmetry are there in the following geometrical objects.
         </p>
-        <p>
-          <ol>
-            <li>
-              <p>
+        <p xml:id="auto_phiu9bej">
+          <ol xml:id="auto_fyhnnvc2">
+            <li xml:id="auto_7owo00cj">
+              <p xml:id="auto_btulf3vb">
                 Sphere.
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_a7dkob7b">
+              <p xml:id="auto_f4a6c06r">
                 Triangular prism.
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_vxk6ikb8">
+              <p xml:id="auto_41pzcgvk">
                 Rectangular prism.
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_hck6sr59">
+              <p xml:id="auto_v7sc13fq">
                 Cone.
               </p>
             </li>
-            <li>
-              <p>
+            <li xml:id="auto_7h4z35e0">
+              <p xml:id="auto_3sl72qdx">
                 Cylinder.
               </p>
             </li>
@@ -485,17 +485,17 @@
       </statement>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_nwbocaow">
       <statement>
-        <p>
+        <p xml:id="auto_xo3fr1ro">
           Find planes of symmetry for objects around the school.
         </p>
       </statement>
     </exercise>
 
-    <exercise>
+    <exercise xml:id="auto_bhtlu0qg">
       <statement>
-        <p>
+        <p xml:id="auto_vc3c7xif">
           Identify fruits and vegetables that have planes of symmetry.
         </p>
       </statement>

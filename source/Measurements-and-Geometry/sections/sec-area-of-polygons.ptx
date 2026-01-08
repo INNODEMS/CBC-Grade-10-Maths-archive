@@ -2,56 +2,56 @@
 
 <section xml:id="sec-section-area-of-polygons" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Area of Polygons</title>
-    <introduction>
-    <p>
+    <introduction xml:id="auto_5jh4ptyf">
+    <p xml:id="auto_vcc1ijyy">
         <m>\textbf{Why polygons?}</m>
     </p>
-    <p>
+    <p xml:id="auto_k19k0nty">
         The <m>\textbf{area of a polygon }</m> refers to the amount of space enclosed within its boundaries. It is measured in square units e.g., cm², m², in² etc.
        </p>
-       <activity>
+       <activity xml:id="auto_ttjyssgu">
         <statement>
-            <p>
+            <p xml:id="auto_0hc3i5i5">
             <m>\textbf{Materials needed:}</m>
            </p>
            <sidebyside>
            
-           <p>
-            <ol>
-                <li>
-                    <p>
+           <p xml:id="auto_uphg61q6">
+            <ol xml:id="auto_djmm9bvw">
+                <li xml:id="auto_toax87jy">
+                    <p xml:id="auto_wls8srey">
                         Sticks (e.g. matchsticks, toothpicks, broom straws, twigs)
 
 
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_oyjwwm0v">
+                    <p xml:id="auto_nyxmdusc">
                         Thread, string, rubber bands, or yarn
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_3w4fx52u">
+                    <p xml:id="auto_illtku5j">
                         Recycled cardboard, cereal boxes, or packaging paper
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_gsqgq7dh">
+                    <p xml:id="auto_fjejjl0s">
                         Bottle caps or buttons (as vertices)
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_upp42zrl">
+                    <p xml:id="auto_a88itoac">
                         Scissors
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_8rr7t8qb">
+                    <p xml:id="auto_u8pc264t">
                         Glue or tape <m>\textbf{(d)}</m>
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_1lw4tmzs">
+                    <p xml:id="auto_n0q8vgcn">
                         Ruler and protractor (if available)
                     </p>
                 </li>
@@ -62,65 +62,65 @@
            </image>
             
            </sidebyside>
-           <p>
-            <ol>
-                <li>
-                    <p>
+           <p xml:id="auto_ctlyn1pa">
+            <ol xml:id="auto_m79r9lqp">
+                <li xml:id="auto_ukpm0pqt">
+                    <p xml:id="auto_w1w2r1et">
                         Have you seen shapes with straight sides around you?
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_n6z8xljc">
+                    <p xml:id="auto_zqit9v2a">
                         What do you think makes a shape a polygon?
                     </p>
-                    <p>
+                    <p xml:id="auto_506cl1gs">
                         In pairs or small groups, create physical models of different polygons using the available materials.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_5uxb7sl7">
+                    <p xml:id="auto_v2ulxlbs">
                         Using sticks <m>\textbf{(a)}</m> or straws for sides and caps<m>\textbf{(c)}</m> or buttons for vertices
                     </p>
                 </li>
                 </ol>
                 </p>
                 <sidebyside>
-                <p>
-                 <ol> 
-                <li>
-                    <p>
+                <p xml:id="auto_lcs6ocxe">
+                 <ol xml:id="auto_fxnp51lu"> 
+                <li xml:id="auto_24ii1evh">
+                    <p xml:id="auto_dfashhx4">
                         Use sticks or straws for sides and caps or buttons for vertices as shown alongside.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_95e15ou6">
+                    <p xml:id="auto_5daxh7wb">
                        (a) Construct at least:
                     </p>
-                    <p>
+                    <p xml:id="auto_heizk47o">
                       (b)  A triangle
                     </p>
-                    <p>   
+                    <p xml:id="auto_cffu4gd4">   
                        (c) A quadrilateral
                     </p>
-                    <p>
+                    <p xml:id="auto_2im17ki6">
                        (d) A pentagon
                     </p>
-                    <p>
+                    <p xml:id="auto_f3jgvbxg">
                       (e)  A hexagon
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_79es8byj">
+                    <p xml:id="auto_j4o1jag3">
                         Present what type of polygon each model is and how many sides/vertices it has.
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_fta0ex9a">
+                    <p xml:id="auto_9vqfqaqi">
                         “What’s common in all these shapes?”
                     </p>
                 </li>
-                <li>
-                    <p>
+                <li xml:id="auto_lzdr0pa2">
+                    <p xml:id="auto_jbx7mzlw">
                         “What’s the minimum number of sides a polygon can have?”
                     </p>
                 </li>
@@ -132,43 +132,43 @@
            </sidebyside>   
         </statement>
        </activity>
-       <p>
+       <p xml:id="auto_m6vqjax1">
         <m>\textbf{Key Takeaway}</m>
        </p>
-        <p>
+        <p xml:id="auto_xhdkryll">
          ♦ A <m>\textbf{polygon}</m> is a closed two dimension formed by straight lines that connect end to end at a point called a <m>\textbf{vertex}</m>. Examples of polygons include triangles, quadrilaterals, pentagons, hexagons, heptagons,octagons, nonagons and decagons. <m> \textbf{Their sides do not curve or overlap.}</m>
-        <ul>
-            <li>
-                <p>
+        <ul xml:id="auto_94yrm92u">
+            <li xml:id="auto_8gdt4fvp">
+                <p xml:id="auto_zuzce3a8">
                   Note that most of the interior angles of a polygon are smaller than exterior angles. 
                 </p>
-                <p>
+                <p xml:id="auto_v0f4mmwf">
                   <m>\textbf{Types of Polygons}  </m>
                 </p>
-                <p>
+                <p xml:id="auto_bxkikuln">
                     We have different types of polygons but we are going to focus on only two in this chapter Regular polygons and irregular polygons.
                 </p>
-                <p>
+                <p xml:id="auto_b9x36mh3">
                     🔹 Regular polygons – All sides and angles are equal (e.g., square, equilateral triangle).
                 </p>
-                <p>
+                <p xml:id="auto_7qzny1on">
                    🔹 Irregular polygons – Sides and angles are not equal (e.g., a scalene triangle, a random quadrilateral).
                 </p>
-                <p>
+                <p xml:id="auto_u8qgi9ci">
                     🔹 Convex polygons – All interior angles are less than 180°.
                 </p>
-                <p>
+                <p xml:id="auto_efbiy5z2">
                    🔹  Concave polygons – At least one interior angle is greater than 180°.
                 </p>
             </li>
         </ul>
     </p>   
-    <p>
+    <p xml:id="auto_bt9o2q4h">
             Why is Area Important?</p>
        
-        <p> 
+        <p xml:id="auto_y0ouq4uj"> 
            Would you wish to pursue a career some day? Have you ever seen an Architect? </p>
-           <p>So finding area is Essential in design and architecture as well as construction of houses for it helps to determine the spacing of rooms in a house in relation to the effect desired.
+           <p xml:id="auto_n8ctk0d5">So finding area is Essential in design and architecture as well as construction of houses for it helps to determine the spacing of rooms in a house in relation to the effect desired.
         </p> 
     </introduction>
 

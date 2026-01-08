@@ -1,202 +1,202 @@
 <subsubsection xml:id="subsec-addition-rule">
     
     <title>Addition Law of Probability</title>
-    <activity>
-        <p>
+    <activity xml:id="auto_rw6721yp">
+        <p xml:id="auto_t0jn1089">
             <m>{\color{black} \textbf{Work in groups}}</m>
         </p>
-        <p>
+        <p xml:id="auto_kbvdvefg">
             The probability that a student passes Mathematics is <m>75\%</m> and the probability that they pass English is <m>60\%</m>. If the probability of passing both is <m>50\%</m>, find the probability that the student passes either Mathematics or English. 
         </p>
-        <p>
+        <p xml:id="auto_spwkbqkh">
             compare answers with other groups
         </p>
     </activity>
-    <p>
+    <p xml:id="auto_43qpjli6">
         <m>{\color{black} \textbf{Key Takeaway}}</m>
     </p>
-    <p>
+    <p xml:id="auto_otzoje4q">
         <m>\text{The addition law}</m> is used to find the probability of either one event or another occurring.
     </p>
-    <p>
+    <p xml:id="auto_c7n0ouoi">
         <m>\text{Mutually exclusive events}</m>
     </p>
-    <p>
+    <p xml:id="auto_o3p86tfg">
         The probability of either event occurring is;
     </p>
-    <p>
+    <p xml:id="auto_4wtgcqhf">
         <md>
             <mrow> \textbf{P}(\textbf{A} \cup \textbf{B} ) \, = \, \textbf{P(A) + P(B)} </mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_dk73gzoy">
         <md>
             <mrow>\textbf{P(A or B) = P(A) + P(B)}</mrow>
         </md>
     </p>
-    <p>
+    <p xml:id="auto_6l5uj18d">
         Since mutually exclusive events cannot happen at the same time, <m>\textbf{P}(\textbf{A} \cap \textbf{B} ) \, = \, 0</m>
     </p>
-    <p>
+    <p xml:id="auto_5iwpj7tg">
         <m>\text{Non-mutually exclusive events}</m>
     </p>
-    <p>
+    <p xml:id="auto_7yyh5xif">
         If two events can happen at the same time, we must subtract the probability of them happening together to avoid double counting.
     </p>
-    <p>
+    <p xml:id="auto_cmjzz0rd">
         That is;
     </p>
-    <p>
+    <p xml:id="auto_cjasd5fp">
          <md>
             <mrow> \textbf{P}(\textbf{A} \cup \textbf{B} ) \, = \, \textbf{P(A) + P(B)} \, - \, \textbf{P}(\textbf{A} \cap \textbf{B} )  </mrow>
          </md>
     </p>
-    <p>
+    <p xml:id="auto_x587z3n6">
         <md>
             <mrow>\textbf{P(A or B) = P(A) + P(B) - P(A and B)} </mrow>
         </md>
     </p>
-    <example>
+    <example xml:id="auto_nb09am1t">
         <statement>
-            <p>
+            <p xml:id="auto_3s1sjtn2">
                 A standard deck has <m>52</m> cards, with <m>13</m> hearts and <m>13</m> clubs. 
             </p>
-            <p>
+            <p xml:id="auto_moqf54q8">
                 Since a single card cannot be both a heart and a club, the events are mutually exclusive.
             </p>
         </statement>
         <solution>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_p6qgcks6">
+                <ul xml:id="auto_1wwm0btn">
+                    <li xml:id="auto_dt6fhe81">
+                        <p xml:id="auto_a8pe51bu">
                             <m>P(\textbf{Heart})</m> = <m>\frac{13}{52}</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_e82gnqmg">
+                        <p xml:id="auto_2d9r7dpr">
                             <m>P(\textbf{Club})</m> = <m>\frac{13}{52}</m>
                         </p>
                     </li>
                 </ul>
             </p>
-            <p>
+            <p xml:id="auto_vmo5v95e">
                 <md>
                     <mrow> P(\textbf{Heart or Club}) = \frac{13}{52} + \frac{13}{52} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_oppcjhwl">
                 <md>
                     <mrow>= \frac{26}{52} = \frac{1}{2}</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_5in72mgz">
                 the probability of drawing either a heart or a club is <m>0.5</m> or <m>50\%</m>
             </p>
         </solution>
     </example>
-    <example>
+    <example xml:id="auto_817f6ufj">
         <statement>
-            <p>
+            <p xml:id="auto_1pykmkjl">
                 A standard deck has
-                <ul>
-                    <li>
-                        <p>
+                <ul xml:id="auto_bfel191t">
+                    <li xml:id="auto_dr86r452">
+                        <p xml:id="auto_ghb89n09">
                             26 red cards
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_b5mqh033">
+                        <p xml:id="auto_i6wyw987">
                             4 kings (2 of them are red)
                         </p>
                     </li>
                 </ul>
             </p>
-            <p>
+            <p xml:id="auto_3wbhvea7">
                 now,
                 <md>
                     <mrow>P(\textbf{Red}) = \frac{26}{52}</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_rtim96uv">
                 <md>
                     <mrow> P(\textbf{Heart}) = \frac{13}{52} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_cb7u6otj">
                 <md>
                     <mrow> P(\textbf{Red and Heart}) = \frac{13}{52} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_mjzitasw">
                 <md>
                     <mrow> P(\textbf{Red or Heart}) = \frac{26}{52} + \frac{13}{52} - \frac{13}{52} = \frac{26}{52}</mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_rm6rluo3">
                 <md>
                     <mrow> = \frac{1}{2} </mrow>
                 </md>
             </p>
-            <p>
+            <p xml:id="auto_oy4ujkuc">
                 the probability of drawing either a red card or a king is <m>0.50</m> or <m>50\%</m>
             </p>
         </statement>
     </example>
     <exercises xml:id="exercises-addition-rule-of-probability">
-        <exercise>
+        <exercise xml:id="auto_bmy5yyha">
             <statement>
-                <p>
+                <p xml:id="auto_xji8kqyd">
                     A student can get an A, B, C, D, or F in a class. What is the probability that the student gets an A or a B?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_neu0265w">
             <statement>
-                <p>
+                <p xml:id="auto_nnuqcw7l">
                     A die is rolled. What is the probability of rolling a 1 or a 6?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_17v56c50">
             <statement>
-                <p>
+                <p xml:id="auto_yw4io3ih">
                     In a class of 30 students, 15 students like math, 10 students like chemistry, and 5 students like both math and chemistry.
                     What is the probability that a randomly chosen student likes math or chemistry?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_sqs8ptn6">
             <statement>
-                <p>
+                <p xml:id="auto_srb9zrgd">
                     A bag contains 8 blue marbles and 5 yellow marbles. What is the probability of drawing a blue marble or a yellow marble?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_lqr2pp2b">
             <statement>
-                <p>
+                <p xml:id="auto_kqqvni16">
                     In a class of 25 students, 12 play soccer, 10 play basketball, and 5 play both. What is the probability that a randomly chosen student plays soccer or basketball?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_sccu0a96">
             <statement>
-                <p>
+                <p xml:id="auto_zfnwf53f">
                     A bag contains letters of the word <m>MATHEMATICS</m>. What is the probability of selecting a vowel or the letter <m>M</m>?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_olwljfjs">
             <statement>
-                <p>
+                <p xml:id="auto_1t97a3r4">
                     A number is chosen between 1 and 10. What is the probability that it is a 3 or a 7?
                 </p>
             </statement>
         </exercise>
-        <exercise>
+        <exercise xml:id="auto_9x49f0gx">
             <statement>
-                <p>
+                <p xml:id="auto_tbluko29">
                     A day of the week is chosen at random. What is the probability that it is a Saturday or a Sunday?
                 </p>
             </statement>

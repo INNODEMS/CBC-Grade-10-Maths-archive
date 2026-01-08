@@ -1,120 +1,120 @@
 <subsection xml:id="subsec-surface-area-of-frustum">
     <title>Surface area of a Frustum</title>
 
-    <activity>
+    <activity xml:id="auto_n5o4ib0q">
         <statement>
-            <p>
+            <p xml:id="auto_0al4vemx">
                 
             </p>
-            <p>
+            <p xml:id="auto_fbfhqs0s">
               Modelling a frustum using a paper cup or cone-shaped fruit juice glass and calculate its surface area.
             </p>
-            <p>
+            <p xml:id="auto_4fek8aqh">
                 <m>\textbf{ Materials needed:}</m>
             </p>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_4me0vt37">
+                <ul xml:id="auto_epbxl1qy">
+                    <li xml:id="auto_q480z0x0">
+                        <p xml:id="auto_7luhbb8h">
                            Printable nets of a cone (to cut and create a frustum)
                         </p>
-                        <p>
+                        <p xml:id="auto_mwgfq3dx">
                             🔹 Rulers or measuring tape
                         </p>
-                        <p>
+                        <p xml:id="auto_ohld1pil">
                             🔹 Scissors
 
                         </p>
-                        <p>
+                        <p xml:id="auto_ay1dpj61">
                             
                             🔹 Tape or glue
                         </p>
-                        <p>
+                        <p xml:id="auto_84282ko6">
                            🔹  Formula sheet
                          </p>
-                         <p>
+                         <p xml:id="auto_hu42m7xh">
                             🔹 Worksheets for sketching and calculations 
                          </p>
                        
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_mwame1fs">
+                        <p xml:id="auto_3ot8sxdt">
                             A  frustum is formed when the top part of a cone is cut off parallel to the base.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_5sx5tg47">
+                        <p xml:id="auto_uq1clhss">
                             Surface area includes:
                         </p>
-                        <p>
+                        <p xml:id="auto_mus4616c">
                           🔹 <m>\textbf{Curved surface area}</m> (side)
                          </p> 
-                         <p> 
+                         <p xml:id="auto_yew39mru"> 
                           🔹 <m>\textbf{Area of both circular bases}</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_r1lf623c">
+                        <p xml:id="auto_azivuuon">
                              Build the Frustum Model.
                         </p>
-                        <p>
+                        <p xml:id="auto_rgsd40y9">
                             🔹 Take the cone net and cut off the top part (smaller cone) parallel to the base.
                         </p>
-                        <p>
+                        <p xml:id="auto_5nrqr3ze">
                            🔹  Assemble the remaining portion to form a frustum
                         </p>
-                        <p>
+                        <p xml:id="auto_8tkon4a9">
                          🔹 Alternatively, use actual paper/plastic cups and measure directly
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_nsidrap4">
+                        <p xml:id="auto_xajnyxwu">
                              Label Dimensions
                         </p>
-                        <p>
+                        <p xml:id="auto_c2a6xkf0">
                             🔹 Radius of the larger base (R)
                         </p>
-                        <p>    
+                        <p xml:id="auto_am5icogk">    
                             🔹 Radius of the smaller top base (r)
                         </p>
-                        <p>    
+                        <p xml:id="auto_wxndr0sd">    
 
                            🔹  Slant height (l) of the frustum
                         </p>   
-                        <p> 
+                        <p xml:id="auto_6qspauup"> 
                             🔹 (If not provided, measure the height and use the Pythagorean theorem)
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_om8fpqbc">
+                        <p xml:id="auto_ecvounrw">
                             Calculate Surface Area
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_6qbkjypi">
+                        <p xml:id="auto_7nzgwknz">
                            🔹  Use the surface area formula:
                         </p>
-                        <p>
+                        <p xml:id="auto_wwyq8igr">
                             🔹 Total Surface Area = <m>\pi (R+r)\ell + \pi R^2 + \pi r^2</m>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_bxs9ljxc">
+                        <p xml:id="auto_o1do06d8">
                            🔹  <m>\pi(R+r)</m>l: Curved surface
                         </p>
-                        <p>
+                        <p xml:id="auto_rr9q5eb0">
                            🔹 <m> \pi R^2</m>: Area of bottom base
                          
                             </p>
-                         <p>
+                         <p xml:id="auto_thu6a5ki">
                           🔹 <m>\pi r^2</m>: Area of top base
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_ku4t9pph">
+                        <p xml:id="auto_tq67lgs1">
                             Example: Given Top radius (r): 3 cm , Bottom radius (R): 5 cm and Slant height (l): 6 cm
                         </p>
-                        <p>
+                        <p xml:id="auto_es6zv5mz">
 
                             <md>
                                 <mrow> \text{Surface Area } =\amp \pi(5\, \text {cm}+3\, \text {cm})(6\, \text {cm}) + \pi(5\, \text {cm})^2 + \pi(3\, \text {cm})^2 </mrow>
@@ -125,30 +125,30 @@
                             </md>
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_zo4h4kgl">
+                        <p xml:id="auto_y7p956fk">
                             <m>\textbf{Study Questions}.</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_3pmntkm0">
                             🔹 What would happen to the surface area if the top radius increased?
                         </p>
-                        <p>
+                        <p xml:id="auto_gsotgj08">
                            🔹 Why is it necessary to measure the slant height, not the vertical height?
                         </p>
-                        <p>
+                        <p xml:id="auto_3iyui3fw">
                            🔹 Can you find any real-life objects shaped like a frustum?
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_sws9vz0y">
+                        <p xml:id="auto_psn18qde">
                             <m>\textbf{Assignment}</m>
                         </p>
-                        <p>
+                        <p xml:id="auto_pbiu7av9">
                             Design their own frustum cups with chosen dimensions.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_o5a78mai">
+                        <p xml:id="auto_zu6qfteo">
                             Given a full cone, how much surface area is “lost” when the top is cut off?
                         </p>
                     </li>
@@ -158,67 +158,67 @@
         </statement>
 
     </activity>
-    <p>
+    <p xml:id="auto_apzckp3x">
         <m>\textbf{Key Takeaway}</m>
     </p>
-    <p>
+    <p xml:id="auto_ue6o5ez9">
         A frustum is a cone or pyramid is cut parallel to its base, removing the top portion. This results in a truncated shape with two parallel bases one smaller than the other e.g a lampshades, Truncated cones in engineering, buckets, Tunnels, Cooling towers in power plants etc
     </p>
-    <p>
-        <ul>
-            <li>
-                <p>
+    <p xml:id="auto_xllw2efw">
+        <ul xml:id="auto_oxrb0b9i">
+            <li xml:id="auto_jet9qdxw">
+                <p xml:id="auto_dhlx3r3r">
                     Thereby a frustum is the portion of a cone (or pyramid) that remains after the top part is cut off parallel to the base.
                 </p>
-                <p>
+                <p xml:id="auto_kcfyqdh9">
                     <m>\textbf{Properties of a Frustum}</m>
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_thvzfu4p">
+                <p xml:id="auto_o0nyysv1">
                     Two Circular Bases – A frustum has a larger base and a smaller base (both circular).
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_uv336p9t">
+                <p xml:id="auto_4z60fnd7">
                    Slant Height <m>\ell</m>. The distance between the two bases along the side of the frustum. 
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_4tptf7vj">
+                <p xml:id="auto_ymmtsz7w">
                     Height <m>h</m> – The vertical distance between the two bases.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_mr0uvhnv">
+                <p xml:id="auto_wpglv9td">
                     Curved Surface Area (CSA) – The side surface that connects the two bases.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_cnggdltc">
+                <p xml:id="auto_qknvl85c">
                     Total Surface Area (TSA) – The sum of the CSA and the areas of the two circular bases.
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_vrvy9yxy">
+                <p xml:id="auto_h41dtjo7">
                     <m>\textbf{NOTE:}</m> Volume, the space inside the frustum, is calculated using a formula derived from a full cone.
                 </p>
             </li>
         </ul>
     </p>
-    <p>
+    <p xml:id="auto_sf33xux6">
         <m>\textbf{Types of frustums}</m>
     </p>
-    <p>
+    <p xml:id="auto_g4hvu8zs">
        <m>\textbf{Full cone}</m> 
     </p>
-    <p>
+    <p xml:id="auto_paeani9u">
         Important formulas to note;
     </p>
-    <p>
-        <ol>
-            <li>
-                <p>
+    <p xml:id="auto_vijz10i2">
+        <ol xml:id="auto_u0afruyj">
+            <li xml:id="auto_xy3u0zeq">
+                <p xml:id="auto_ancgd59f">
                      Slant Height <m>\ell</m>
                      <me>
                         \ell = \sqrt{(H+h)^2 + R^2}
@@ -226,8 +226,8 @@
                      
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_ottp0f1v">
+                <p xml:id="auto_2kpdwf50">
                      Curved Surface Area (CSA)
                      <me>
                         CSA = \pi\, RL  \,\text{and}  \pi\, rl \, \text{for the smaller cone}
@@ -235,8 +235,8 @@
                      
                 </p>
             </li>
-            <li>
-                <p>
+            <li xml:id="auto_80l8qbpp">
+                <p xml:id="auto_vi43967c">
                     3. Total Surface Area (TSA)
                     <me>
                         \pi RL + \pi rl
@@ -247,9 +247,9 @@
         </ol>
     </p>
     
-          <example>
+          <example xml:id="auto_aaelap6g">
         <statement>
-                <p>
+                <p xml:id="auto_dcol8ccy">
                     Find the surface area of the galvanized iron bucket below.
                 </p>
              <image width="40%">
@@ -288,7 +288,7 @@
         </image>
              </statement>
              <solution>
-                <p>
+                <p xml:id="auto_i12knot7">
                     Complete the cone from which the bucket is made, by adding a smaller cone of height <m>x </m>cm.
                 </p>
                               <image width="40%">
@@ -330,13 +330,13 @@
                     \end{tikzpicture}
                 </latex-image>
                 </image>
-                <p>
+                <p xml:id="auto_o85ghmo1">
                     From the cocept of similarity and enlargement;
                 </p>
-                <p>
+                <p xml:id="auto_564s9lxt">
                     <m>\frac{R}{r} = \frac{H}{h}</m> and <m>\frac{H-h}{R-r} = \frac{h}{r}</m>
                 </p>
-                <p>
+                <p xml:id="auto_umpcdnex">
                     <md>
                         <mrow>\frac{x}{15} = \amp\frac {x + 20 \text{cm} }{20 \text{cm}}</mrow>
                         <mrow> 20 x  = \amp 15x \text{cm} + 300 \text{cm}</mrow>
@@ -345,10 +345,10 @@
                         <mrow>60 \text{cm} = \amp x</mrow>
                     </md>
                 </p>
-                <p>
+                <p xml:id="auto_tuzmpe01">
                     Surface area of a frustrum = Area of curved surface of bigger cone - Area of curved surface of snaller cone
                 </p>
-                <p>
+                <p xml:id="auto_q0edzob1">
                     <m>\pi RL - \pi rl</m>
                     <md>
                         <mrow> \text{Surface area (Large)} = \amp \frac {22}{7} \times 20 \text{cm} \times \sqrt{80^2 + 20^2} </mrow>
@@ -361,41 +361,41 @@
                 </p>
              </solution>
              </example>   
-             <p>
+             <p xml:id="auto_6h5zgms3">
                 <m>\textbf{Exercise}</m>
              </p>  
-             <p>
+             <p xml:id="auto_90ckpruh">
                 1. A frustum of a square pyramid has:
                 </p>
-                <p>
+                <p xml:id="auto_s3whv9iq">
                     Top square side length: 4 m
                 </p>
-                <p>
+                <p xml:id="auto_pg2mq3oj">
                     Bottom square side length: 6 m
                 </p>
-                <p>
+                <p xml:id="auto_1otlvzzq">
                     Slant height (along one face): 5 m. Calculate the total surface area of the frustum.
                  </p> 
-                 <p>
+                 <p xml:id="auto_de90eyy5">
                     2. A conical frustum has a bottom radius of 6 cm, no top (the top is flat), and a slant height of 10 cm. 
                  </p>   
                    
-                 <p>
+                 <p xml:id="auto_3ymzrg5m">
                     i. Explain the difference between the curved surface area and the total surface area of a frustum.
                  </p>
-                 <p>
+                 <p xml:id="auto_hp8fnfsb">
                     ii. Find only the curved surface area of the frustum.
                  </p>
-                 <p>
+                 <p xml:id="auto_75agype4">
                     3. A frustum is formed by cutting a cone with a height of 24 cm into two parts. The smaller cone has a height of 9 cm. If the base radius of the original cone is 16 cm, calculate the total surface area of the frustum.
                   </p>  
-                  <p>
+                  <p xml:id="auto_2365kx4q">
                     4. A conical frustum has a bottom radius of 6 cm, no top (the top is flat), and a slant height of 10 cm. Find only the curved surface area of the frustum.
                   </p>
-                  <p>
+                  <p xml:id="auto_utjndnuk">
                     5. If the curved surface area of a frustum is 330 cm², the top radius is 5 cm, and the bottom radius is 10 cm, find the slant height of the frustum.
                   </p>
-                  <p>
+                  <p xml:id="auto_ok4wi3zf">
                     6. A flower pot is shaped like a frustum of a cone. It has a top radius of 12 cm, a bottom radius of 8 cm, and a slant height of 10 cm.
                   </p>
 </subsection>

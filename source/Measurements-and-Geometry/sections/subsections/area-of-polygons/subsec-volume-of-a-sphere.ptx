@@ -1,25 +1,25 @@
 <subsection xml:id="subsec-volume-of-a-sphere">
     <title>Volume of a Sphere</title>
       
-       <activity>
+       <activity xml:id="auto_byqa1hy6">
         <statement>
-            <p>
+            <p xml:id="auto_4o539taz">
               <m>\textbf{Orange Peeling Experiment}</m>  
             </p>
             <sidebyside>
-            <p>
-                <ul>
-                    <li>
-                        <p>
+            <p xml:id="auto_b8ktdoqh">
+                <ul xml:id="auto_bnaqn00s">
+                    <li xml:id="auto_rlgaku7n">
+                        <p xml:id="auto_fadfeooo">
                            Materials Needed:  
                         </p>
-                        <p>
+                        <p xml:id="auto_0oa7e3ue">
                             ♦ An orange (or any round fruit)
                         </p>
-                        <p>
+                        <p xml:id="auto_879a94bs">
                             ♦ A knife
                         </p>
-                        <p>
+                        <p xml:id="auto_9pp9hsyi">
                             ♦ A flat surface
                         </p>
                     </li>
@@ -73,59 +73,59 @@
             </image>
                 
             </sidebyside>
-            <p>
-                <ul>
+            <p xml:id="auto_1fbvjsjs">
+                <ul xml:id="auto_jqicio7p">
                     
-                    <li>
-                        <p>
+                    <li xml:id="auto_r9yl5m4n">
+                        <p xml:id="auto_g3dktlz6">
                             Cut the orange in half and carefully peel the skin off in small sections.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_1l5mb523">
+                        <p xml:id="auto_tzax4gic">
                             Try flattening the peels and arrange them to see how they approximate a circle’s area.
                         </p>
-                        <p>
+                        <p xml:id="auto_rx3u7bps">
                            ♦ When you peel an orange and flatten the pieces, you can see that the peels cover a large area.
                         </p>
-                        <p>
+                        <p xml:id="auto_t4s1lvtb">
                             ♦ This helps visualize why increasing the radius increases the overall amount of space the fruit takes up (its volume).
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_oa50rjbe">
+                        <p xml:id="auto_raa97wqm">
                            Cutting the Orange into Sections. 
                         </p>
-                        <p>
+                        <p xml:id="auto_zxul246w">
                             ♦ If you cut an orange in half, you can see its cross-section.
                         </p>
-                        <p>
+                        <p xml:id="auto_fswnxxi7">
                            ♦  If you keep slicing it into smaller spheres, their individual radii determine their volumes.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_9t0q2w1k">
+                        <p xml:id="auto_gyigpb42">
                             Why do you think oranges or tomatoes or apples etc. are stacking in pyramidal stacks in the market?
                         </p>
-                        <p>
+                        <p xml:id="auto_mnj9uj3t">
                             ♦ Oranges in a fruit market are often packed in pyramidal stacks because spheres fit together efficiently.
                         </p>
-                        <p>
+                        <p xml:id="auto_f6ba1jo2">
                             ♦ The larger the radius, the more space each orange occupies, which directly affects storage and packaging.
                         </p>
                     </li>
-                    <li>
-                        <p>
+                    <li xml:id="auto_z9u9igyg">
+                        <p xml:id="auto_nwnch6sv">
                             Key takeaways 
                         </p>
 
-                        <p>
+                        <p xml:id="auto_lmk8s8v4">
                             ♦ The radius is the most important factor in determining the volume of a sphere.
                         </p>
-                        <p>
+                        <p xml:id="auto_w3ex2dto">
                             ♦ If the radius doubles, the volume increases by <m>2^3 = 8</m> times!
                         </p>
-                        <p>
+                        <p xml:id="auto_qfnu62oe">
                             ♦ This explains why a slightly bigger orange holds significantly more juice compared to a smaller one.
                         </p>
                     </li>
@@ -133,19 +133,19 @@
             </p>    
         </statement>
        </activity>
-       <p>
+       <p xml:id="auto_jcrfqri6">
             <m>\textbf{Key Takeaway}</m>
         </p>
-        <p>
+        <p xml:id="auto_64wgu409">
 
         A sphere is a perfectly round object.
        </p>
-       <example>
+       <example xml:id="auto_v73btv4u">
        <statement>
-        <p>
+        <p xml:id="auto_m8epstfn">
              A sphere has a radius of 6 cm. Find its volume.
         </p>  
-        <p>
+        <p xml:id="auto_ehybinmj">
           <md>
             <mrow> \text{V} =\amp \frac{4}{3} \times \pi r^3</mrow>
             <mrow>  = \amp 3.142 \times \frac{4}{3} \times (6)^3</mrow>
@@ -156,15 +156,15 @@
        </statement>
         
        </example>
-       <example>
+       <example xml:id="auto_7u9xf36s">
         <statement>
-            <p>
+            <p xml:id="auto_vfn5mkqj">
                 A football has a radius of 9 cm. What is the volume of the ball?
             </p>
 
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_p2owig4s">
                 <md>
                     <mrow> \text{V} =\amp \frac{4}{3} \times \pi r^3</mrow>
                     <mrow>  = \amp 3.142 \times \pi\frac{4}{3} \times (9 \,\text{cm})^3</mrow>
@@ -173,14 +173,14 @@
             </p>
         </solution>
        </example>
-       <example>
+       <example xml:id="auto_5edy5iqt">
         <statement>
-            <p>
+            <p xml:id="auto_hkvoq74b">
                 A planet has a radius of 1000 km. What's it's volume?
             </p>
         </statement>
         <solution>
-            <p>
+            <p xml:id="auto_e2furyer">
                 <md>
                     <mrow> \text{V} =\amp \frac{4}{3} \times r^3</mrow>
                     <mrow>  = \amp 3.142 \times\frac{4}{3} \times (1000)^3</mrow>
@@ -190,11 +190,11 @@
             </p>
         </solution>
        </example>
-       <p>
+       <p xml:id="auto_ytv3dcqt">
         <m>\textbf{Exercise}</m>
        </p>
        <sidebyside>
-        <p>
+        <p xml:id="auto_hrqjd37m">
         1. A solid sphere has a radius of 7 cm. Find its volume.
        </p>
        <image width="45%">
@@ -220,12 +220,12 @@
         </image>
        </sidebyside>
     
-       <p>
+       <p xml:id="auto_5lzs4t1l">
         2. A bowl is in the shape of a hemisphere with a diameter of 12 cm.
        Find the volume of the bowl.
        </p>
       <sidebyside>
-         <p>
+         <p xml:id="auto_ulbkvr7v">
         3. A sphere has a volume of 500 cm³. If the radius is doubled, what will be the new volume?
        </p><image width="45%">
             <shortdescription> Sphere </shortdescription>
@@ -249,7 +249,7 @@
             </latex-image>
         </image>
       </sidebyside>
-       <p>
+       <p xml:id="auto_xjy7e5y2">
         4. A raindrop is modeled as a sphere with a radius of 0.2 cm. If a storm produces 1,000,000 raindrops,
         what is the total volume of water in liters?
        </p>
@@ -277,7 +277,7 @@
             \end{tikzpicture}
            </latex-image>
            </image>
-        <p>
+        <p xml:id="auto_oaigqz5l">
            5  A basketball has a radius of 12 cm, while a tennis ball has a radius of 4 cm.
         How many tennis balls can fit inside the basketball, assuming no empty space?
        </p> 
